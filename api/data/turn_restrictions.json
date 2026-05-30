@@ -1,0 +1,8834 @@
+[
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261711911,
+    "from_way": 419593114,
+    "to_way": 72187201,
+    "lat": 49.8081582,
+    "lon": 24.0191358
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 251602149,
+    "from_way": 23251597,
+    "to_way": 164754776,
+    "lat": 49.7690094,
+    "lon": 24.0155049
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261713603,
+    "from_way": 180687799,
+    "to_way": 892960281,
+    "lat": 49.8106026,
+    "lon": 24.0266269
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 247274090,
+    "from_way": 23958271,
+    "to_way": 164793934,
+    "lat": 49.8760813,
+    "lon": 24.0626485
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 262067276,
+    "from_way": 501849999,
+    "to_way": 363271652,
+    "lat": 49.8067874,
+    "lon": 24.0607761
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 262068931,
+    "from_way": 159979672,
+    "to_way": 24202766,
+    "lat": 49.8075276,
+    "lon": 24.0615955
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1639945845,
+    "from_way": 1329304056,
+    "to_way": 164792607,
+    "lat": 49.8112709,
+    "lon": 24.0194534
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 262068000,
+    "from_way": 504631820,
+    "to_way": 159855404,
+    "lat": 49.8059267,
+    "lon": 24.0622002
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1765211356,
+    "from_way": 164927737,
+    "to_way": 164927725,
+    "lat": 49.8071166,
+    "lon": 24.0661082
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1688922066,
+    "from_way": 156659320,
+    "to_way": 165168073,
+    "lat": 49.8071048,
+    "lon": 24.0659918
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1688919552,
+    "from_way": 156658895,
+    "to_way": 24202746,
+    "lat": 49.8069264,
+    "lon": 24.0643239
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 361460952,
+    "from_way": 137887877,
+    "to_way": 24202635,
+    "lat": 49.8079804,
+    "lon": 24.0508303
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261713559,
+    "from_way": 137887878,
+    "to_way": 24161934,
+    "lat": 49.8082169,
+    "lon": 24.0418073
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261713559,
+    "from_way": 137887872,
+    "to_way": 24161934,
+    "lat": 49.8082169,
+    "lon": 24.0418073
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1601329125,
+    "from_way": 164927729,
+    "to_way": 1312744493,
+    "lat": 49.8063945,
+    "lon": 23.9815659
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1180708985,
+    "from_way": 736443117,
+    "to_way": 164932438,
+    "lat": 49.8086922,
+    "lon": 24.0134893
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1180708999,
+    "from_way": 102283465,
+    "to_way": 164932447,
+    "lat": 49.8085689,
+    "lon": 24.0141977
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1182557328,
+    "from_way": 102404504,
+    "to_way": 164932439,
+    "lat": 49.8082939,
+    "lon": 24.0162512
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1180708913,
+    "from_way": 102283459,
+    "to_way": 164932443,
+    "lat": 49.8082276,
+    "lon": 24.0175201
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1631916942,
+    "from_way": 150269279,
+    "to_way": 332100733,
+    "lat": 49.8083124,
+    "lon": 24.0159789
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 821588748,
+    "from_way": 842283390,
+    "to_way": 164932437,
+    "lat": 49.8110007,
+    "lon": 23.9941846
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1180709054,
+    "from_way": 673592587,
+    "to_way": 1317586147,
+    "lat": 49.8045069,
+    "lon": 24.0185719
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 262066342,
+    "from_way": 604055869,
+    "to_way": 164932436,
+    "lat": 49.8082656,
+    "lon": 24.0167466
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 818660934,
+    "from_way": 604055872,
+    "to_way": 164932437,
+    "lat": 49.8108617,
+    "lon": 23.9955632
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1182557328,
+    "from_way": 165011725,
+    "to_way": 164932441,
+    "lat": 49.8082939,
+    "lon": 24.0162512
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1765932821,
+    "from_way": 165011705,
+    "to_way": 294838444,
+    "lat": 49.8090442,
+    "lon": 24.0192228
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 856516834,
+    "from_way": 165011694,
+    "to_way": 395807566,
+    "lat": 49.8105678,
+    "lon": 24.0193848
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1639945845,
+    "from_way": 164792607,
+    "to_way": 165168074,
+    "lat": 49.8112709,
+    "lon": 24.0194534
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1180709054,
+    "from_way": 1317586147,
+    "to_way": 164932456,
+    "lat": 49.8045069,
+    "lon": 24.0185719
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 261713414,
+    "from_way": 161713722,
+    "to_way": 24161922,
+    "lat": 49.839091,
+    "lon": 24.0307045
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 262068626,
+    "from_way": 172079981,
+    "to_way": 229275606,
+    "lat": 49.8107917,
+    "lon": 24.0795514
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1765932859,
+    "from_way": 165011704,
+    "to_way": 165011694,
+    "lat": 49.8110496,
+    "lon": 24.0194325
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1688917109,
+    "from_way": 156658428,
+    "to_way": 164927726,
+    "lat": 49.8070125,
+    "lon": 24.0651348
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1688919552,
+    "from_way": 24202746,
+    "to_way": 164927726,
+    "lat": 49.8069264,
+    "lon": 24.0643239
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1765211356,
+    "from_way": 164927725,
+    "to_way": 164927724,
+    "lat": 49.8071166,
+    "lon": 24.0661082
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1765932859,
+    "from_way": 165011694,
+    "to_way": 165168074,
+    "lat": 49.8110496,
+    "lon": 24.0194325
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1688922066,
+    "from_way": 165168073,
+    "to_way": 164927724,
+    "lat": 49.8071048,
+    "lon": 24.0659918
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1631916942,
+    "from_way": 332100733,
+    "to_way": 164932441,
+    "lat": 49.8083124,
+    "lon": 24.0159789
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1180708913,
+    "from_way": 164932443,
+    "to_way": 164932436,
+    "lat": 49.8082276,
+    "lon": 24.0175201
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1688917109,
+    "from_way": 164927726,
+    "to_way": 165168073,
+    "lat": 49.8070125,
+    "lon": 24.0651348
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 262066342,
+    "from_way": 164932436,
+    "to_way": 164932439,
+    "lat": 49.8082656,
+    "lon": 24.0167466
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1765932821,
+    "from_way": 294838444,
+    "to_way": 165011691,
+    "lat": 49.8090442,
+    "lon": 24.0192228
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 259732669,
+    "from_way": 1064153094,
+    "to_way": 152210433,
+    "lat": 49.785552,
+    "lon": 24.0592962
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 1788426853,
+    "from_way": 167447683,
+    "to_way": 167447684,
+    "lat": 49.8312095,
+    "lon": 24.0672965
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 374094918,
+    "from_way": 167786657,
+    "to_way": 33126042,
+    "lat": 49.8257997,
+    "lon": 23.937825
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 868088715,
+    "from_way": 33125948,
+    "to_way": 167786660,
+    "lat": 49.826102,
+    "lon": 23.9432679
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 374094914,
+    "from_way": 856099607,
+    "to_way": 741856218,
+    "lat": 49.8265857,
+    "lon": 23.9400977
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 374094922,
+    "from_way": 33126047,
+    "to_way": 604146211,
+    "lat": 49.8251549,
+    "lon": 23.9343284
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 868088709,
+    "from_way": 73168770,
+    "to_way": 194187763,
+    "lat": 49.8264006,
+    "lon": 23.9448841
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 868088709,
+    "from_way": 73168777,
+    "to_way": 194187763,
+    "lat": 49.8264006,
+    "lon": 23.9448841
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 868088715,
+    "from_way": 73168777,
+    "to_way": 167786660,
+    "lat": 49.826102,
+    "lon": 23.9432679
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 868088918,
+    "from_way": 335054602,
+    "to_way": 335054601,
+    "lat": 49.8245209,
+    "lon": 23.9348844
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 1782527094,
+    "from_way": 41758682,
+    "to_way": 166821495,
+    "lat": 49.8314861,
+    "lon": 24.0256606
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1568277017,
+    "from_way": 24161962,
+    "to_way": 150817491,
+    "lat": 49.865003,
+    "lon": 24.0520363
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1812905598,
+    "from_way": 1062688687,
+    "to_way": 170142613,
+    "lat": 49.8730602,
+    "lon": 24.0599618
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1763426894,
+    "from_way": 551098703,
+    "to_way": 170142617,
+    "lat": 49.8657748,
+    "lon": 24.0537424
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1763426894,
+    "from_way": 170196909,
+    "to_way": 170142617,
+    "lat": 49.8657748,
+    "lon": 24.0537424
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1812905598,
+    "from_way": 170142613,
+    "to_way": 249768957,
+    "lat": 49.8730602,
+    "lon": 24.0599618
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1813537197,
+    "from_way": 170196965,
+    "to_way": 170196909,
+    "lat": 49.8660609,
+    "lon": 24.0539826
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2563307959,
+    "from_way": 727102311,
+    "to_way": 170196910,
+    "lat": 49.8739902,
+    "lon": 24.0608504
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1813537197,
+    "from_way": 170196909,
+    "to_way": 187478719,
+    "lat": 49.8660609,
+    "lon": 24.0539826
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 818726521,
+    "from_way": 67810369,
+    "to_way": 170265145,
+    "lat": 49.8080521,
+    "lon": 23.9820247
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 818726202,
+    "from_way": 67810369,
+    "to_way": 870744038,
+    "lat": 49.8103152,
+    "lon": 23.9830434
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 818726202,
+    "from_way": 870744038,
+    "to_way": 660141926,
+    "lat": 49.8103152,
+    "lon": 23.9830434
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 818726521,
+    "from_way": 170265145,
+    "to_way": 170265146,
+    "lat": 49.8080521,
+    "lon": 23.9820247
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 1782527094,
+    "from_way": 166821495,
+    "to_way": 41758682,
+    "lat": 49.8314861,
+    "lon": 24.0256606
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 1798795165,
+    "from_way": 691911566,
+    "to_way": 172441348,
+    "lat": 49.8319716,
+    "lon": 24.0250071
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 1798795165,
+    "from_way": 172441348,
+    "to_way": 691911566,
+    "lat": 49.8319716,
+    "lon": 24.0250071
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1644340664,
+    "from_way": 151612583,
+    "to_way": 182424776,
+    "lat": 49.8073456,
+    "lon": 24.0190548
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1644340664,
+    "from_way": 182424776,
+    "to_way": 874656324,
+    "lat": 49.8073456,
+    "lon": 24.0190548
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 384971273,
+    "from_way": 832288570,
+    "to_way": 182450433,
+    "lat": 49.8573531,
+    "lon": 24.0228016
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 384971273,
+    "from_way": 179418504,
+    "to_way": 182450437,
+    "lat": 49.8573531,
+    "lon": 24.0228016
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1897911590,
+    "from_way": 179418136,
+    "to_way": 187478725,
+    "lat": 49.8577715,
+    "lon": 24.0236094
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1932851395,
+    "from_way": 182929965,
+    "to_way": 372364486,
+    "lat": 49.8135611,
+    "lon": 23.9848209
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1932851394,
+    "from_way": 182929954,
+    "to_way": 182929955,
+    "lat": 49.8133842,
+    "lon": 23.9847308
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1596335503,
+    "from_way": 146366878,
+    "to_way": 183556691,
+    "lat": 49.8129552,
+    "lon": 23.9783211
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 387998211,
+    "from_way": 146366877,
+    "to_way": 183556698,
+    "lat": 49.8127503,
+    "lon": 23.9790041
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1589656164,
+    "from_way": 146366872,
+    "to_way": 183556694,
+    "lat": 49.8124661,
+    "lon": 23.9802437
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1596335485,
+    "from_way": 146366875,
+    "to_way": 183556693,
+    "lat": 49.8121831,
+    "lon": 23.9822244
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 261710491,
+    "from_way": 33868688,
+    "to_way": 183555569,
+    "lat": 49.8130477,
+    "lon": 23.9780369
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 261710492,
+    "from_way": 146366874,
+    "to_way": 183556697,
+    "lat": 49.8123569,
+    "lon": 23.9809329
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1596335487,
+    "from_way": 146366880,
+    "to_way": 183556700,
+    "lat": 49.8122514,
+    "lon": 23.9816273
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 261710489,
+    "from_way": 151059991,
+    "to_way": 175932165,
+    "lat": 49.8153007,
+    "lon": 23.9739943
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1641063920,
+    "from_way": 151377184,
+    "to_way": 182450433,
+    "lat": 49.8577007,
+    "lon": 24.0234669
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1897911590,
+    "from_way": 187478725,
+    "to_way": 182450434,
+    "lat": 49.8577715,
+    "lon": 24.0236094
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1942546071,
+    "from_way": 183835491,
+    "to_way": 693079771,
+    "lat": 49.8242977,
+    "lon": 23.9776494
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1942546073,
+    "from_way": 183835490,
+    "to_way": 184472547,
+    "lat": 49.8251468,
+    "lon": 23.9791797
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3566849958,
+    "from_way": 184007789,
+    "to_way": 693079834,
+    "lat": 49.8250638,
+    "lon": 23.9790414
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1942546073,
+    "from_way": 184472547,
+    "to_way": 184472545,
+    "lat": 49.8251468,
+    "lon": 23.9791797
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1942546071,
+    "from_way": 693079771,
+    "to_way": 183459839,
+    "lat": 49.8242977,
+    "lon": 23.9776494
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 3566849958,
+    "from_way": 693079834,
+    "to_way": 184472545,
+    "lat": 49.8250638,
+    "lon": 23.9790414
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1873553492,
+    "from_way": 176873928,
+    "to_way": 164927725,
+    "lat": 49.8071955,
+    "lon": 24.0668695
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1873553492,
+    "from_way": 164927725,
+    "to_way": 186698656,
+    "lat": 49.8071955,
+    "lon": 24.0668695
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1897911605,
+    "from_way": 193128812,
+    "to_way": 187478722,
+    "lat": 49.8593152,
+    "lon": 24.0257856
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1642037141,
+    "from_way": 151377221,
+    "to_way": 187478725,
+    "lat": 49.8586726,
+    "lon": 24.0249029
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1642037184,
+    "from_way": 151377192,
+    "to_way": 187478722,
+    "lat": 49.859563,
+    "lon": 24.0261457
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1642037141,
+    "from_way": 187478725,
+    "to_way": 187478723,
+    "lat": 49.8586726,
+    "lon": 24.0249029
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1642037184,
+    "from_way": 187478722,
+    "to_way": 226838288,
+    "lat": 49.859563,
+    "lon": 24.0261457
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1897911605,
+    "from_way": 187478722,
+    "to_way": 187478723,
+    "lat": 49.8593152,
+    "lon": 24.0257856
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 259733805,
+    "from_way": 24202702,
+    "to_way": 189445848,
+    "lat": 49.7938818,
+    "lon": 24.0599331
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1624158198,
+    "from_way": 149430129,
+    "to_way": 489947066,
+    "lat": 49.7938837,
+    "lon": 24.0600082
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 266710144,
+    "from_way": 33075281,
+    "to_way": 489947068,
+    "lat": 49.7939823,
+    "lon": 24.061136
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1624158198,
+    "from_way": 489947066,
+    "to_way": 189445847,
+    "lat": 49.7938837,
+    "lon": 24.0600082
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1045871175,
+    "from_way": 194023235,
+    "to_way": 1066231836,
+    "lat": 49.8302493,
+    "lon": 23.9659085
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1638973975,
+    "from_way": 1066232060,
+    "to_way": 194023241,
+    "lat": 49.8303577,
+    "lon": 23.966514
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1045871175,
+    "from_way": 1066231836,
+    "to_way": 194023235,
+    "lat": 49.8302493,
+    "lon": 23.9659085
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1045786358,
+    "from_way": 1066232059,
+    "to_way": 368167616,
+    "lat": 49.8304479,
+    "lon": 23.9670175
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1638973973,
+    "from_way": 1066231834,
+    "to_way": 194023238,
+    "lat": 49.8300377,
+    "lon": 23.9647445
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1638973974,
+    "from_way": 1066231835,
+    "to_way": 194023232,
+    "lat": 49.8301775,
+    "lon": 23.9655096
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1045893950,
+    "from_way": 182929956,
+    "to_way": 194023236,
+    "lat": 49.8299099,
+    "lon": 23.9640433
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1045871175,
+    "from_way": 90211546,
+    "to_way": 194023232,
+    "lat": 49.8302493,
+    "lon": 23.9659085
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1589656295,
+    "from_way": 1066231832,
+    "to_way": 194023236,
+    "lat": 49.8298559,
+    "lon": 23.9637334
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1553995477,
+    "from_way": 1066231833,
+    "to_way": 194023233,
+    "lat": 49.829987,
+    "lon": 23.9644664
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1045871177,
+    "from_way": 90211542,
+    "to_way": 194023238,
+    "lat": 49.8300857,
+    "lon": 23.9650074
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1638973975,
+    "from_way": 194023241,
+    "to_way": 194023235,
+    "lat": 49.8303577,
+    "lon": 23.966514
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1045893950,
+    "from_way": 194023236,
+    "to_way": 194023234,
+    "lat": 49.8299099,
+    "lon": 23.9640433
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1638973973,
+    "from_way": 194023238,
+    "to_way": 194023233,
+    "lat": 49.8300377,
+    "lon": 23.9647445
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1045786358,
+    "from_way": 368167616,
+    "to_way": 194023241,
+    "lat": 49.8304479,
+    "lon": 23.9670175
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1589656295,
+    "from_way": 194023236,
+    "to_way": 194023239,
+    "lat": 49.8298559,
+    "lon": 23.9637334
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1638973974,
+    "from_way": 194023232,
+    "to_way": 194023237,
+    "lat": 49.8301775,
+    "lon": 23.9655096
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1045871177,
+    "from_way": 194023238,
+    "to_way": 194023237,
+    "lat": 49.8300857,
+    "lon": 23.9650074
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1553881135,
+    "from_way": 141957550,
+    "to_way": 194024338,
+    "lat": 49.8284071,
+    "lon": 23.9557882
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1820086757,
+    "from_way": 170869454,
+    "to_way": 194024341,
+    "lat": 49.8287946,
+    "lon": 23.9579263
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1952974759,
+    "from_way": 184780179,
+    "to_way": 194024338,
+    "lat": 49.8285692,
+    "lon": 23.9567036
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1553881135,
+    "from_way": 194024338,
+    "to_way": 194024335,
+    "lat": 49.8284071,
+    "lon": 23.9557882
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1820086757,
+    "from_way": 194024341,
+    "to_way": 195279978,
+    "lat": 49.8287946,
+    "lon": 23.9579263
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1952974759,
+    "from_way": 194024338,
+    "to_way": 194024341,
+    "lat": 49.8285692,
+    "lon": 23.9567036
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2047002944,
+    "from_way": 194187775,
+    "to_way": 194187763,
+    "lat": 49.8264587,
+    "lon": 23.9451748
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2047002944,
+    "from_way": 194187763,
+    "to_way": 194026276,
+    "lat": 49.8264587,
+    "lon": 23.9451748
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1952974710,
+    "from_way": 335054615,
+    "to_way": 194026276,
+    "lat": 49.8266789,
+    "lon": 23.9464456
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1952974758,
+    "from_way": 194026277,
+    "to_way": 368167615,
+    "lat": 49.8272969,
+    "lon": 23.9496235
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1553995477,
+    "from_way": 194023233,
+    "to_way": 194023234,
+    "lat": 49.829987,
+    "lon": 23.9644664
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1045871175,
+    "from_way": 194023232,
+    "to_way": 90211546,
+    "lat": 49.8302493,
+    "lon": 23.9659085
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 254919313,
+    "from_way": 161115561,
+    "to_way": 790953982,
+    "lat": 49.8314712,
+    "lon": 23.9728344
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 254919313,
+    "from_way": 790953982,
+    "to_way": 73168756,
+    "lat": 49.8314712,
+    "lon": 23.9728344
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 254912963,
+    "from_way": 177229957,
+    "to_way": 490753918,
+    "lat": 49.832258,
+    "lon": 23.9772808
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 254912963,
+    "from_way": 24265998,
+    "to_way": 490753918,
+    "lat": 49.832258,
+    "lon": 23.9772808
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2072720867,
+    "from_way": 700427760,
+    "to_way": 700427760,
+    "lat": 49.8121726,
+    "lon": 23.9830167
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8241802426,
+    "from_way": 146366879,
+    "to_way": 146366879,
+    "lat": 49.8120746,
+    "lon": 23.9829818
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2072720861,
+    "from_way": 108282573,
+    "to_way": 108282573,
+    "lat": 49.811258,
+    "lon": 23.9835753
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2072720865,
+    "from_way": 747524820,
+    "to_way": 24161638,
+    "lat": 49.8119101,
+    "lon": 23.9851639
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2072720865,
+    "from_way": 196979934,
+    "to_way": 196979934,
+    "lat": 49.8119101,
+    "lon": 23.9851639
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2072720870,
+    "from_way": 182929955,
+    "to_way": 196979935,
+    "lat": 49.812947,
+    "lon": 23.9844976
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1888341391,
+    "from_way": 1169297320,
+    "to_way": 335054605,
+    "lat": 49.8278111,
+    "lon": 23.9524763
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1888341391,
+    "from_way": 335054605,
+    "to_way": 197138350,
+    "lat": 49.8278111,
+    "lon": 23.9524763
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 387998629,
+    "from_way": 179753977,
+    "to_way": 179753978,
+    "lat": 49.827988,
+    "lon": 23.9535173
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1589656164,
+    "from_way": 183556694,
+    "to_way": 183556695,
+    "lat": 49.8124661,
+    "lon": 23.9802437
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261710492,
+    "from_way": 183556697,
+    "to_way": 183556694,
+    "lat": 49.8123569,
+    "lon": 23.9809329
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1596335485,
+    "from_way": 183556693,
+    "to_way": 183556700,
+    "lat": 49.8121831,
+    "lon": 23.9822244
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1597599290,
+    "from_way": 183556696,
+    "to_way": 183556697,
+    "lat": 49.812311,
+    "lon": 23.9813302
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261710491,
+    "from_way": 183555569,
+    "to_way": 183556692,
+    "lat": 49.8130477,
+    "lon": 23.9780369
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1596335503,
+    "from_way": 183556691,
+    "to_way": 183556692,
+    "lat": 49.8129552,
+    "lon": 23.9783211
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1596335487,
+    "from_way": 183556700,
+    "to_way": 183556696,
+    "lat": 49.8122514,
+    "lon": 23.9816273
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 387998211,
+    "from_way": 183556698,
+    "to_way": 183556691,
+    "lat": 49.8127503,
+    "lon": 23.9790041
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 387998212,
+    "from_way": 183556695,
+    "to_way": 183556698,
+    "lat": 49.8125959,
+    "lon": 23.979609
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1928095515,
+    "from_way": 182457380,
+    "to_way": 1376409110,
+    "lat": 49.8648266,
+    "lon": 24.0401762
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2355728626,
+    "from_way": 1461638527,
+    "to_way": 226838302,
+    "lat": 49.8605002,
+    "lon": 24.0268376
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1594925457,
+    "from_way": 146218284,
+    "to_way": 1461854374,
+    "lat": 49.8607451,
+    "lon": 24.0276381
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2355728645,
+    "from_way": 226838310,
+    "to_way": 226838289,
+    "lat": 49.8644064,
+    "lon": 24.0370251
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 261714751,
+    "from_way": 146218281,
+    "to_way": 226838293,
+    "lat": 49.8619905,
+    "lon": 24.0290021
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1642037227,
+    "from_way": 151377254,
+    "to_way": 226838290,
+    "lat": 49.8599591,
+    "lon": 24.0266915
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 590089692,
+    "from_way": 146218269,
+    "to_way": 226838295,
+    "lat": 49.8615098,
+    "lon": 24.0284282
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2355728609,
+    "from_way": 226838309,
+    "to_way": 970322173,
+    "lat": 49.8597589,
+    "lon": 24.026919
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2355728648,
+    "from_way": 226838312,
+    "to_way": 226838296,
+    "lat": 49.8652346,
+    "lon": 24.0490761
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1968351491,
+    "from_way": 186137394,
+    "to_way": 226838298,
+    "lat": 49.8631067,
+    "lon": 24.0319287
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 262980520,
+    "from_way": 226838289,
+    "to_way": 858834110,
+    "lat": 49.8645513,
+    "lon": 24.038153
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2315130688,
+    "from_way": 226838285,
+    "to_way": 226838287,
+    "lat": 49.8652076,
+    "lon": 24.0494455
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2355728648,
+    "from_way": 226838296,
+    "to_way": 226838287,
+    "lat": 49.8652346,
+    "lon": 24.0490761
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1636996491,
+    "from_way": 226838299,
+    "to_way": 858834115,
+    "lat": 49.8639046,
+    "lon": 24.0342754
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1968351491,
+    "from_way": 226838298,
+    "to_way": 226838291,
+    "lat": 49.8631067,
+    "lon": 24.0319287
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2284836807,
+    "from_way": 226838290,
+    "to_way": 226838288,
+    "lat": 49.8598008,
+    "lon": 24.026478
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1594925471,
+    "from_way": 1492227041,
+    "to_way": 226838293,
+    "lat": 49.8623843,
+    "lon": 24.0298092
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1594925457,
+    "from_way": 1461854374,
+    "to_way": 226838292,
+    "lat": 49.8607451,
+    "lon": 24.0276381
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2355728647,
+    "from_way": 226838285,
+    "to_way": 874659781,
+    "lat": 49.8651709,
+    "lon": 24.0498855
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 13406401437,
+    "from_way": 1461854374,
+    "to_way": 226838297,
+    "lat": 49.8608801,
+    "lon": 24.0277776
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261714751,
+    "from_way": 226838293,
+    "to_way": 226838295,
+    "lat": 49.8619905,
+    "lon": 24.0290021
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2355728645,
+    "from_way": 226838289,
+    "to_way": 226838300,
+    "lat": 49.8644064,
+    "lon": 24.0370251
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 590089692,
+    "from_way": 226838295,
+    "to_way": 226838297,
+    "lat": 49.8615098,
+    "lon": 24.0284282
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1642037227,
+    "from_way": 226838290,
+    "to_way": 183463343,
+    "lat": 49.8599591,
+    "lon": 24.0266915
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1983075987,
+    "from_way": 187676136,
+    "to_way": 229275601,
+    "lat": 49.8073622,
+    "lon": 24.0704079
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1786365333,
+    "from_way": 593468671,
+    "to_way": 229275599,
+    "lat": 49.811042,
+    "lon": 24.0794904
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1650723560,
+    "from_way": 152246023,
+    "to_way": 229275607,
+    "lat": 49.8121981,
+    "lon": 24.079071
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 262068617,
+    "from_way": 187676137,
+    "to_way": 229275604,
+    "lat": 49.8073381,
+    "lon": 24.0710471
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1983077089,
+    "from_way": 187676318,
+    "to_way": 229275608,
+    "lat": 49.8071651,
+    "lon": 24.0746909
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1923546722,
+    "from_way": 182007680,
+    "to_way": 406182470,
+    "lat": 49.8083631,
+    "lon": 24.0779836
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1786365323,
+    "from_way": 167231686,
+    "to_way": 229275596,
+    "lat": 49.810119,
+    "lon": 24.0795293
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1923546722,
+    "from_way": 406182470,
+    "to_way": 298876056,
+    "lat": 49.8083631,
+    "lon": 24.0779836
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1983077089,
+    "from_way": 229275608,
+    "to_way": 867316084,
+    "lat": 49.8071651,
+    "lon": 24.0746909
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1786365333,
+    "from_way": 229275599,
+    "to_way": 165081638,
+    "lat": 49.811042,
+    "lon": 24.0794904
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1786365323,
+    "from_way": 229275596,
+    "to_way": 158820639,
+    "lat": 49.810119,
+    "lon": 24.0795293
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1983075985,
+    "from_way": 229275598,
+    "to_way": 229275601,
+    "lat": 49.807354,
+    "lon": 24.0706733
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1681534897,
+    "from_way": 1342366315,
+    "to_way": 229275602,
+    "lat": 49.8116455,
+    "lon": 24.0792778
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1650723560,
+    "from_way": 229275607,
+    "to_way": 229275602,
+    "lat": 49.8121981,
+    "lon": 24.079071
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 266710307,
+    "from_way": 1329190154,
+    "to_way": 229288439,
+    "lat": 49.7953038,
+    "lon": 24.0681666
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1528795873,
+    "from_way": 33075271,
+    "to_way": 177229961,
+    "lat": 49.7949017,
+    "lon": 24.0659874
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1528088275,
+    "from_way": 139371567,
+    "to_way": 229288441,
+    "lat": 49.7946908,
+    "lon": 24.06479
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1528795873,
+    "from_way": 177229961,
+    "to_way": 411694347,
+    "lat": 49.7949017,
+    "lon": 24.0659874
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1528088288,
+    "from_way": 229288440,
+    "to_way": 24527969,
+    "lat": 49.7955009,
+    "lon": 24.0693576
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1528088275,
+    "from_way": 229288441,
+    "to_way": 229288442,
+    "lat": 49.7946908,
+    "lon": 24.06479
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1702671784,
+    "from_way": 158026523,
+    "to_way": 859688410,
+    "lat": 49.8554972,
+    "lon": 24.0171599
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1021354651,
+    "from_way": 151377197,
+    "to_way": 152834787,
+    "lat": 49.8646016,
+    "lon": 24.00753
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1021354701,
+    "from_way": 87877352,
+    "to_way": 243681115,
+    "lat": 49.8618071,
+    "lon": 24.0023175
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 30513648,
+    "from_way": 282548250,
+    "to_way": 160806508,
+    "lat": 49.8253976,
+    "lon": 23.9897812
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2563307980,
+    "from_way": 249768980,
+    "to_way": 249768960,
+    "lat": 49.8776238,
+    "lon": 24.0630037
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2563307976,
+    "from_way": 249768967,
+    "to_way": 249768958,
+    "lat": 49.8772836,
+    "lon": 24.0640628
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1939580115,
+    "from_way": 659912141,
+    "to_way": 183556704,
+    "lat": 49.8040452,
+    "lon": 23.980997
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1939580115,
+    "from_way": 259806267,
+    "to_way": 187192507,
+    "lat": 49.8040452,
+    "lon": 23.980997
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2652626171,
+    "from_way": 259806271,
+    "to_way": 259806266,
+    "lat": 49.8075139,
+    "lon": 23.9818078
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1939580115,
+    "from_way": 187192507,
+    "to_way": 259806267,
+    "lat": 49.8040452,
+    "lon": 23.980997
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1939580115,
+    "from_way": 183556704,
+    "to_way": 659912141,
+    "lat": 49.8040452,
+    "lon": 23.980997
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2652626171,
+    "from_way": 259806266,
+    "to_way": 170265146,
+    "lat": 49.8075139,
+    "lon": 23.9818078
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 247274090,
+    "from_way": 22949214,
+    "to_way": 164793934,
+    "lat": 49.8760813,
+    "lon": 24.0626485
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2563307954,
+    "from_way": 729532174,
+    "to_way": 249768956,
+    "lat": 49.8735102,
+    "lon": 24.0603634
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2696866297,
+    "from_way": 264010692,
+    "to_way": 170142613,
+    "lat": 49.8729479,
+    "lon": 24.0598582
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2696866297,
+    "from_way": 170142613,
+    "to_way": 264010680,
+    "lat": 49.8729479,
+    "lon": 24.0598582
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1900586990,
+    "from_way": 170196910,
+    "to_way": 249768956,
+    "lat": 49.8738199,
+    "lon": 24.0606779
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 247274090,
+    "from_way": 183876157,
+    "to_way": 164793934,
+    "lat": 49.8760813,
+    "lon": 24.0626485
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1655668310,
+    "from_way": 870807618,
+    "to_way": 377144039,
+    "lat": 49.8115675,
+    "lon": 23.9885624
+  },
+  {
+    "restriction": "only_left_turn",
+    "via_node": 863255967,
+    "from_way": 183459848,
+    "to_way": 184794012,
+    "lat": 49.8049353,
+    "lon": 23.986527
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 528898895,
+    "from_way": 42365369,
+    "to_way": 244869570,
+    "lat": 49.856245,
+    "lon": 24.0198792
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2510492246,
+    "from_way": 243671276,
+    "to_way": 244869570,
+    "lat": 49.8560006,
+    "lon": 24.0190227
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 528898895,
+    "from_way": 244869570,
+    "to_way": 1340223316,
+    "lat": 49.856245,
+    "lon": 24.0198792
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 267159507,
+    "from_way": 177229962,
+    "to_way": 71747358,
+    "lat": 49.8147012,
+    "lon": 24.0197924
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2510492246,
+    "from_way": 244869570,
+    "to_way": 270898264,
+    "lat": 49.8560006,
+    "lon": 24.0190227
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 373164567,
+    "from_way": 277353745,
+    "to_way": 33868682,
+    "lat": 49.8150079,
+    "lon": 23.9856343
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 262972934,
+    "from_way": 184982036,
+    "to_way": 183459838,
+    "lat": 49.8051946,
+    "lon": 23.986587
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 395009857,
+    "from_way": 443992835,
+    "to_way": 277324653,
+    "lat": 49.8249458,
+    "lon": 23.9896618
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 341109256,
+    "from_way": 282548250,
+    "to_way": 1329196665,
+    "lat": 49.8258677,
+    "lon": 23.9898491
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1596335513,
+    "from_way": 459878610,
+    "to_way": 183555569,
+    "lat": 49.813273,
+    "lon": 23.9774727
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1596335513,
+    "from_way": 183555569,
+    "to_way": 642540452,
+    "lat": 49.813273,
+    "lon": 23.9774727
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 374457100,
+    "from_way": 244979781,
+    "to_way": 641602717,
+    "lat": 49.8401438,
+    "lon": 24.0119341
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261713224,
+    "from_way": 239290899,
+    "to_way": 696378835,
+    "lat": 49.8361494,
+    "lon": 24.0227668
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1640500377,
+    "from_way": 1330195738,
+    "to_way": 184213142,
+    "lat": 49.8371076,
+    "lon": 24.0218212
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262975405,
+    "from_way": 184982009,
+    "to_way": 24285745,
+    "lat": 49.8114985,
+    "lon": 23.9892467
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 262975405,
+    "from_way": 184982009,
+    "to_way": 264415411,
+    "lat": 49.8114985,
+    "lon": 23.9892467
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2432079736,
+    "from_way": 605812011,
+    "to_way": 374773227,
+    "lat": 49.8215342,
+    "lon": 23.9713735
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2432079736,
+    "from_way": 285692739,
+    "to_way": 374773227,
+    "lat": 49.8215342,
+    "lon": 23.9713735
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262068648,
+    "from_way": 48013368,
+    "to_way": 286142170,
+    "lat": 49.8281139,
+    "lon": 24.0709533
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262068648,
+    "from_way": 286142171,
+    "to_way": 48013368,
+    "lat": 49.8281139,
+    "lon": 24.0709533
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1271225139,
+    "from_way": 173302593,
+    "to_way": 286142170,
+    "lat": 49.8277388,
+    "lon": 24.0712796
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 262068648,
+    "from_way": 286142171,
+    "to_way": 286142170,
+    "lat": 49.8281139,
+    "lon": 24.0709533
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2563307988,
+    "from_way": 249768959,
+    "to_way": 158820638,
+    "lat": 49.8783558,
+    "lon": 24.0655359
+  },
+  {
+    "restriction": "only_left_turn",
+    "via_node": 30524789,
+    "from_way": 1066103470,
+    "to_way": 399701065,
+    "lat": 49.8420337,
+    "lon": 24.0353032
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1911363396,
+    "from_way": 1391142738,
+    "to_way": 294838437,
+    "lat": 49.8208063,
+    "lon": 24.0204407
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1911363396,
+    "from_way": 1391142738,
+    "to_way": 1391142738,
+    "lat": 49.8208063,
+    "lon": 24.0204407
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2977620534,
+    "from_way": 294202113,
+    "to_way": 335015018,
+    "lat": 49.8090226,
+    "lon": 24.0192207
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2977620534,
+    "from_way": 294202113,
+    "to_way": 294202113,
+    "lat": 49.8090226,
+    "lon": 24.0192207
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2977620534,
+    "from_way": 294838444,
+    "to_way": 294838444,
+    "lat": 49.8090226,
+    "lon": 24.0192207
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2977620534,
+    "from_way": 294838444,
+    "to_way": 294202113,
+    "lat": 49.8090226,
+    "lon": 24.0192207
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1180708913,
+    "from_way": 164932436,
+    "to_way": 164932436,
+    "lat": 49.8082276,
+    "lon": 24.0175201
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262066342,
+    "from_way": 164932439,
+    "to_way": 164932439,
+    "lat": 49.8082656,
+    "lon": 24.0167466
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1180709054,
+    "from_way": 164932456,
+    "to_way": 164932456,
+    "lat": 49.8045069,
+    "lon": 24.0185719
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1912662675,
+    "from_way": 180802073,
+    "to_way": 180802073,
+    "lat": 49.7980311,
+    "lon": 24.0169764
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 724207856,
+    "from_way": 1329196726,
+    "to_way": 1329196726,
+    "lat": 49.7965326,
+    "lon": 24.0166409
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1631324266,
+    "from_way": 150199131,
+    "to_way": 150199131,
+    "lat": 49.7921865,
+    "lon": 24.0156883
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1631324264,
+    "from_way": 842223546,
+    "to_way": 842223546,
+    "lat": 49.7921295,
+    "lon": 24.0159128
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1631324253,
+    "from_way": 150199136,
+    "to_way": 150199136,
+    "lat": 49.790147,
+    "lon": 24.0154799
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1932851421,
+    "from_way": 295106356,
+    "to_way": 295106356,
+    "lat": 49.8227018,
+    "lon": 23.9654482
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 387999236,
+    "from_way": 90204447,
+    "to_way": 295106358,
+    "lat": 49.8226605,
+    "lon": 23.9660581
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2987750649,
+    "from_way": 295105510,
+    "to_way": 295106358,
+    "lat": 49.82265,
+    "lon": 23.9662906
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1941131818,
+    "from_way": 183696843,
+    "to_way": 33868722,
+    "lat": 49.8226375,
+    "lon": 23.9665648
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2987750649,
+    "from_way": 295106359,
+    "to_way": 295105510,
+    "lat": 49.82265,
+    "lon": 23.9662906
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387999236,
+    "from_way": 90204447,
+    "to_way": 90204447,
+    "lat": 49.8226605,
+    "lon": 23.9660581
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387999236,
+    "from_way": 295106358,
+    "to_way": 295106358,
+    "lat": 49.8226605,
+    "lon": 23.9660581
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2987750649,
+    "from_way": 295106358,
+    "to_way": 295106358,
+    "lat": 49.82265,
+    "lon": 23.9662906
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1941131818,
+    "from_way": 295106359,
+    "to_way": 295106359,
+    "lat": 49.8226375,
+    "lon": 23.9665648
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1941131818,
+    "from_way": 295106359,
+    "to_way": 183696843,
+    "lat": 49.8226375,
+    "lon": 23.9665648
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1941131818,
+    "from_way": 33868722,
+    "to_way": 33868722,
+    "lat": 49.8226375,
+    "lon": 23.9665648
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262070348,
+    "from_way": 33868722,
+    "to_way": 628487755,
+    "lat": 49.8226235,
+    "lon": 23.9674211
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1941136195,
+    "from_way": 295106362,
+    "to_way": 295106362,
+    "lat": 49.8217248,
+    "lon": 23.9680531
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1941136195,
+    "from_way": 295106362,
+    "to_way": 183697356,
+    "lat": 49.8217248,
+    "lon": 23.9680531
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1941136195,
+    "from_way": 183697356,
+    "to_way": 183697356,
+    "lat": 49.8217248,
+    "lon": 23.9680531
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1941136195,
+    "from_way": 183697356,
+    "to_way": 295106366,
+    "lat": 49.8217248,
+    "lon": 23.9680531
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1941136195,
+    "from_way": 295106366,
+    "to_way": 295106366,
+    "lat": 49.8217248,
+    "lon": 23.9680531
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2987758580,
+    "from_way": 295106363,
+    "to_way": 295106363,
+    "lat": 49.8211547,
+    "lon": 23.9685471
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2987758580,
+    "from_way": 295106363,
+    "to_way": 295106364,
+    "lat": 49.8211547,
+    "lon": 23.9685471
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2987758580,
+    "from_way": 295106364,
+    "to_way": 295106364,
+    "lat": 49.8211547,
+    "lon": 23.9685471
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2432079736,
+    "from_way": 374773227,
+    "to_way": 374773227,
+    "lat": 49.8215342,
+    "lon": 23.9713735
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2987758580,
+    "from_way": 295106362,
+    "to_way": 295106362,
+    "lat": 49.8211547,
+    "lon": 23.9685471
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2987758580,
+    "from_way": 295106362,
+    "to_way": 295106363,
+    "lat": 49.8211547,
+    "lon": 23.9685471
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 818726202,
+    "from_way": 660141926,
+    "to_way": 660141926,
+    "lat": 49.8103152,
+    "lon": 23.9830434
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 818726521,
+    "from_way": 170265146,
+    "to_way": 170265146,
+    "lat": 49.8080521,
+    "lon": 23.9820247
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261713143,
+    "from_way": 297368675,
+    "to_way": 30800041,
+    "lat": 49.8292996,
+    "lon": 24.0320603
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1970408502,
+    "from_way": 593412106,
+    "to_way": 289565420,
+    "lat": 49.8144916,
+    "lon": 24.0754341
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1970408502,
+    "from_way": 289565420,
+    "to_way": 297444510,
+    "lat": 49.8144916,
+    "lon": 24.0754341
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1681495047,
+    "from_way": 593412104,
+    "to_way": 297448874,
+    "lat": 49.8150382,
+    "lon": 24.0733805
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1681536837,
+    "from_way": 155790520,
+    "to_way": 289553877,
+    "lat": 49.8148469,
+    "lon": 24.0740901
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1681536837,
+    "from_way": 289553877,
+    "to_way": 297448874,
+    "lat": 49.8148469,
+    "lon": 24.0740901
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3028421410,
+    "from_way": 1347203756,
+    "to_way": 298876056,
+    "lat": 49.8074794,
+    "lon": 24.0766397
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 3028421410,
+    "from_way": 298876056,
+    "to_way": 605946112,
+    "lat": 49.8074794,
+    "lon": 24.0766397
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 262068617,
+    "from_way": 229275604,
+    "to_way": 229275598,
+    "lat": 49.8073381,
+    "lon": 24.0710471
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1983075987,
+    "from_way": 229275601,
+    "to_way": 298891685,
+    "lat": 49.8073622,
+    "lon": 24.0704079
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 3028581721,
+    "from_way": 298891686,
+    "to_way": 164927719,
+    "lat": 49.8073574,
+    "lon": 24.0688844
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 3028581722,
+    "from_way": 298891685,
+    "to_way": 298891686,
+    "lat": 49.8073735,
+    "lon": 24.0693769
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3028581721,
+    "from_way": 298891687,
+    "to_way": 298891686,
+    "lat": 49.8073574,
+    "lon": 24.0688844
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3028581722,
+    "from_way": 298891688,
+    "to_way": 298891685,
+    "lat": 49.8073735,
+    "lon": 24.0693769
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1914078960,
+    "from_way": 180962574,
+    "to_way": 299446062,
+    "lat": 49.8136369,
+    "lon": 24.0785053
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1914078960,
+    "from_way": 299446062,
+    "to_way": 1373671974,
+    "lat": 49.8136369,
+    "lon": 24.0785053
+  },
+  {
+    "restriction": "only_left_turn",
+    "via_node": 254857907,
+    "from_way": 516697713,
+    "to_way": 163631289,
+    "lat": 49.8360223,
+    "lon": 24.0683716
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3058125174,
+    "from_way": 301720083,
+    "to_way": 179619164,
+    "lat": 49.8360051,
+    "lon": 24.0687821
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2979045012,
+    "from_way": 294317181,
+    "to_way": 678466706,
+    "lat": 49.8163125,
+    "lon": 24.0444965
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713608,
+    "from_way": 164792608,
+    "to_way": 164792608,
+    "lat": 49.8124524,
+    "lon": 24.0195536
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 387998185,
+    "from_way": 33868681,
+    "to_way": 325819403,
+    "lat": 49.8171825,
+    "lon": 23.9868473
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387998185,
+    "from_way": 372364483,
+    "to_way": 372364483,
+    "lat": 49.8171825,
+    "lon": 23.9868473
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 387998185,
+    "from_way": 325819403,
+    "to_way": 372364483,
+    "lat": 49.8171825,
+    "lon": 23.9868473
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1886820812,
+    "from_way": 276897055,
+    "to_way": 276897055,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1886820812,
+    "from_way": 276897055,
+    "to_way": 178318892,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1886820812,
+    "from_way": 325821416,
+    "to_way": 325821416,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1886820812,
+    "from_way": 325821416,
+    "to_way": 263339481,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1886820812,
+    "from_way": 263339481,
+    "to_way": 263339481,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1886820812,
+    "from_way": 263339481,
+    "to_way": 276897055,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 1886820812,
+    "from_way": 263339481,
+    "to_way": 178318892,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 1886820812,
+    "from_way": 178318892,
+    "to_way": 263339481,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1886820812,
+    "from_way": 178318892,
+    "to_way": 325821416,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1886820812,
+    "from_way": 178318892,
+    "to_way": 178318892,
+    "lat": 49.8198416,
+    "lon": 23.988132
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2818885761,
+    "from_way": 186738769,
+    "to_way": 186738769,
+    "lat": 49.8212211,
+    "lon": 23.9886013
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2818885761,
+    "from_way": 186738769,
+    "to_way": 325821417,
+    "lat": 49.8212211,
+    "lon": 23.9886013
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 374457100,
+    "from_way": 244979781,
+    "to_way": 244979781,
+    "lat": 49.8401438,
+    "lon": 24.0119341
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 254913246,
+    "from_way": 4774065,
+    "to_way": 327513182,
+    "lat": 49.8416267,
+    "lon": 24.022897
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 528898837,
+    "from_way": 42365363,
+    "to_way": 42365363,
+    "lat": 49.8438654,
+    "lon": 24.0182534
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1601329434,
+    "from_way": 146912022,
+    "to_way": 161248895,
+    "lat": 49.8198872,
+    "lon": 23.9695975
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1601329434,
+    "from_way": 327547516,
+    "to_way": 146912022,
+    "lat": 49.8198872,
+    "lon": 23.9695975
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262715449,
+    "from_way": 4774064,
+    "to_way": 490753872,
+    "lat": 49.8337872,
+    "lon": 23.9777189
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 262715449,
+    "from_way": 490753872,
+    "to_way": 4774064,
+    "lat": 49.8337872,
+    "lon": 23.9777189
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 818660934,
+    "from_way": 164932437,
+    "to_way": 604055872,
+    "lat": 49.8108617,
+    "lon": 23.9955632
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 821588748,
+    "from_way": 164932437,
+    "to_way": 842283390,
+    "lat": 49.8110007,
+    "lon": 23.9941846
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2977622973,
+    "from_way": 151862034,
+    "to_way": 335015036,
+    "lat": 49.8122074,
+    "lon": 24.0205825
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262065887,
+    "from_way": 24202502,
+    "to_way": 335015030,
+    "lat": 49.8124968,
+    "lon": 24.0188851
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 374095314,
+    "from_way": 33126068,
+    "to_way": 335054644,
+    "lat": 49.8238029,
+    "lon": 23.9332594
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261715905,
+    "from_way": 24162227,
+    "to_way": 335054650,
+    "lat": 49.8671031,
+    "lon": 24.0153949
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1652719398,
+    "from_way": 160089159,
+    "to_way": 152473759,
+    "lat": 49.8444989,
+    "lon": 24.0255568
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 590089662,
+    "from_way": 226838286,
+    "to_way": 880103552,
+    "lat": 49.8600904,
+    "lon": 24.0268808
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 590089662,
+    "from_way": 226838286,
+    "to_way": 226838286,
+    "lat": 49.8600904,
+    "lon": 24.0268808
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 475621851,
+    "from_way": 198186281,
+    "to_way": 1343350861,
+    "lat": 49.8400659,
+    "lon": 24.0336288
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 475621851,
+    "from_way": 198186281,
+    "to_way": 198186281,
+    "lat": 49.8400659,
+    "lon": 24.0336288
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3571628594,
+    "from_way": 351401893,
+    "to_way": 351401897,
+    "lat": 49.8177959,
+    "lon": 24.076883
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3571628594,
+    "from_way": 351401893,
+    "to_way": 351401893,
+    "lat": 49.8177959,
+    "lon": 24.076883
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 254857907,
+    "from_way": 163631289,
+    "to_way": 301720079,
+    "lat": 49.8360223,
+    "lon": 24.0683716
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1787967744,
+    "from_way": 24202635,
+    "to_way": 167407980,
+    "lat": 49.8073841,
+    "lon": 24.0560874
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 254913169,
+    "from_way": 253498832,
+    "to_way": 23541088,
+    "lat": 49.8432966,
+    "lon": 24.0229758
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1952974797,
+    "from_way": 368167617,
+    "to_way": 368167616,
+    "lat": 49.830497,
+    "lon": 23.9672914
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3720263243,
+    "from_way": 483710796,
+    "to_way": 1331308140,
+    "lat": 49.8276695,
+    "lon": 23.9517358
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 3720263243,
+    "from_way": 1331308140,
+    "to_way": 197138350,
+    "lat": 49.8276695,
+    "lon": 23.9517358
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1952974797,
+    "from_way": 368167616,
+    "to_way": 965385485,
+    "lat": 49.830497,
+    "lon": 23.9672914
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3339421363,
+    "from_way": 1087968235,
+    "to_way": 372364483,
+    "lat": 49.8177724,
+    "lon": 23.9871837
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262066338,
+    "from_way": 507072869,
+    "to_way": 294205447,
+    "lat": 49.8098844,
+    "lon": 24.0075201
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 262066338,
+    "from_way": 294205447,
+    "to_way": 507072869,
+    "lat": 49.8098844,
+    "lon": 24.0075201
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2977657067,
+    "from_way": 294205441,
+    "to_way": 377155448,
+    "lat": 49.809333,
+    "lon": 24.010214
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 259733805,
+    "from_way": 189445848,
+    "to_way": 24202702,
+    "lat": 49.7938818,
+    "lon": 24.0599331
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 259733805,
+    "from_way": 189445848,
+    "to_way": 189445848,
+    "lat": 49.7938818,
+    "lon": 24.0599331
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 386672651,
+    "from_way": 111611169,
+    "to_way": 111611169,
+    "lat": 49.8227163,
+    "lon": 24.0750186
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 386672651,
+    "from_way": 111611169,
+    "to_way": 882916194,
+    "lat": 49.8227163,
+    "lon": 24.0750186
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1903834636,
+    "from_way": 382070272,
+    "to_way": 382070284,
+    "lat": 49.8723536,
+    "lon": 23.9366266
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 268679119,
+    "from_way": 30799865,
+    "to_way": 24720508,
+    "lat": 49.8268233,
+    "lon": 24.0103949
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 443188745,
+    "from_way": 353623981,
+    "to_way": 57379050,
+    "lat": 49.8446418,
+    "lon": 24.0238341
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 443188745,
+    "from_way": 57379050,
+    "to_way": 57379050,
+    "lat": 49.8446418,
+    "lon": 24.0238341
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 30520855,
+    "from_way": 161898366,
+    "to_way": 160089162,
+    "lat": 49.8445801,
+    "lon": 24.0263483
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 1932851394,
+    "from_way": 182929955,
+    "to_way": 182929963,
+    "lat": 49.8133842,
+    "lon": 23.9847308
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1932851394,
+    "from_way": 182929955,
+    "to_way": 182929955,
+    "lat": 49.8133842,
+    "lon": 23.9847308
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 30525921,
+    "from_way": 164898120,
+    "to_way": 4775141,
+    "lat": 49.8434288,
+    "lon": 24.0285306
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 476666190,
+    "from_way": 228421143,
+    "to_way": 1456382162,
+    "lat": 49.8438482,
+    "lon": 24.0283423
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 476666561,
+    "from_way": 39762832,
+    "to_way": 39762876,
+    "lat": 49.8441966,
+    "lon": 24.028336
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 476665666,
+    "from_way": 186048369,
+    "to_way": 879822744,
+    "lat": 49.8429636,
+    "lon": 24.0287008
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 266710144,
+    "from_way": 489947068,
+    "to_way": 33075281,
+    "lat": 49.7939823,
+    "lon": 24.061136
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 4070550662,
+    "from_way": 404798143,
+    "to_way": 404798141,
+    "lat": 49.8636942,
+    "lon": 24.055101
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3781464441,
+    "from_way": 161220406,
+    "to_way": 161248896,
+    "lat": 49.8210177,
+    "lon": 23.9698839
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 4133170349,
+    "from_way": 411694357,
+    "to_way": 229288442,
+    "lat": 49.7948376,
+    "lon": 24.0656237
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 4133170349,
+    "from_way": 229288442,
+    "to_way": 411694347,
+    "lat": 49.7948376,
+    "lon": 24.0656237
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 1640780541,
+    "from_way": 413889634,
+    "to_way": 175024526,
+    "lat": 49.7851329,
+    "lon": 24.076553
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 259733805,
+    "from_way": 189445847,
+    "to_way": 189445847,
+    "lat": 49.7938818,
+    "lon": 24.0599331
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1897801988,
+    "from_way": 182424776,
+    "to_way": 182424776,
+    "lat": 49.8076201,
+    "lon": 24.0190845
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1897801988,
+    "from_way": 182424776,
+    "to_way": 874654978,
+    "lat": 49.8076201,
+    "lon": 24.0190845
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1897801988,
+    "from_way": 419593114,
+    "to_way": 419593114,
+    "lat": 49.8076201,
+    "lon": 24.0190845
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1812905597,
+    "from_way": 264010680,
+    "to_way": 264010680,
+    "lat": 49.8723642,
+    "lon": 24.0593558
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1812905597,
+    "from_way": 264010680,
+    "to_way": 170142848,
+    "lat": 49.8723642,
+    "lon": 24.0593558
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1642037304,
+    "from_way": 226838299,
+    "to_way": 226838299,
+    "lat": 49.8635568,
+    "lon": 24.0332533
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1642037304,
+    "from_way": 226838299,
+    "to_way": 166918492,
+    "lat": 49.8635568,
+    "lon": 24.0332533
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 30521804,
+    "from_way": 32597490,
+    "to_way": 1456164054,
+    "lat": 49.8398924,
+    "lon": 24.0265406
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3779807798,
+    "from_way": 427651269,
+    "to_way": 427651269,
+    "lat": 49.8163017,
+    "lon": 23.9310881
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3779807798,
+    "from_way": 427647574,
+    "to_way": 427647574,
+    "lat": 49.8163017,
+    "lon": 23.9310881
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 1809814981,
+    "from_way": 33868141,
+    "to_way": 169823323,
+    "lat": 49.8717784,
+    "lon": 23.9547921
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1809814981,
+    "from_way": 427794722,
+    "to_way": 169823323,
+    "lat": 49.8717784,
+    "lon": 23.9547921
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1809814981,
+    "from_way": 169823323,
+    "to_way": 169823323,
+    "lat": 49.8717784,
+    "lon": 23.9547921
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1021365453,
+    "from_way": 382070272,
+    "to_way": 253360863,
+    "lat": 49.8726796,
+    "lon": 23.9308994
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2466012250,
+    "from_way": 335054631,
+    "to_way": 238804037,
+    "lat": 49.8727246,
+    "lon": 23.9300253
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4382791551,
+    "from_way": 417537209,
+    "to_way": 417537209,
+    "lat": 49.8357493,
+    "lon": 24.0592813
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4382791551,
+    "from_way": 417537209,
+    "to_way": 440537910,
+    "lat": 49.8357493,
+    "lon": 24.0592813
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713143,
+    "from_way": 297368675,
+    "to_way": 297368675,
+    "lat": 49.8292996,
+    "lon": 24.0320603
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1316479663,
+    "from_way": 150199093,
+    "to_way": 150199093,
+    "lat": 49.7942222,
+    "lon": 24.0163888
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1316479663,
+    "from_way": 116867079,
+    "to_way": 116867079,
+    "lat": 49.7942222,
+    "lon": 24.0163888
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 268681391,
+    "from_way": 641236160,
+    "to_way": 161040415,
+    "lat": 49.8361532,
+    "lon": 24.0349446
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 268681391,
+    "from_way": 641236160,
+    "to_way": 641236160,
+    "lat": 49.8361532,
+    "lon": 24.0349446
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 4824565490,
+    "from_way": 490280383,
+    "to_way": 511853215,
+    "lat": 49.8105924,
+    "lon": 23.9982338
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1952325454,
+    "from_way": 184721901,
+    "to_way": 179619163,
+    "lat": 49.8320766,
+    "lon": 23.9762605
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4880768467,
+    "from_way": 496365044,
+    "to_way": 496365041,
+    "lat": 49.8124762,
+    "lon": 24.0192098
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 262065891,
+    "from_way": 496365041,
+    "to_way": 658613666,
+    "lat": 49.8121718,
+    "lon": 24.0195313
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1224079207,
+    "from_way": 502480130,
+    "to_way": 967026555,
+    "lat": 49.8233814,
+    "lon": 24.0382306
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1224079207,
+    "from_way": 502480130,
+    "to_way": 502480130,
+    "lat": 49.8233814,
+    "lon": 24.0382306
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1224079207,
+    "from_way": 158551382,
+    "to_way": 158551382,
+    "lat": 49.8233814,
+    "lon": 24.0382306
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1224079207,
+    "from_way": 967026555,
+    "to_way": 967026555,
+    "lat": 49.8233814,
+    "lon": 24.0382306
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1224079207,
+    "from_way": 967026555,
+    "to_way": 158551382,
+    "lat": 49.8233814,
+    "lon": 24.0382306
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 30524207,
+    "from_way": 121481096,
+    "to_way": 4774496,
+    "lat": 49.8447902,
+    "lon": 24.0386907
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 30508665,
+    "from_way": 280532315,
+    "to_way": 280532315,
+    "lat": 49.8258364,
+    "lon": 23.9908678
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 30513648,
+    "from_way": 282548250,
+    "to_way": 282548250,
+    "lat": 49.8253976,
+    "lon": 23.9897812
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 30513648,
+    "from_way": 160806509,
+    "to_way": 160806509,
+    "lat": 49.8253976,
+    "lon": 23.9897812
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4800516093,
+    "from_way": 487603736,
+    "to_way": 506043532,
+    "lat": 49.8489754,
+    "lon": 24.0834122
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 386687230,
+    "from_way": 506043533,
+    "to_way": 608832612,
+    "lat": 49.8488788,
+    "lon": 24.0835406
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 386687953,
+    "from_way": 506057216,
+    "to_way": 506057216,
+    "lat": 49.8511638,
+    "lon": 24.0631879
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4763063912,
+    "from_way": 150840791,
+    "to_way": 150840791,
+    "lat": 49.8510498,
+    "lon": 24.0629378
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 386687264,
+    "from_way": 506057219,
+    "to_way": 506057219,
+    "lat": 49.8510436,
+    "lon": 24.0631681
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3609406654,
+    "from_way": 513696180,
+    "to_way": 513696180,
+    "lat": 49.8347921,
+    "lon": 24.0075204
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3738015520,
+    "from_way": 513696184,
+    "to_way": 513696184,
+    "lat": 49.8346829,
+    "lon": 24.0072642
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3007022422,
+    "from_way": 1172196784,
+    "to_way": 1172196784,
+    "lat": 49.83486,
+    "lon": 24.0070604
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 30513653,
+    "from_way": 179183358,
+    "to_way": 372364482,
+    "lat": 49.8183776,
+    "lon": 23.9875171
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1897801988,
+    "from_way": 874654978,
+    "to_way": 419593114,
+    "lat": 49.8076201,
+    "lon": 24.0190845
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4880768492,
+    "from_way": 164792608,
+    "to_way": 164792608,
+    "lat": 49.8128731,
+    "lon": 24.0195931
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4880768492,
+    "from_way": 496365035,
+    "to_way": 496365035,
+    "lat": 49.8128731,
+    "lon": 24.0195931
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4880768492,
+    "from_way": 164792608,
+    "to_way": 496365044,
+    "lat": 49.8128731,
+    "lon": 24.0195931
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262065891,
+    "from_way": 658613666,
+    "to_way": 658613666,
+    "lat": 49.8121718,
+    "lon": 24.0195313
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262068650,
+    "from_way": 501849997,
+    "to_way": 501849997,
+    "lat": 49.8303195,
+    "lon": 24.0690723
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 262068650,
+    "from_way": 501849997,
+    "to_way": 448422956,
+    "lat": 49.8303195,
+    "lon": 24.0690723
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262068650,
+    "from_way": 501849997,
+    "to_way": 500543724,
+    "lat": 49.8303195,
+    "lon": 24.0690723
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4501458476,
+    "from_way": 501849996,
+    "to_way": 501849996,
+    "lat": 49.8304668,
+    "lon": 24.0689173
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4925293831,
+    "from_way": 501849996,
+    "to_way": 501849996,
+    "lat": 49.8305951,
+    "lon": 24.0687293
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4925293831,
+    "from_way": 511579675,
+    "to_way": 511579675,
+    "lat": 49.8305951,
+    "lon": 24.0687293
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4925293830,
+    "from_way": 540088186,
+    "to_way": 540088186,
+    "lat": 49.8300005,
+    "lon": 24.0693433
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3013607478,
+    "from_way": 973040510,
+    "to_way": 973040510,
+    "lat": 49.8356425,
+    "lon": 24.0683106
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3013607478,
+    "from_way": 301720081,
+    "to_way": 301720083,
+    "lat": 49.8356425,
+    "lon": 24.0683106
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3058125164,
+    "from_way": 301720081,
+    "to_way": 301720081,
+    "lat": 49.8357567,
+    "lon": 24.0683299
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3058125164,
+    "from_way": 516697713,
+    "to_way": 516697713,
+    "lat": 49.8357567,
+    "lon": 24.0683299
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3058125164,
+    "from_way": 301720082,
+    "to_way": 516697713,
+    "lat": 49.8357567,
+    "lon": 24.0683299
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4880768480,
+    "from_way": 496365045,
+    "to_way": 496365046,
+    "lat": 49.812324,
+    "lon": 24.0202144
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4880768480,
+    "from_way": 496365037,
+    "to_way": 496365037,
+    "lat": 49.812324,
+    "lon": 24.0202144
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2977622973,
+    "from_way": 496365037,
+    "to_way": 496365037,
+    "lat": 49.8122074,
+    "lon": 24.0205825
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 451847569,
+    "from_way": 162097139,
+    "to_way": 162097139,
+    "lat": 49.8165639,
+    "lon": 24.050395
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5487919778,
+    "from_way": 496365035,
+    "to_way": 496365035,
+    "lat": 49.8135414,
+    "lon": 24.0196637
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1635588098,
+    "from_way": 527163745,
+    "to_way": 527163745,
+    "lat": 49.8130168,
+    "lon": 24.0605537
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1635588098,
+    "from_way": 150669763,
+    "to_way": 150669763,
+    "lat": 49.8130168,
+    "lon": 24.0605537
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1635588098,
+    "from_way": 183550365,
+    "to_way": 183550365,
+    "lat": 49.8130168,
+    "lon": 24.0605537
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713135,
+    "from_way": 641282950,
+    "to_way": 178228709,
+    "lat": 49.8275932,
+    "lon": 24.0338982
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 361460952,
+    "from_way": 137887880,
+    "to_way": 32232664,
+    "lat": 49.8079804,
+    "lon": 24.0508303
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 361460952,
+    "from_way": 137887880,
+    "to_way": 32232493,
+    "lat": 49.8079804,
+    "lon": 24.0508303
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3779518345,
+    "from_way": 374557822,
+    "to_way": 533725554,
+    "lat": 49.8117059,
+    "lon": 23.9871897
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4538323026,
+    "from_way": 457733923,
+    "to_way": 533941851,
+    "lat": 49.8118312,
+    "lon": 23.9859462
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 395022769,
+    "from_way": 712454097,
+    "to_way": 161376049,
+    "lat": 49.8352917,
+    "lon": 23.9769537
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 441595242,
+    "from_way": 549893089,
+    "to_way": 150548607,
+    "lat": 49.8360624,
+    "lon": 24.0677344
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2044118563,
+    "from_way": 163631289,
+    "to_way": 301720082,
+    "lat": 49.8360394,
+    "lon": 24.0680424
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 268681391,
+    "from_way": 641241927,
+    "to_way": 161040415,
+    "lat": 49.8361532,
+    "lon": 24.0349446
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 268681391,
+    "from_way": 448679271,
+    "to_way": 161040415,
+    "lat": 49.8361532,
+    "lon": 24.0349446
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 268681391,
+    "from_way": 351960537,
+    "to_way": 448679271,
+    "lat": 49.8361532,
+    "lon": 24.0349446
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 268681391,
+    "from_way": 351960537,
+    "to_way": 161040415,
+    "lat": 49.8361532,
+    "lon": 24.0349446
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1702671784,
+    "from_way": 859688410,
+    "to_way": 859688410,
+    "lat": 49.8554972,
+    "lon": 24.0171599
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1702671784,
+    "from_way": 859688410,
+    "to_way": 158026523,
+    "lat": 49.8554972,
+    "lon": 24.0171599
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262069070,
+    "from_way": 613915788,
+    "to_way": 24202767,
+    "lat": 49.8159631,
+    "lon": 24.0621164
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1701303939,
+    "from_way": 438537224,
+    "to_way": 304648813,
+    "lat": 49.8158493,
+    "lon": 24.0614021
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262068944,
+    "from_way": 404724421,
+    "to_way": 158820637,
+    "lat": 49.8162276,
+    "lon": 24.0617201
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262069070,
+    "from_way": 304648810,
+    "to_way": 304648810,
+    "lat": 49.8159631,
+    "lon": 24.0621164
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1701303939,
+    "from_way": 1239916657,
+    "to_way": 1239916657,
+    "lat": 49.8158493,
+    "lon": 24.0614021
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262068944,
+    "from_way": 304648811,
+    "to_way": 304648811,
+    "lat": 49.8162276,
+    "lon": 24.0617201
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 5933402265,
+    "from_way": 628487756,
+    "to_way": 628487755,
+    "lat": 49.82422,
+    "lon": 23.9675767
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 356265029,
+    "from_way": 31820035,
+    "to_way": 31820035,
+    "lat": 49.8102162,
+    "lon": 24.046245
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 356265029,
+    "from_way": 434450530,
+    "to_way": 434450530,
+    "lat": 49.8102162,
+    "lon": 24.046245
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 9954237468,
+    "from_way": 434450530,
+    "to_way": 434450530,
+    "lat": 49.810221,
+    "lon": 24.0465163
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 9954237468,
+    "from_way": 32232382,
+    "to_way": 32232382,
+    "lat": 49.810221,
+    "lon": 24.0465163
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1631324151,
+    "from_way": 396101776,
+    "to_way": 164932466,
+    "lat": 49.7742157,
+    "lon": 24.0140771
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 254912963,
+    "from_way": 24265998,
+    "to_way": 177229957,
+    "lat": 49.832258,
+    "lon": 23.9772808
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1677922646,
+    "from_way": 155386526,
+    "to_way": 155386526,
+    "lat": 49.8165182,
+    "lon": 24.0773782
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6358359893,
+    "from_way": 679049999,
+    "to_way": 679050469,
+    "lat": 49.8504907,
+    "lon": 24.0229584
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6358359892,
+    "from_way": 679050469,
+    "to_way": 679049998,
+    "lat": 49.8504993,
+    "lon": 24.0226715
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6358359898,
+    "from_way": 679050471,
+    "to_way": 679050000,
+    "lat": 49.8505116,
+    "lon": 24.022186
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5667420434,
+    "from_way": 594309384,
+    "to_way": 594309384,
+    "lat": 49.8148817,
+    "lon": 24.0458545
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 247274095,
+    "from_way": 382070245,
+    "to_way": 164793934,
+    "lat": 49.8744472,
+    "lon": 24.0612337
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 6814149300,
+    "from_way": 727102311,
+    "to_way": 382070245,
+    "lat": 49.8743347,
+    "lon": 24.0611413
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1638973728,
+    "from_way": 151059996,
+    "to_way": 727231750,
+    "lat": 49.8187843,
+    "lon": 23.9877184
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4824565490,
+    "from_way": 511853215,
+    "to_way": 490280383,
+    "lat": 49.8105924,
+    "lon": 23.9982338
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 257495110,
+    "from_way": 513696185,
+    "to_way": 46949190,
+    "lat": 49.83544,
+    "lon": 24.0052794
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 341109256,
+    "from_way": 1329196665,
+    "to_way": 282548250,
+    "lat": 49.8258677,
+    "lon": 23.9898491
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 30513648,
+    "from_way": 4773702,
+    "to_way": 160806509,
+    "lat": 49.8253976,
+    "lon": 23.9897812
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 411288726,
+    "from_way": 34400494,
+    "to_way": 753279112,
+    "lat": 49.8274568,
+    "lon": 23.9900335
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 341104633,
+    "from_way": 310849143,
+    "to_way": 158551394,
+    "lat": 49.8323527,
+    "lon": 24.0120207
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1182557328,
+    "from_way": 164932439,
+    "to_way": 102404504,
+    "lat": 49.8082939,
+    "lon": 24.0162512
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1182557328,
+    "from_way": 164932439,
+    "to_way": 164932439,
+    "lat": 49.8082939,
+    "lon": 24.0162512
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5483582426,
+    "from_way": 1392734584,
+    "to_way": 767483636,
+    "lat": 49.8081818,
+    "lon": 24.0184402
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1316479664,
+    "from_way": 768496873,
+    "to_way": 165011696,
+    "lat": 49.8016987,
+    "lon": 24.0200083
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1765932788,
+    "from_way": 165011696,
+    "to_way": 165011723,
+    "lat": 49.8015986,
+    "lon": 24.0208457
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6176566021,
+    "from_way": 772404719,
+    "to_way": 659705261,
+    "lat": 49.8030118,
+    "lon": 24.0182455
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6176566021,
+    "from_way": 772404719,
+    "to_way": 772404719,
+    "lat": 49.8030118,
+    "lon": 24.0182455
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 989370136,
+    "from_way": 1172196795,
+    "to_way": 1172196795,
+    "lat": 49.8346933,
+    "lon": 24.015721
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387999264,
+    "from_way": 874557505,
+    "to_way": 874557505,
+    "lat": 49.8190259,
+    "lon": 23.9640961
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 387999264,
+    "from_way": 874557505,
+    "to_way": 1125710832,
+    "lat": 49.8190259,
+    "lon": 23.9640961
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387999264,
+    "from_way": 642532630,
+    "to_way": 642532630,
+    "lat": 49.8190259,
+    "lon": 23.9640961
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387999264,
+    "from_way": 1125710832,
+    "to_way": 1125710832,
+    "lat": 49.8190259,
+    "lon": 23.9640961
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 387999264,
+    "from_way": 1125710832,
+    "to_way": 642532630,
+    "lat": 49.8190259,
+    "lon": 23.9640961
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6370444165,
+    "from_way": 785361315,
+    "to_way": 785361315,
+    "lat": 49.8177363,
+    "lon": 23.960162
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6370444165,
+    "from_way": 680361010,
+    "to_way": 785361315,
+    "lat": 49.8177363,
+    "lon": 23.960162
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6370444165,
+    "from_way": 680361010,
+    "to_way": 680361010,
+    "lat": 49.8177363,
+    "lon": 23.960162
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6370444165,
+    "from_way": 642532635,
+    "to_way": 680361010,
+    "lat": 49.8177363,
+    "lon": 23.960162
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6370444165,
+    "from_way": 642532635,
+    "to_way": 642532635,
+    "lat": 49.8177363,
+    "lon": 23.960162
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 923032422,
+    "from_way": 161220398,
+    "to_way": 161220404,
+    "lat": 49.8169761,
+    "lon": 23.9573376
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 923032422,
+    "from_way": 286141092,
+    "to_way": 161220404,
+    "lat": 49.8169761,
+    "lon": 23.9573376
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3900426589,
+    "from_way": 1169297315,
+    "to_way": 790953982,
+    "lat": 49.8313508,
+    "lon": 23.9721502
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7568878971,
+    "from_way": 809484815,
+    "to_way": 809484569,
+    "lat": 49.8298516,
+    "lon": 24.0079691
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1180708999,
+    "from_way": 164932447,
+    "to_way": 102283465,
+    "lat": 49.8085689,
+    "lon": 24.0141977
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5182416672,
+    "from_way": 812437004,
+    "to_way": 534342644,
+    "lat": 49.8118356,
+    "lon": 23.985903
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1655668310,
+    "from_way": 377144039,
+    "to_way": 870807618,
+    "lat": 49.8115675,
+    "lon": 23.9885624
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1182557328,
+    "from_way": 164932441,
+    "to_way": 165011725,
+    "lat": 49.8082939,
+    "lon": 24.0162512
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 4673749222,
+    "from_way": 473200432,
+    "to_way": 816998896,
+    "lat": 49.8250742,
+    "lon": 24.0747117
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 7306779306,
+    "from_way": 782478444,
+    "to_way": 830832723,
+    "lat": 49.8698194,
+    "lon": 23.9474176
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261715905,
+    "from_way": 464305610,
+    "to_way": 335054650,
+    "lat": 49.8671031,
+    "lon": 24.0153949
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3805242780,
+    "from_way": 164932448,
+    "to_way": 377147901,
+    "lat": 49.8107893,
+    "lon": 23.996281
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3805242780,
+    "from_way": 164932448,
+    "to_way": 164932448,
+    "lat": 49.8107893,
+    "lon": 23.996281
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5483582426,
+    "from_way": 164932443,
+    "to_way": 1392734584,
+    "lat": 49.8081818,
+    "lon": 24.0184402
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5483582426,
+    "from_way": 164932443,
+    "to_way": 164932443,
+    "lat": 49.8081818,
+    "lon": 24.0184402
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 384971273,
+    "from_way": 182450433,
+    "to_way": 832288570,
+    "lat": 49.8573531,
+    "lon": 24.0228016
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 384971273,
+    "from_way": 182450433,
+    "to_way": 182450433,
+    "lat": 49.8573531,
+    "lon": 24.0228016
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 384971273,
+    "from_way": 182450437,
+    "to_way": 182450437,
+    "lat": 49.8573531,
+    "lon": 24.0228016
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 384971273,
+    "from_way": 182450437,
+    "to_way": 179418504,
+    "lat": 49.8573531,
+    "lon": 24.0228016
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1652719601,
+    "from_way": 641524962,
+    "to_way": 295016334,
+    "lat": 49.8504708,
+    "lon": 24.0244666
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1652719601,
+    "from_way": 339104306,
+    "to_way": 85732800,
+    "lat": 49.8504708,
+    "lon": 24.0244666
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713752,
+    "from_way": 295016334,
+    "to_way": 295016334,
+    "lat": 49.850482,
+    "lon": 24.0246573
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 7706952364,
+    "from_way": 825390444,
+    "to_way": 825390445,
+    "lat": 49.8700289,
+    "lon": 24.0216703
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1589656190,
+    "from_way": 141973309,
+    "to_way": 642532630,
+    "lat": 49.819253,
+    "lon": 23.9647712
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1589656190,
+    "from_way": 141973309,
+    "to_way": 141973309,
+    "lat": 49.819253,
+    "lon": 23.9647712
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1589656190,
+    "from_way": 642532630,
+    "to_way": 642532630,
+    "lat": 49.819253,
+    "lon": 23.9647712
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1589656190,
+    "from_way": 835447205,
+    "to_way": 141973309,
+    "lat": 49.819253,
+    "lon": 23.9647712
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1589656190,
+    "from_way": 835447205,
+    "to_way": 835447205,
+    "lat": 49.819253,
+    "lon": 23.9647712
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7296781131,
+    "from_way": 808717736,
+    "to_way": 835447206,
+    "lat": 49.8202294,
+    "lon": 23.9675685
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296781131,
+    "from_way": 808717736,
+    "to_way": 808717736,
+    "lat": 49.8202294,
+    "lon": 23.9675685
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296781131,
+    "from_way": 835447206,
+    "to_way": 835447206,
+    "lat": 49.8202294,
+    "lon": 23.9675685
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3781220330,
+    "from_way": 835447206,
+    "to_way": 835447206,
+    "lat": 49.8202595,
+    "lon": 23.967655
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296781129,
+    "from_way": 808717736,
+    "to_way": 808717736,
+    "lat": 49.8203813,
+    "lon": 23.9680051
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7296781129,
+    "from_way": 808717736,
+    "to_way": 835447208,
+    "lat": 49.8203813,
+    "lon": 23.9680051
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3781220330,
+    "from_way": 374745703,
+    "to_way": 835447206,
+    "lat": 49.8202595,
+    "lon": 23.967655
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3781220330,
+    "from_way": 374745703,
+    "to_way": 374745703,
+    "lat": 49.8202595,
+    "lon": 23.967655
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7296781131,
+    "from_way": 374743869,
+    "to_way": 808717736,
+    "lat": 49.8202294,
+    "lon": 23.9675685
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296781131,
+    "from_way": 374743869,
+    "to_way": 374743869,
+    "lat": 49.8202294,
+    "lon": 23.9675685
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7296781129,
+    "from_way": 835447207,
+    "to_way": 808717736,
+    "lat": 49.8203813,
+    "lon": 23.9680051
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296781129,
+    "from_way": 835447207,
+    "to_way": 835447207,
+    "lat": 49.8203813,
+    "lon": 23.9680051
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3781220330,
+    "from_way": 835447207,
+    "to_way": 835447207,
+    "lat": 49.8202595,
+    "lon": 23.967655
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2987758581,
+    "from_way": 160752649,
+    "to_way": 462680872,
+    "lat": 49.8219446,
+    "lon": 23.967873
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2987758581,
+    "from_way": 160752649,
+    "to_way": 160752649,
+    "lat": 49.8219446,
+    "lon": 23.967873
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2987758581,
+    "from_way": 295106366,
+    "to_way": 295106366,
+    "lat": 49.8219446,
+    "lon": 23.967873
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2987758581,
+    "from_way": 462680872,
+    "to_way": 462680872,
+    "lat": 49.8219446,
+    "lon": 23.967873
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2987758581,
+    "from_way": 462680872,
+    "to_way": 295106366,
+    "lat": 49.8219446,
+    "lon": 23.967873
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1687094795,
+    "from_way": 835324555,
+    "to_way": 835324555,
+    "lat": 49.8227824,
+    "lon": 23.9644962
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4764543905,
+    "from_way": 835324555,
+    "to_way": 835324555,
+    "lat": 49.8225503,
+    "lon": 23.9644562
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1553881053,
+    "from_way": 141957542,
+    "to_way": 141957542,
+    "lat": 49.8228726,
+    "lon": 23.9634978
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1553881053,
+    "from_way": 835447209,
+    "to_way": 835447209,
+    "lat": 49.8228726,
+    "lon": 23.9634978
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1553881053,
+    "from_way": 835447212,
+    "to_way": 835447212,
+    "lat": 49.8228726,
+    "lon": 23.9634978
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1687094809,
+    "from_way": 1329196653,
+    "to_way": 1329196653,
+    "lat": 49.8229499,
+    "lon": 23.9626429
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1687094809,
+    "from_way": 835447212,
+    "to_way": 835447212,
+    "lat": 49.8229499,
+    "lon": 23.9626429
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1687094809,
+    "from_way": 835447213,
+    "to_way": 835447213,
+    "lat": 49.8229499,
+    "lon": 23.9626429
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296409615,
+    "from_way": 835324551,
+    "to_way": 835324551,
+    "lat": 49.8230441,
+    "lon": 23.9615996
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296409615,
+    "from_way": 835447213,
+    "to_way": 835447213,
+    "lat": 49.8230441,
+    "lon": 23.9615996
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296409615,
+    "from_way": 835447214,
+    "to_way": 835447214,
+    "lat": 49.8230441,
+    "lon": 23.9615996
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1607982636,
+    "from_way": 147598609,
+    "to_way": 147598609,
+    "lat": 49.8036417,
+    "lon": 24.0001728
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1607982637,
+    "from_way": 147598609,
+    "to_way": 147598609,
+    "lat": 49.8038226,
+    "lon": 24.0002123
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 257496304,
+    "from_way": 65983624,
+    "to_way": 65983624,
+    "lat": 49.8035835,
+    "lon": 24.0024499
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 257496534,
+    "from_way": 65983624,
+    "to_way": 65983624,
+    "lat": 49.8034091,
+    "lon": 24.0024033
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 1652719398,
+    "from_way": 462701393,
+    "to_way": 152451713,
+    "lat": 49.8444989,
+    "lon": 24.0255568
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1533023044,
+    "from_way": 139896956,
+    "to_way": 641524961,
+    "lat": 49.8536821,
+    "lon": 24.0230956
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261715315,
+    "from_way": 184780170,
+    "to_way": 641524961,
+    "lat": 49.853769,
+    "lon": 24.0232263
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1652719483,
+    "from_way": 769141115,
+    "to_way": 152453104,
+    "lat": 49.8463974,
+    "lon": 24.0253678
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 528898848,
+    "from_way": 161250663,
+    "to_way": 152453104,
+    "lat": 49.8463946,
+    "lon": 24.0255317
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 821588748,
+    "from_way": 164932437,
+    "to_way": 164932437,
+    "lat": 49.8110007,
+    "lon": 23.9941846
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 821588748,
+    "from_way": 660237510,
+    "to_way": 660237510,
+    "lat": 49.8110007,
+    "lon": 23.9941846
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1601328983,
+    "from_way": 146912082,
+    "to_way": 184982007,
+    "lat": 49.8056115,
+    "lon": 23.9866708
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7297033054,
+    "from_way": 842283391,
+    "to_way": 842283391,
+    "lat": 49.8319024,
+    "lon": 23.9753023
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7297033054,
+    "from_way": 842283391,
+    "to_way": 781567846,
+    "lat": 49.8319024,
+    "lon": 23.9753023
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7297033054,
+    "from_way": 1502873981,
+    "to_way": 1502873981,
+    "lat": 49.8319024,
+    "lon": 23.9753023
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7297033054,
+    "from_way": 781567846,
+    "to_way": 781567846,
+    "lat": 49.8319024,
+    "lon": 23.9753023
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7297033054,
+    "from_way": 781567846,
+    "to_way": 1502873981,
+    "lat": 49.8319024,
+    "lon": 23.9753023
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5182420138,
+    "from_way": 534342967,
+    "to_way": 533941851,
+    "lat": 49.8117174,
+    "lon": 23.9870758
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5182416672,
+    "from_way": 812437004,
+    "to_way": 812437004,
+    "lat": 49.8118356,
+    "lon": 23.985903
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4538323026,
+    "from_way": 812437004,
+    "to_way": 812437004,
+    "lat": 49.8118312,
+    "lon": 23.9859462
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4538323021,
+    "from_way": 533725554,
+    "to_way": 533421677,
+    "lat": 49.8116688,
+    "lon": 23.9875578
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7296591070,
+    "from_way": 843476942,
+    "to_way": 781518576,
+    "lat": 49.811639,
+    "lon": 23.9878529
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296591070,
+    "from_way": 843476942,
+    "to_way": 843476942,
+    "lat": 49.811639,
+    "lon": 23.9878529
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1655668310,
+    "from_way": 377144039,
+    "to_way": 377144039,
+    "lat": 49.8115675,
+    "lon": 23.9885624
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5182416672,
+    "from_way": 196979934,
+    "to_way": 196979934,
+    "lat": 49.8118356,
+    "lon": 23.985903
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4538323026,
+    "from_way": 812437004,
+    "to_way": 457733923,
+    "lat": 49.8118312,
+    "lon": 23.9859462
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7646428012,
+    "from_way": 848365289,
+    "to_way": 848365289,
+    "lat": 49.8103444,
+    "lon": 24.0007743
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7646428012,
+    "from_way": 848365289,
+    "to_way": 818781979,
+    "lat": 49.8103444,
+    "lon": 24.0007743
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 7924991899,
+    "from_way": 849434476,
+    "to_way": 849434478,
+    "lat": 49.8659724,
+    "lon": 24.0527027
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 7924991937,
+    "from_way": 849434480,
+    "to_way": 849434482,
+    "lat": 49.8658666,
+    "lon": 24.0530856
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7706952361,
+    "from_way": 833439902,
+    "to_way": 833439901,
+    "lat": 49.8699332,
+    "lon": 24.0213992
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 7706952361,
+    "from_way": 335054642,
+    "to_way": 833439901,
+    "lat": 49.8699332,
+    "lon": 24.0213992
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7924991903,
+    "from_way": 170142617,
+    "to_way": 170142617,
+    "lat": 49.8656767,
+    "lon": 24.0536583
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1812905597,
+    "from_way": 170142848,
+    "to_way": 264010680,
+    "lat": 49.8723642,
+    "lon": 24.0593558
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1763243247,
+    "from_way": 164712329,
+    "to_way": 170142615,
+    "lat": 49.8709516,
+    "lon": 24.0581716
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1763243247,
+    "from_way": 170142615,
+    "to_way": 170142616,
+    "lat": 49.8709516,
+    "lon": 24.0581716
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1812905589,
+    "from_way": 170142857,
+    "to_way": 170142614,
+    "lat": 49.8706698,
+    "lon": 24.0579296
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1812905589,
+    "from_way": 170142614,
+    "to_way": 170142616,
+    "lat": 49.8706698,
+    "lon": 24.0579296
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2563307937,
+    "from_way": 249768996,
+    "to_way": 170142618,
+    "lat": 49.8695148,
+    "lon": 24.0569329
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2563307937,
+    "from_way": 170142618,
+    "to_way": 858834104,
+    "lat": 49.8695148,
+    "lon": 24.0569329
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 4815149209,
+    "from_way": 489251608,
+    "to_way": 335054587,
+    "lat": 49.8669215,
+    "lon": 24.0547298
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 4815149209,
+    "from_way": 335054587,
+    "to_way": 858834103,
+    "lat": 49.8669215,
+    "lon": 24.0547298
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1763426936,
+    "from_way": 164735201,
+    "to_way": 858834103,
+    "lat": 49.8661377,
+    "lon": 24.0540463
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 7924991903,
+    "from_way": 858834099,
+    "to_way": 170142617,
+    "lat": 49.8656767,
+    "lon": 24.0536583
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 5585781403,
+    "from_way": 858834107,
+    "to_way": 226838296,
+    "lat": 49.865241,
+    "lon": 24.0490155
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 4396621480,
+    "from_way": 953736655,
+    "to_way": 226838294,
+    "lat": 49.8651385,
+    "lon": 24.0430947
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 4396621480,
+    "from_way": 226838294,
+    "to_way": 858834108,
+    "lat": 49.8651385,
+    "lon": 24.0430947
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 7996740877,
+    "from_way": 857744961,
+    "to_way": 858834108,
+    "lat": 49.8650865,
+    "lon": 24.0426381
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 7996740877,
+    "from_way": 858834108,
+    "to_way": 858834109,
+    "lat": 49.8650865,
+    "lon": 24.0426381
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1928095514,
+    "from_way": 644350863,
+    "to_way": 858834110,
+    "lat": 49.864618,
+    "lon": 24.0386803
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 5022838246,
+    "from_way": 611984791,
+    "to_way": 1190803006,
+    "lat": 49.8640487,
+    "lon": 24.0347759
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 5022838246,
+    "from_way": 1190803006,
+    "to_way": 858834114,
+    "lat": 49.8640487,
+    "lon": 24.0347759
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 409506253,
+    "from_way": 165081640,
+    "to_way": 34908892,
+    "lat": 49.8291462,
+    "lon": 24.0453251
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 8084242224,
+    "from_way": 867265001,
+    "to_way": 867265002,
+    "lat": 49.8068397,
+    "lon": 24.0635528
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8084242224,
+    "from_way": 867265001,
+    "to_way": 867265001,
+    "lat": 49.8068397,
+    "lon": 24.0635528
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 8084242224,
+    "from_way": 867265002,
+    "to_way": 867265001,
+    "lat": 49.8068397,
+    "lon": 24.0635528
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8084242224,
+    "from_way": 24202746,
+    "to_way": 24202746,
+    "lat": 49.8068397,
+    "lon": 24.0635528
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7460679624,
+    "from_way": 797696990,
+    "to_way": 867316084,
+    "lat": 49.8071886,
+    "lon": 24.0740165
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7460679624,
+    "from_way": 797696990,
+    "to_way": 797696990,
+    "lat": 49.8071886,
+    "lon": 24.0740165
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7460679624,
+    "from_way": 229275604,
+    "to_way": 797696990,
+    "lat": 49.8071886,
+    "lon": 24.0740165
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7460679624,
+    "from_way": 229275604,
+    "to_way": 229275604,
+    "lat": 49.8071886,
+    "lon": 24.0740165
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5483582426,
+    "from_way": 767483636,
+    "to_way": 767483636,
+    "lat": 49.8081818,
+    "lon": 24.0184402
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1316479664,
+    "from_way": 165011697,
+    "to_way": 165011697,
+    "lat": 49.8016987,
+    "lon": 24.0200083
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1316479664,
+    "from_way": 165011697,
+    "to_way": 503629214,
+    "lat": 49.8016987,
+    "lon": 24.0200083
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1316479664,
+    "from_way": 165011696,
+    "to_way": 165011696,
+    "lat": 49.8016987,
+    "lon": 24.0200083
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1316479664,
+    "from_way": 165011696,
+    "to_way": 768496873,
+    "lat": 49.8016987,
+    "lon": 24.0200083
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 1316479664,
+    "from_way": 503629214,
+    "to_way": 768496873,
+    "lat": 49.8016987,
+    "lon": 24.0200083
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1316479664,
+    "from_way": 503629214,
+    "to_way": 165011696,
+    "lat": 49.8016987,
+    "lon": 24.0200083
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6176566021,
+    "from_way": 659705261,
+    "to_way": 158821130,
+    "lat": 49.8030118,
+    "lon": 24.0182455
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1765932788,
+    "from_way": 165011696,
+    "to_way": 165011696,
+    "lat": 49.8015986,
+    "lon": 24.0208457
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7646428012,
+    "from_way": 24202537,
+    "to_way": 24202537,
+    "lat": 49.8103444,
+    "lon": 24.0007743
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6425291767,
+    "from_way": 24202537,
+    "to_way": 24202537,
+    "lat": 49.8103459,
+    "lon": 24.0007565
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2071303027,
+    "from_way": 848365289,
+    "to_way": 848365289,
+    "lat": 49.8101818,
+    "lon": 24.0023659
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2071303027,
+    "from_way": 848365289,
+    "to_way": 1059619793,
+    "lat": 49.8101818,
+    "lon": 24.0023659
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2071303027,
+    "from_way": 870736317,
+    "to_way": 870736317,
+    "lat": 49.8101818,
+    "lon": 24.0023659
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 498351947,
+    "from_way": 71747358,
+    "to_way": 71747358,
+    "lat": 49.8143154,
+    "lon": 24.0197488
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2071303027,
+    "from_way": 1059619793,
+    "to_way": 1059619793,
+    "lat": 49.8101818,
+    "lon": 24.0023659
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2071303027,
+    "from_way": 1059619793,
+    "to_way": 870736317,
+    "lat": 49.8101818,
+    "lon": 24.0023659
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2071303026,
+    "from_way": 870736317,
+    "to_way": 870736317,
+    "lat": 49.8100389,
+    "lon": 24.0050755
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2071303026,
+    "from_way": 870736317,
+    "to_way": 196837638,
+    "lat": 49.8100389,
+    "lon": 24.0050755
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2071303026,
+    "from_way": 870742475,
+    "to_way": 870742475,
+    "lat": 49.8100389,
+    "lon": 24.0050755
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2071303026,
+    "from_way": 196837638,
+    "to_way": 870742475,
+    "lat": 49.8100389,
+    "lon": 24.0050755
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262066338,
+    "from_way": 507072869,
+    "to_way": 507072869,
+    "lat": 49.8098844,
+    "lon": 24.0075201
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262066338,
+    "from_way": 377155447,
+    "to_way": 377155447,
+    "lat": 49.8098844,
+    "lon": 24.0075201
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3805312886,
+    "from_way": 377155446,
+    "to_way": 377155446,
+    "lat": 49.8094076,
+    "lon": 24.0098691
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3805312886,
+    "from_way": 377155446,
+    "to_way": 814587301,
+    "lat": 49.8094076,
+    "lon": 24.0098691
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3805312886,
+    "from_way": 377155445,
+    "to_way": 377155445,
+    "lat": 49.8094076,
+    "lon": 24.0098691
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2977657067,
+    "from_way": 377155445,
+    "to_way": 377155445,
+    "lat": 49.809333,
+    "lon": 24.010214
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2977657067,
+    "from_way": 377155448,
+    "to_way": 377155448,
+    "lat": 49.809333,
+    "lon": 24.010214
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2977657067,
+    "from_way": 377155448,
+    "to_way": 294205441,
+    "lat": 49.809333,
+    "lon": 24.010214
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7609102698,
+    "from_way": 377155448,
+    "to_way": 377155448,
+    "lat": 49.8093209,
+    "lon": 24.0102695
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7609102698,
+    "from_way": 870742477,
+    "to_way": 870742477,
+    "lat": 49.8093209,
+    "lon": 24.0102695
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1180708985,
+    "from_way": 870800461,
+    "to_way": 870800461,
+    "lat": 49.8086922,
+    "lon": 24.0134893
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1180708985,
+    "from_way": 164932438,
+    "to_way": 164932438,
+    "lat": 49.8086922,
+    "lon": 24.0134893
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1180708985,
+    "from_way": 164932438,
+    "to_way": 736443117,
+    "lat": 49.8086922,
+    "lon": 24.0134893
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3805312871,
+    "from_way": 164932438,
+    "to_way": 164932438,
+    "lat": 49.8086114,
+    "lon": 24.0139395
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3805312871,
+    "from_way": 164932438,
+    "to_way": 377155463,
+    "lat": 49.8086114,
+    "lon": 24.0139395
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3805312871,
+    "from_way": 812434255,
+    "to_way": 812434255,
+    "lat": 49.8086114,
+    "lon": 24.0139395
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1180708999,
+    "from_way": 812434255,
+    "to_way": 812434255,
+    "lat": 49.8085689,
+    "lon": 24.0141977
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1180708999,
+    "from_way": 164932447,
+    "to_way": 164932447,
+    "lat": 49.8085689,
+    "lon": 24.0141977
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1631916942,
+    "from_way": 164932441,
+    "to_way": 164932441,
+    "lat": 49.8083124,
+    "lon": 24.0159789
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1182557328,
+    "from_way": 164932441,
+    "to_way": 164932441,
+    "lat": 49.8082939,
+    "lon": 24.0162512
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261711911,
+    "from_way": 767483636,
+    "to_way": 767483636,
+    "lat": 49.8081582,
+    "lon": 24.0191358
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7083727746,
+    "from_way": 108282573,
+    "to_way": 108282573,
+    "lat": 49.8105321,
+    "lon": 23.9831696
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 7083727746,
+    "from_way": 870744038,
+    "to_way": 108282573,
+    "lat": 49.8105321,
+    "lon": 23.9831696
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 4764497734,
+    "from_way": 685607923,
+    "to_way": 870744843,
+    "lat": 49.8105481,
+    "lon": 23.9986736
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4764497734,
+    "from_way": 870744843,
+    "to_way": 870744843,
+    "lat": 49.8105481,
+    "lon": 23.9986736
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7442197108,
+    "from_way": 870744843,
+    "to_way": 870744843,
+    "lat": 49.8105644,
+    "lon": 23.9985122
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 818660934,
+    "from_way": 164932437,
+    "to_way": 164932437,
+    "lat": 49.8108617,
+    "lon": 23.9955632
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 818660934,
+    "from_way": 164932448,
+    "to_way": 164932448,
+    "lat": 49.8108617,
+    "lon": 23.9955632
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3805242780,
+    "from_way": 832229554,
+    "to_way": 832229554,
+    "lat": 49.8107893,
+    "lon": 23.996281
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2977620534,
+    "from_way": 335015018,
+    "to_way": 335015018,
+    "lat": 49.8090226,
+    "lon": 24.0192207
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1897802000,
+    "from_way": 294202112,
+    "to_way": 72187201,
+    "lat": 49.8085798,
+    "lon": 24.0191771
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1897802000,
+    "from_way": 72187201,
+    "to_way": 72187201,
+    "lat": 49.8085798,
+    "lon": 24.0191771
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1897802000,
+    "from_way": 335015018,
+    "to_way": 335015018,
+    "lat": 49.8085798,
+    "lon": 24.0191771
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1897802000,
+    "from_way": 335015018,
+    "to_way": 294202112,
+    "lat": 49.8085798,
+    "lon": 24.0191771
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1897802000,
+    "from_way": 294202112,
+    "to_way": 294202112,
+    "lat": 49.8085798,
+    "lon": 24.0191771
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1765932821,
+    "from_way": 165011691,
+    "to_way": 165011691,
+    "lat": 49.8090442,
+    "lon": 24.0192228
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3805242780,
+    "from_way": 377147901,
+    "to_way": 377147901,
+    "lat": 49.8107893,
+    "lon": 23.996281
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3805242780,
+    "from_way": 377147901,
+    "to_way": 832229554,
+    "lat": 49.8107893,
+    "lon": 23.996281
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7442197108,
+    "from_way": 490280381,
+    "to_way": 490280381,
+    "lat": 49.8105644,
+    "lon": 23.9985122
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4824565490,
+    "from_way": 490280381,
+    "to_way": 490280381,
+    "lat": 49.8105924,
+    "lon": 23.9982338
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4824565490,
+    "from_way": 511853215,
+    "to_way": 511853215,
+    "lat": 49.8105924,
+    "lon": 23.9982338
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7442197108,
+    "from_way": 490280381,
+    "to_way": 795664281,
+    "lat": 49.8105644,
+    "lon": 23.9985122
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7646428012,
+    "from_way": 818781979,
+    "to_way": 818781979,
+    "lat": 49.8103444,
+    "lon": 24.0007743
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7646428012,
+    "from_way": 818781979,
+    "to_way": 24202537,
+    "lat": 49.8103444,
+    "lon": 24.0007743
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6353816260,
+    "from_way": 1492630914,
+    "to_way": 1492630914,
+    "lat": 49.8097461,
+    "lon": 24.0082786
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6353816260,
+    "from_way": 870799924,
+    "to_way": 870799924,
+    "lat": 49.8097461,
+    "lon": 24.0082786
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6353816260,
+    "from_way": 870799924,
+    "to_way": 678575580,
+    "lat": 49.8097461,
+    "lon": 24.0082786
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3805312886,
+    "from_way": 814587301,
+    "to_way": 814587301,
+    "lat": 49.8094076,
+    "lon": 24.0098691
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3805312886,
+    "from_way": 814587301,
+    "to_way": 377155445,
+    "lat": 49.8094076,
+    "lon": 24.0098691
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 262066340,
+    "from_way": 164932445,
+    "to_way": 870800461,
+    "lat": 49.8087983,
+    "lon": 24.0128755
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262066340,
+    "from_way": 870800461,
+    "to_way": 870800461,
+    "lat": 49.8087983,
+    "lon": 24.0128755
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1639945845,
+    "from_way": 165168074,
+    "to_way": 165168074,
+    "lat": 49.8112709,
+    "lon": 24.0194534
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1765932859,
+    "from_way": 165168074,
+    "to_way": 165168074,
+    "lat": 49.8110496,
+    "lon": 24.0194325
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 267159507,
+    "from_way": 71747358,
+    "to_way": 71747358,
+    "lat": 49.8147012,
+    "lon": 24.0197924
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2071413478,
+    "from_way": 370219438,
+    "to_way": 370219438,
+    "lat": 49.8106691,
+    "lon": 23.9974734
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262975405,
+    "from_way": 264415411,
+    "to_way": 264415411,
+    "lat": 49.8114985,
+    "lon": 23.9892467
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1655668310,
+    "from_way": 264415411,
+    "to_way": 264415411,
+    "lat": 49.8115675,
+    "lon": 23.9885624
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4538323021,
+    "from_way": 843476942,
+    "to_way": 843476942,
+    "lat": 49.8116688,
+    "lon": 23.9875578
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3779518345,
+    "from_way": 533725554,
+    "to_way": 533725554,
+    "lat": 49.8117059,
+    "lon": 23.9871897
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4538323021,
+    "from_way": 533725554,
+    "to_way": 533725554,
+    "lat": 49.8116688,
+    "lon": 23.9875578
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5182420138,
+    "from_way": 533941851,
+    "to_way": 533941851,
+    "lat": 49.8117174,
+    "lon": 23.9870758
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4538323026,
+    "from_way": 533941851,
+    "to_way": 533941851,
+    "lat": 49.8118312,
+    "lon": 23.9859462
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2072720869,
+    "from_way": 886355905,
+    "to_way": 886355906,
+    "lat": 49.8127695,
+    "lon": 23.9844032
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 2072720865,
+    "from_way": 886355904,
+    "to_way": 196979934,
+    "lat": 49.8119101,
+    "lon": 23.9851639
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2072720861,
+    "from_way": 886355902,
+    "to_way": 886355903,
+    "lat": 49.811258,
+    "lon": 23.9835753
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296591070,
+    "from_way": 843476943,
+    "to_way": 843476943,
+    "lat": 49.811639,
+    "lon": 23.9878529
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7296591070,
+    "from_way": 781518576,
+    "to_way": 843476943,
+    "lat": 49.811639,
+    "lon": 23.9878529
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296591070,
+    "from_way": 781518576,
+    "to_way": 781518576,
+    "lat": 49.811639,
+    "lon": 23.9878529
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 590089662,
+    "from_way": 880103552,
+    "to_way": 880103552,
+    "lat": 49.8600904,
+    "lon": 24.0268808
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1589656187,
+    "from_way": 874557505,
+    "to_way": 874557505,
+    "lat": 49.8184666,
+    "lon": 23.9624816
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1589656187,
+    "from_way": 832230542,
+    "to_way": 832230542,
+    "lat": 49.8184666,
+    "lon": 23.9624816
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7340577260,
+    "from_way": 832230542,
+    "to_way": 832230542,
+    "lat": 49.8182996,
+    "lon": 23.9619815
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7340577259,
+    "from_way": 832230543,
+    "to_way": 832230543,
+    "lat": 49.8182222,
+    "lon": 23.9617567
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7340577259,
+    "from_way": 785361315,
+    "to_way": 785361315,
+    "lat": 49.8182222,
+    "lon": 23.9617567
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7340577260,
+    "from_way": 832230543,
+    "to_way": 832230543,
+    "lat": 49.8182996,
+    "lon": 23.9619815
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261710491,
+    "from_way": 183556692,
+    "to_way": 183556692,
+    "lat": 49.8130477,
+    "lon": 23.9780369
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1596335503,
+    "from_way": 183556692,
+    "to_way": 183556692,
+    "lat": 49.8129552,
+    "lon": 23.9783211
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387998211,
+    "from_way": 183556691,
+    "to_way": 183556691,
+    "lat": 49.8127503,
+    "lon": 23.9790041
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387998212,
+    "from_way": 183556698,
+    "to_way": 183556698,
+    "lat": 49.8125959,
+    "lon": 23.979609
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1589656164,
+    "from_way": 183556695,
+    "to_way": 183556695,
+    "lat": 49.8124661,
+    "lon": 23.9802437
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261710492,
+    "from_way": 183556694,
+    "to_way": 183556694,
+    "lat": 49.8123569,
+    "lon": 23.9809329
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1597599290,
+    "from_way": 183556697,
+    "to_way": 183556697,
+    "lat": 49.812311,
+    "lon": 23.9813302
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1596335487,
+    "from_way": 183556696,
+    "to_way": 183556696,
+    "lat": 49.8122514,
+    "lon": 23.9816273
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1596335485,
+    "from_way": 183556700,
+    "to_way": 183556700,
+    "lat": 49.8121831,
+    "lon": 23.9822244
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3779518349,
+    "from_way": 183556693,
+    "to_way": 183556693,
+    "lat": 49.8121382,
+    "lon": 23.9826623
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2072720869,
+    "from_way": 196979935,
+    "to_way": 196979935,
+    "lat": 49.8127695,
+    "lon": 23.9844032
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3779518349,
+    "from_way": 886355896,
+    "to_way": 886355901,
+    "lat": 49.8121382,
+    "lon": 23.9826623
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 387991966,
+    "from_way": 183831201,
+    "to_way": 169823317,
+    "lat": 49.8694215,
+    "lon": 23.9540971
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1644340664,
+    "from_way": 874656324,
+    "to_way": 874656324,
+    "lat": 49.8073456,
+    "lon": 24.0190548
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2974334439,
+    "from_way": 395820415,
+    "to_way": 395820415,
+    "lat": 49.8069379,
+    "lon": 24.0190115
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2974334439,
+    "from_way": 395820415,
+    "to_way": 293855306,
+    "lat": 49.8069379,
+    "lon": 24.0190115
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2974334439,
+    "from_way": 874656324,
+    "to_way": 874656324,
+    "lat": 49.8069379,
+    "lon": 24.0190115
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6176566021,
+    "from_way": 158821130,
+    "to_way": 158821130,
+    "lat": 49.8030118,
+    "lon": 24.0182455
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1765932788,
+    "from_way": 282648709,
+    "to_way": 282648709,
+    "lat": 49.8015986,
+    "lon": 24.0208457
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2355728647,
+    "from_way": 874659781,
+    "to_way": 874659781,
+    "lat": 49.8651709,
+    "lon": 24.0498855
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2355728648,
+    "from_way": 226838287,
+    "to_way": 226838287,
+    "lat": 49.8652346,
+    "lon": 24.0490761
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2315130688,
+    "from_way": 226838287,
+    "to_way": 226838287,
+    "lat": 49.8652076,
+    "lon": 24.0494455
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5585781403,
+    "from_way": 858834106,
+    "to_way": 858834106,
+    "lat": 49.865241,
+    "lon": 24.0490155
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1911363490,
+    "from_way": 150817491,
+    "to_way": 150817491,
+    "lat": 49.8650663,
+    "lon": 24.0512429
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1911363490,
+    "from_way": 874659781,
+    "to_way": 874659781,
+    "lat": 49.8650663,
+    "lon": 24.0512429
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261710489,
+    "from_way": 175932165,
+    "to_way": 175932165,
+    "lat": 49.8153007,
+    "lon": 23.9739943
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261710489,
+    "from_way": 175932165,
+    "to_way": 151059991,
+    "lat": 49.8153007,
+    "lon": 23.9739943
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261710489,
+    "from_way": 183556701,
+    "to_way": 183556701,
+    "lat": 49.8153007,
+    "lon": 23.9739943
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1763426936,
+    "from_way": 858834103,
+    "to_way": 187478719,
+    "lat": 49.8661377,
+    "lon": 24.0540463
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1928119146,
+    "from_way": 325821416,
+    "to_way": 325821416,
+    "lat": 49.8195862,
+    "lon": 23.9880452
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1928119146,
+    "from_way": 770392405,
+    "to_way": 325821416,
+    "lat": 49.8195862,
+    "lon": 23.9880452
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 590089662,
+    "from_way": 880103552,
+    "to_way": 183463343,
+    "lat": 49.8600904,
+    "lon": 24.0268808
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 1652719601,
+    "from_way": 641524962,
+    "to_way": 339104306,
+    "lat": 49.8504708,
+    "lon": 24.0244666
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 267111643,
+    "from_way": 531438004,
+    "to_way": 531438006,
+    "lat": 49.8354255,
+    "lon": 24.0326622
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 374453533,
+    "from_way": 1084917623,
+    "to_way": 33145237,
+    "lat": 49.8457022,
+    "lon": 23.9975348
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4751527630,
+    "from_way": 883000014,
+    "to_way": 482307929,
+    "lat": 49.8655757,
+    "lon": 24.053576
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8211439792,
+    "from_way": 883000012,
+    "to_way": 883000013,
+    "lat": 49.8644318,
+    "lon": 24.0527987
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261715282,
+    "from_way": 482086341,
+    "to_way": 482086340,
+    "lat": 49.8505129,
+    "lon": 24.0209708
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3460226998,
+    "from_way": 338867320,
+    "to_way": 338867319,
+    "lat": 49.8506827,
+    "lon": 24.0199582
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261715265,
+    "from_way": 482086339,
+    "to_way": 338867321,
+    "lat": 49.8500455,
+    "lon": 24.0204001
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8240463722,
+    "from_way": 886205737,
+    "to_way": 886205736,
+    "lat": 49.81663,
+    "lon": 23.9559933
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 3900426142,
+    "from_way": 606022949,
+    "to_way": 186738772,
+    "lat": 49.8227872,
+    "lon": 23.9795327
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387998603,
+    "from_way": 386687701,
+    "to_way": 606022950,
+    "lat": 49.8222233,
+    "lon": 23.9791925
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387998125,
+    "from_way": 606022951,
+    "to_way": 386687700,
+    "lat": 49.8230036,
+    "lon": 23.9784424
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4362598196,
+    "from_way": 1414032883,
+    "to_way": 1414032889,
+    "lat": 49.8051059,
+    "lon": 23.98125
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 254912963,
+    "from_way": 33075692,
+    "to_way": 177229957,
+    "lat": 49.832258,
+    "lon": 23.9772808
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1652719436,
+    "from_way": 152451723,
+    "to_way": 152451718,
+    "lat": 49.8447781,
+    "lon": 24.0268735
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1652719433,
+    "from_way": 150812648,
+    "to_way": 152451722,
+    "lat": 49.8447604,
+    "lon": 24.02843
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 357188106,
+    "from_way": 31893857,
+    "to_way": 892960281,
+    "lat": 49.8098147,
+    "lon": 24.0311935
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261713130,
+    "from_way": 157830655,
+    "to_way": 139976586,
+    "lat": 49.8245072,
+    "lon": 24.0376077
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 8312025440,
+    "from_way": 894297247,
+    "to_way": 170142614,
+    "lat": 49.8703998,
+    "lon": 24.0576786
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8312025440,
+    "from_way": 894641801,
+    "to_way": 894641801,
+    "lat": 49.8703998,
+    "lon": 24.0576786
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8312025440,
+    "from_way": 170142614,
+    "to_way": 170142614,
+    "lat": 49.8703998,
+    "lon": 24.0576786
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1636996472,
+    "from_way": 895248477,
+    "to_way": 714974406,
+    "lat": 49.8597472,
+    "lon": 24.0720091
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6720268617,
+    "from_way": 744736484,
+    "to_way": 744736483,
+    "lat": 49.860771,
+    "lon": 24.0720816
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1636996474,
+    "from_way": 715283655,
+    "to_way": 744736482,
+    "lat": 49.8606389,
+    "lon": 24.070936
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 528898895,
+    "from_way": 1340223316,
+    "to_way": 1340223316,
+    "lat": 49.856245,
+    "lon": 24.0198792
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3696769757,
+    "from_way": 851935683,
+    "to_way": 605252940,
+    "lat": 49.8533837,
+    "lon": 24.0143422
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2830284185,
+    "from_way": 605252938,
+    "to_way": 605252942,
+    "lat": 49.8536004,
+    "lon": 24.0153296
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5740969952,
+    "from_way": 1304310547,
+    "to_way": 605252933,
+    "lat": 49.8545213,
+    "lon": 24.0139114
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5740969952,
+    "from_way": 605252946,
+    "to_way": 605252933,
+    "lat": 49.8545213,
+    "lon": 24.0139114
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5879084384,
+    "from_way": 605252941,
+    "to_way": 851935682,
+    "lat": 49.8536269,
+    "lon": 24.0141839
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7867159147,
+    "from_way": 843382737,
+    "to_way": 895274740,
+    "lat": 49.8708089,
+    "lon": 24.0194649
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 5881340030,
+    "from_way": 843382737,
+    "to_way": 895274741,
+    "lat": 49.8707014,
+    "lon": 24.018827
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1568277017,
+    "from_way": 150817491,
+    "to_way": 150817491,
+    "lat": 49.865003,
+    "lon": 24.0520363
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5585781403,
+    "from_way": 226838296,
+    "to_way": 226838296,
+    "lat": 49.865241,
+    "lon": 24.0490155
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5585781403,
+    "from_way": 226838296,
+    "to_way": 858834107,
+    "lat": 49.865241,
+    "lon": 24.0490155
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1911363490,
+    "from_way": 222560749,
+    "to_way": 874659781,
+    "lat": 49.8650663,
+    "lon": 24.0512429
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 11460049860,
+    "from_way": 914772760,
+    "to_way": 855559931,
+    "lat": 49.8542096,
+    "lon": 24.0440557
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 8497609347,
+    "from_way": 914772762,
+    "to_way": 914772761,
+    "lat": 49.853886,
+    "lon": 24.0429034
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1911363396,
+    "from_way": 335015016,
+    "to_way": 1391142738,
+    "lat": 49.8208063,
+    "lon": 24.0204407
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1911363396,
+    "from_way": 335015016,
+    "to_way": 335015016,
+    "lat": 49.8208063,
+    "lon": 24.0204407
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 268681731,
+    "from_way": 965353310,
+    "to_way": 161040415,
+    "lat": 49.8374102,
+    "lon": 24.0349748
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 384964842,
+    "from_way": 963725965,
+    "to_way": 963725965,
+    "lat": 49.8294582,
+    "lon": 24.0318061
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 384964842,
+    "from_way": 963725965,
+    "to_way": 297372683,
+    "lat": 49.8294582,
+    "lon": 24.0318061
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 268679308,
+    "from_way": 297372683,
+    "to_way": 297372683,
+    "lat": 49.8295967,
+    "lon": 24.0315976
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 335990018,
+    "from_way": 30444550,
+    "to_way": 30444550,
+    "lat": 49.8307783,
+    "lon": 24.0341935
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 341101707,
+    "from_way": 406451828,
+    "to_way": 41415492,
+    "lat": 49.8320202,
+    "lon": 24.0348505
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 341101707,
+    "from_way": 41415492,
+    "to_way": 41415492,
+    "lat": 49.8320202,
+    "lon": 24.0348505
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 374468465,
+    "from_way": 33145920,
+    "to_way": 33145920,
+    "lat": 49.829562,
+    "lon": 23.9975
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 374468788,
+    "from_way": 33145937,
+    "to_way": 33145937,
+    "lat": 49.8310603,
+    "lon": 24.0001308
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8693585233,
+    "from_way": 938391033,
+    "to_way": 938391033,
+    "lat": 49.8312374,
+    "lon": 24.0004341
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2382315346,
+    "from_way": 67809022,
+    "to_way": 67809022,
+    "lat": 49.8321338,
+    "lon": 24.0019719
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 30513642,
+    "from_way": 30783166,
+    "to_way": 30783166,
+    "lat": 49.8325133,
+    "lon": 23.9998821
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 30508651,
+    "from_way": 278306336,
+    "to_way": 965384451,
+    "lat": 49.8270645,
+    "lon": 23.9827543
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 30508651,
+    "from_way": 1062676773,
+    "to_way": 965384451,
+    "lat": 49.8270645,
+    "lon": 23.9827543
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 373162154,
+    "from_way": 33075701,
+    "to_way": 33075701,
+    "lat": 49.8320378,
+    "lon": 23.9760558
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 373162154,
+    "from_way": 33075701,
+    "to_way": 965385030,
+    "lat": 49.8320378,
+    "lon": 23.9760558
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6359811106,
+    "from_way": 163492323,
+    "to_way": 163492323,
+    "lat": 49.8305927,
+    "lon": 23.9678441
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 384964842,
+    "from_way": 297368675,
+    "to_way": 297368675,
+    "lat": 49.8294582,
+    "lon": 24.0318061
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 30518794,
+    "from_way": 965387585,
+    "to_way": 965387585,
+    "lat": 49.8414421,
+    "lon": 24.0257693
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6313902425,
+    "from_way": 85673792,
+    "to_way": 85673792,
+    "lat": 49.8413953,
+    "lon": 24.0261207
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713143,
+    "from_way": 30800041,
+    "to_way": 30800041,
+    "lat": 49.8292996,
+    "lon": 24.0320603
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 261713143,
+    "from_way": 30800041,
+    "to_way": 297368675,
+    "lat": 49.8292996,
+    "lon": 24.0320603
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261713143,
+    "from_way": 30800041,
+    "to_way": 641279877,
+    "lat": 49.8292996,
+    "lon": 24.0320603
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1699945933,
+    "from_way": 24675265,
+    "to_way": 24675265,
+    "lat": 49.8321522,
+    "lon": 24.0186811
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1601329125,
+    "from_way": 146912081,
+    "to_way": 1312744493,
+    "lat": 49.8063945,
+    "lon": 23.9815659
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 4070550658,
+    "from_way": 971706674,
+    "to_way": 404798111,
+    "lat": 49.8636609,
+    "lon": 24.0520725
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 8882951254,
+    "from_way": 960087230,
+    "to_way": 301722454,
+    "lat": 49.8355278,
+    "lon": 24.0682803
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 358406682,
+    "from_way": 975422077,
+    "to_way": 975422077,
+    "lat": 49.8340676,
+    "lon": 24.0405305
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4070550658,
+    "from_way": 404798111,
+    "to_way": 971706674,
+    "lat": 49.8636609,
+    "lon": 24.0520725
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6388818990,
+    "from_way": 971706675,
+    "to_way": 682223520,
+    "lat": 49.8637334,
+    "lon": 24.0521303
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 261713138,
+    "from_way": 1080511912,
+    "to_way": 1080511913,
+    "lat": 49.8228679,
+    "lon": 24.0385374
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 336288976,
+    "from_way": 986878984,
+    "to_way": 986878984,
+    "lat": 49.8273165,
+    "lon": 24.0363721
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 336288976,
+    "from_way": 307009946,
+    "to_way": 307009946,
+    "lat": 49.8273165,
+    "lon": 24.0363721
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6176566021,
+    "from_way": 659705261,
+    "to_way": 659705261,
+    "lat": 49.8030118,
+    "lon": 24.0182455
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 9312098821,
+    "from_way": 1009262833,
+    "to_way": 1009262833,
+    "lat": 49.8037902,
+    "lon": 24.0184155
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 9312098821,
+    "from_way": 1009262833,
+    "to_way": 395832709,
+    "lat": 49.8037902,
+    "lon": 24.0184155
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 9312098821,
+    "from_way": 1009262834,
+    "to_way": 1009262834,
+    "lat": 49.8037902,
+    "lon": 24.0184155
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 9312098821,
+    "from_way": 1009262834,
+    "to_way": 1009262833,
+    "lat": 49.8037902,
+    "lon": 24.0184155
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 9312098821,
+    "from_way": 395832709,
+    "to_way": 395832709,
+    "lat": 49.8037902,
+    "lon": 24.0184155
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 384961374,
+    "from_way": 509416212,
+    "to_way": 641335725,
+    "lat": 49.8347013,
+    "lon": 24.0167336
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 254912883,
+    "from_way": 165256481,
+    "to_way": 163392035,
+    "lat": 49.8375355,
+    "lon": 24.0051179
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5845486524,
+    "from_way": 163392042,
+    "to_way": 163392042,
+    "lat": 49.8356633,
+    "lon": 24.0049771
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 254912882,
+    "from_way": 73173006,
+    "to_way": 163392035,
+    "lat": 49.8371213,
+    "lon": 24.0038806
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 9381537312,
+    "from_way": 914605724,
+    "to_way": 914605724,
+    "lat": 49.8283838,
+    "lon": 24.0717777
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 9381537311,
+    "from_way": 846981781,
+    "to_way": 846981781,
+    "lat": 49.8282776,
+    "lon": 24.0717201
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 610544813,
+    "from_way": 1017112666,
+    "to_way": 1017112666,
+    "lat": 49.8283255,
+    "lon": 24.0715573
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 9381537310,
+    "from_way": 846981778,
+    "to_way": 846981778,
+    "lat": 49.8284147,
+    "lon": 24.0716112
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7457280075,
+    "from_way": 867721911,
+    "to_way": 797354560,
+    "lat": 49.8038125,
+    "lon": 24.0717275
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 7296881849,
+    "from_way": 1055358587,
+    "to_way": 781562960,
+    "lat": 49.8063617,
+    "lon": 24.0075374
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 7296881849,
+    "from_way": 781562960,
+    "to_way": 1055358587,
+    "lat": 49.8063617,
+    "lon": 24.0075374
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 30508647,
+    "from_way": 285692739,
+    "to_way": 285692739,
+    "lat": 49.8222453,
+    "lon": 23.9732188
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 3900426589,
+    "from_way": 790953982,
+    "to_way": 195279982,
+    "lat": 49.8313508,
+    "lon": 23.9721502
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2057522170,
+    "from_way": 1079458708,
+    "to_way": 195279986,
+    "lat": 49.8311212,
+    "lon": 23.9708846
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2057522170,
+    "from_way": 195279986,
+    "to_way": 1079458708,
+    "lat": 49.8311212,
+    "lon": 23.9708846
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2057522170,
+    "from_way": 195279984,
+    "to_way": 335054613,
+    "lat": 49.8311212,
+    "lon": 23.9708846
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 6556926036,
+    "from_way": 698178309,
+    "to_way": 335054613,
+    "lat": 49.8309454,
+    "lon": 23.969886
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 6556926036,
+    "from_way": 335054613,
+    "to_way": 1079458710,
+    "lat": 49.8309454,
+    "lon": 23.969886
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 4829422555,
+    "from_way": 490754635,
+    "to_way": 1079458712,
+    "lat": 49.8309233,
+    "lon": 23.9697602
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 6556926036,
+    "from_way": 1079458710,
+    "to_way": 698178309,
+    "lat": 49.8309454,
+    "lon": 23.969886
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261713138,
+    "from_way": 1080511913,
+    "to_way": 158551382,
+    "lat": 49.8228679,
+    "lon": 24.0385374
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 6680162689,
+    "from_way": 710507691,
+    "to_way": 1080511914,
+    "lat": 49.8223557,
+    "lon": 24.0388626
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1778834759,
+    "from_way": 166437194,
+    "to_way": 1080511914,
+    "lat": 49.8220428,
+    "lon": 24.0390574
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 6178474175,
+    "from_way": 659912144,
+    "to_way": 1082200094,
+    "lat": 49.8035705,
+    "lon": 23.9808837
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 6178474175,
+    "from_way": 1082200094,
+    "to_way": 259806267,
+    "lat": 49.8035705,
+    "lon": 23.9808837
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 722551433,
+    "from_way": 161866002,
+    "to_way": 58390438,
+    "lat": 49.8444171,
+    "lon": 24.0331818
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 374463621,
+    "from_way": 183550369,
+    "to_way": 183550362,
+    "lat": 49.8361764,
+    "lon": 23.9982723
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7296781129,
+    "from_way": 835447208,
+    "to_way": 835447208,
+    "lat": 49.8203813,
+    "lon": 23.9680051
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2382189454,
+    "from_way": 183730049,
+    "to_way": 229651163,
+    "lat": 49.8640727,
+    "lon": 23.8983872
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 10154756177,
+    "from_way": 1110014752,
+    "to_way": 1109954307,
+    "lat": 49.7948393,
+    "lon": 24.0546998
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2382189454,
+    "from_way": 229651163,
+    "to_way": 1107396111,
+    "lat": 49.8640727,
+    "lon": 23.8983872
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261711908,
+    "from_way": 160752659,
+    "to_way": 160752659,
+    "lat": 49.8053403,
+    "lon": 24.0187685
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261711908,
+    "from_way": 164932456,
+    "to_way": 164932456,
+    "lat": 49.8053403,
+    "lon": 24.0187685
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2689423913,
+    "from_way": 738017393,
+    "to_way": 241531287,
+    "lat": 49.8565103,
+    "lon": 24.0208088
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2689423913,
+    "from_way": 270898263,
+    "to_way": 270898263,
+    "lat": 49.8565103,
+    "lon": 24.0208088
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2510492246,
+    "from_way": 270898264,
+    "to_way": 270898264,
+    "lat": 49.8560006,
+    "lon": 24.0190227
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2864765587,
+    "from_way": 270898264,
+    "to_way": 270898264,
+    "lat": 49.8556398,
+    "lon": 24.0176645
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2864765587,
+    "from_way": 859688410,
+    "to_way": 859688410,
+    "lat": 49.8556398,
+    "lon": 24.0176645
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1702671784,
+    "from_way": 241531286,
+    "to_way": 241531286,
+    "lat": 49.8554972,
+    "lon": 24.0171599
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1973490990,
+    "from_way": 186603649,
+    "to_way": 1170487234,
+    "lat": 49.8188811,
+    "lon": 23.9704427
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 3421830754,
+    "from_way": 335054651,
+    "to_way": 175932175,
+    "lat": 49.8334712,
+    "lon": 23.9907784
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 6680162689,
+    "from_way": 1080511914,
+    "to_way": 1080511913,
+    "lat": 49.8223557,
+    "lon": 24.0388626
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 7095301819,
+    "from_way": 759549053,
+    "to_way": 826491045,
+    "lat": 49.8455167,
+    "lon": 24.0079778
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5427317820,
+    "from_way": 1182839000,
+    "to_way": 1182839000,
+    "lat": 49.8232166,
+    "lon": 24.0206681
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 5427317820,
+    "from_way": 294838437,
+    "to_way": 1182839000,
+    "lat": 49.8232166,
+    "lon": 24.0206681
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 5427317820,
+    "from_way": 563108356,
+    "to_way": 294838437,
+    "lat": 49.8232166,
+    "lon": 24.0206681
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 374457078,
+    "from_way": 253498835,
+    "to_way": 1369116124,
+    "lat": 49.8444529,
+    "lon": 24.0110301
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 374457078,
+    "from_way": 253498835,
+    "to_way": 253498835,
+    "lat": 49.8444529,
+    "lon": 24.0110301
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1642037304,
+    "from_way": 226838298,
+    "to_way": 226838298,
+    "lat": 49.8635568,
+    "lon": 24.0332533
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1636996495,
+    "from_way": 1190803005,
+    "to_way": 1190803005,
+    "lat": 49.8642277,
+    "lon": 24.0358048
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 11056544626,
+    "from_way": 1190803005,
+    "to_way": 1190803005,
+    "lat": 49.8642012,
+    "lon": 24.0355881
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 11056544628,
+    "from_way": 1190803006,
+    "to_way": 1190803006,
+    "lat": 49.8641791,
+    "lon": 24.0354259
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 11056544628,
+    "from_way": 1190803008,
+    "to_way": 1190803008,
+    "lat": 49.8641791,
+    "lon": 24.0354259
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 11056544626,
+    "from_way": 1190803008,
+    "to_way": 1190803008,
+    "lat": 49.8642012,
+    "lon": 24.0355881
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 11056544628,
+    "from_way": 1190803007,
+    "to_way": 1190803008,
+    "lat": 49.8641791,
+    "lon": 24.0354259
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2355728643,
+    "from_way": 858834113,
+    "to_way": 858834113,
+    "lat": 49.8642495,
+    "lon": 24.0359605
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 11056544626,
+    "from_way": 1190803008,
+    "to_way": 1190800439,
+    "lat": 49.8642012,
+    "lon": 24.0355881
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1528088284,
+    "from_way": 229288439,
+    "to_way": 161816498,
+    "lat": 49.7951565,
+    "lon": 24.0673341
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1884744456,
+    "from_way": 178090908,
+    "to_way": 352389598,
+    "lat": 49.8370903,
+    "lon": 24.061492
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 3379445740,
+    "from_way": 845511722,
+    "to_way": 330909739,
+    "lat": 49.810858,
+    "lon": 24.0418061
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 3379445740,
+    "from_way": 845511722,
+    "to_way": 330909740,
+    "lat": 49.810858,
+    "lon": 24.0418061
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 5934527877,
+    "from_way": 629391322,
+    "to_way": 796658415,
+    "lat": 49.8118882,
+    "lon": 24.04131
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 11519253737,
+    "from_way": 1239916652,
+    "to_way": 1239916654,
+    "lat": 49.8142884,
+    "lon": 24.0604106
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 261711908,
+    "from_way": 24285751,
+    "to_way": 164932456,
+    "lat": 49.8053403,
+    "lon": 24.0187685
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4339502343,
+    "from_way": 1079458708,
+    "to_way": 1079458708,
+    "lat": 49.8311526,
+    "lon": 23.9710664
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4339502343,
+    "from_way": 436066700,
+    "to_way": 436066700,
+    "lat": 49.8311526,
+    "lon": 23.9710664
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4339502343,
+    "from_way": 436066700,
+    "to_way": 195279982,
+    "lat": 49.8311526,
+    "lon": 23.9710664
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1645862031,
+    "from_way": 972648443,
+    "to_way": 887038478,
+    "lat": 49.7686443,
+    "lon": 24.0213172
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 261713227,
+    "from_way": 260725241,
+    "to_way": 60270099,
+    "lat": 49.8346218,
+    "lon": 24.0200563
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2410188727,
+    "from_way": 858834115,
+    "to_way": 1190800443,
+    "lat": 49.8639582,
+    "lon": 24.0344496
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2410188727,
+    "from_way": 1152884512,
+    "to_way": 858834114,
+    "lat": 49.8639582,
+    "lon": 24.0344496
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 7864780360,
+    "from_way": 843090650,
+    "to_way": 1485688584,
+    "lat": 49.8085226,
+    "lon": 24.0393236
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261715340,
+    "from_way": 851935680,
+    "to_way": 24162248,
+    "lat": 49.8546956,
+    "lon": 24.0145265
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 5740969961,
+    "from_way": 851935673,
+    "to_way": 1304310547,
+    "lat": 49.8543451,
+    "lon": 24.0142646
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 5740969961,
+    "from_way": 184470781,
+    "to_way": 1304310549,
+    "lat": 49.8543451,
+    "lon": 24.0142646
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 261715340,
+    "from_way": 605252944,
+    "to_way": 1304310550,
+    "lat": 49.8546956,
+    "lon": 24.0145265
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 4596614215,
+    "from_way": 24162248,
+    "to_way": 851935678,
+    "lat": 49.8549368,
+    "lon": 24.0143949
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 4596614215,
+    "from_way": 851935677,
+    "to_way": 851935678,
+    "lat": 49.8549368,
+    "lon": 24.0143949
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 261715339,
+    "from_way": 605252943,
+    "to_way": 241531288,
+    "lat": 49.854885,
+    "lon": 24.015014
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6600895900,
+    "from_way": 1312744492,
+    "to_way": 469649155,
+    "lat": 49.806856,
+    "lon": 23.9816683
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4054701043,
+    "from_way": 1312744494,
+    "to_way": 659912153,
+    "lat": 49.806901,
+    "lon": 23.9816803
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4758266992,
+    "from_way": 1313040055,
+    "to_way": 589379653,
+    "lat": 49.8486431,
+    "lon": 23.9980067
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4758266992,
+    "from_way": 1313040055,
+    "to_way": 1313040055,
+    "lat": 49.8486431,
+    "lon": 23.9980067
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 12163411580,
+    "from_way": 1314152000,
+    "to_way": 24161934,
+    "lat": 49.8082539,
+    "lon": 24.0412766
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 12163411580,
+    "from_way": 1314152000,
+    "to_way": 1314152000,
+    "lat": 49.8082539,
+    "lon": 24.0412766
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 12163411580,
+    "from_way": 1314151999,
+    "to_way": 1314152000,
+    "lat": 49.8082539,
+    "lon": 24.0412766
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 12163411580,
+    "from_way": 1314151999,
+    "to_way": 1314151999,
+    "lat": 49.8082539,
+    "lon": 24.0412766
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 30508647,
+    "from_way": 33868674,
+    "to_way": 467982679,
+    "lat": 49.8222453,
+    "lon": 23.9732188
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 10651639727,
+    "from_way": 1317586147,
+    "to_way": 1144342596,
+    "lat": 49.8040212,
+    "lon": 24.0184659
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 10651639727,
+    "from_way": 1144342596,
+    "to_way": 1009262834,
+    "lat": 49.8040212,
+    "lon": 24.0184659
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2865904789,
+    "from_way": 24161865,
+    "to_way": 1370414095,
+    "lat": 49.8014371,
+    "lon": 24.0222042
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 1359830482,
+    "from_way": 1321472813,
+    "to_way": 858834106,
+    "lat": 49.8653727,
+    "lon": 24.0454845
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 262176143,
+    "from_way": 280306327,
+    "to_way": 85729812,
+    "lat": 49.826565,
+    "lon": 24.01039
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261713414,
+    "from_way": 1322130031,
+    "to_way": 24161922,
+    "lat": 49.839091,
+    "lon": 24.0307045
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1837546048,
+    "from_way": 1082200094,
+    "to_way": 38855501,
+    "lat": 49.8012486,
+    "lon": 23.9803299
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 30508647,
+    "from_way": 285692739,
+    "to_way": 33868674,
+    "lat": 49.8222453,
+    "lon": 23.9732188
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 261711908,
+    "from_way": 1244045569,
+    "to_way": 160752659,
+    "lat": 49.8053403,
+    "lon": 24.0187685
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2974334439,
+    "from_way": 293855306,
+    "to_way": 874656324,
+    "lat": 49.8069379,
+    "lon": 24.0190115
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 254913244,
+    "from_way": 4774391,
+    "to_way": 23541109,
+    "lat": 49.839377,
+    "lon": 24.0227713
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 254913244,
+    "from_way": 4774391,
+    "to_way": 160806513,
+    "lat": 49.839377,
+    "lon": 24.0227713
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 254913244,
+    "from_way": 160806513,
+    "to_way": 23541109,
+    "lat": 49.839377,
+    "lon": 24.0227713
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 254913244,
+    "from_way": 160806513,
+    "to_way": 160806513,
+    "lat": 49.839377,
+    "lon": 24.0227713
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 30521850,
+    "from_way": 85673789,
+    "to_way": 85673789,
+    "lat": 49.839047,
+    "lon": 24.0224098
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6196376060,
+    "from_way": 1330194036,
+    "to_way": 1330194036,
+    "lat": 49.8392989,
+    "lon": 24.0254497
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 254913253,
+    "from_way": 1330194036,
+    "to_way": 1330194036,
+    "lat": 49.8391963,
+    "lon": 24.0252835
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 6196376060,
+    "from_way": 1330194036,
+    "to_way": 1330194037,
+    "lat": 49.8392989,
+    "lon": 24.0254497
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 254913253,
+    "from_way": 1330194035,
+    "to_way": 1330194036,
+    "lat": 49.8391963,
+    "lon": 24.0252835
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 254913253,
+    "from_way": 1330194035,
+    "to_way": 1330194035,
+    "lat": 49.8391963,
+    "lon": 24.0252835
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 6196376060,
+    "from_way": 1330194037,
+    "to_way": 1330194037,
+    "lat": 49.8392989,
+    "lon": 24.0254497
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 6196376060,
+    "from_way": 1330194036,
+    "to_way": 661851672,
+    "lat": 49.8392989,
+    "lon": 24.0254497
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 6196376060,
+    "from_way": 1330194037,
+    "to_way": 661851672,
+    "lat": 49.8392989,
+    "lon": 24.0254497
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5228993656,
+    "from_way": 1330194796,
+    "to_way": 1330194796,
+    "lat": 49.8383711,
+    "lon": 24.0239438
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 5228993656,
+    "from_way": 1330194796,
+    "to_way": 540507497,
+    "lat": 49.8383711,
+    "lon": 24.0239438
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 5228993656,
+    "from_way": 1330194796,
+    "to_way": 1330194797,
+    "lat": 49.8383711,
+    "lon": 24.0239438
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 267373190,
+    "from_way": 1330194796,
+    "to_way": 1330194796,
+    "lat": 49.8381142,
+    "lon": 24.0235453
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5228993656,
+    "from_way": 1330194797,
+    "to_way": 1330194797,
+    "lat": 49.8383711,
+    "lon": 24.0239438
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5228993656,
+    "from_way": 1330194797,
+    "to_way": 540507497,
+    "lat": 49.8383711,
+    "lon": 24.0239438
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 5679758845,
+    "from_way": 1330194035,
+    "to_way": 1330194035,
+    "lat": 49.8387012,
+    "lon": 24.024485
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 5679758845,
+    "from_way": 1330194035,
+    "to_way": 588764265,
+    "lat": 49.8387012,
+    "lon": 24.024485
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1802520968,
+    "from_way": 1330195737,
+    "to_way": 1330195737,
+    "lat": 49.8374428,
+    "lon": 24.0224
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1802520968,
+    "from_way": 1330195737,
+    "to_way": 169080930,
+    "lat": 49.8374428,
+    "lon": 24.0224
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1640500377,
+    "from_way": 1330195738,
+    "to_way": 1330195738,
+    "lat": 49.8371076,
+    "lon": 24.0218212
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713225,
+    "from_way": 60270099,
+    "to_way": 60270099,
+    "lat": 49.8347321,
+    "lon": 24.020512
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713227,
+    "from_way": 60270099,
+    "to_way": 60270099,
+    "lat": 49.8346218,
+    "lon": 24.0200563
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261713225,
+    "from_way": 260725237,
+    "to_way": 60270099,
+    "lat": 49.8347321,
+    "lon": 24.020512
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4793234475,
+    "from_way": 47932115,
+    "to_way": 47932115,
+    "lat": 49.8349989,
+    "lon": 24.020948
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4793234475,
+    "from_way": 47932115,
+    "to_way": 486762759,
+    "lat": 49.8349989,
+    "lon": 24.020948
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713225,
+    "from_way": 47932115,
+    "to_way": 47932115,
+    "lat": 49.8347321,
+    "lon": 24.020512
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 261713225,
+    "from_way": 47932115,
+    "to_way": 60270099,
+    "lat": 49.8347321,
+    "lon": 24.020512
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 4793234475,
+    "from_way": 1330199098,
+    "to_way": 47932115,
+    "lat": 49.8349989,
+    "lon": 24.020948
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4793234475,
+    "from_way": 1330199098,
+    "to_way": 1330199098,
+    "lat": 49.8349989,
+    "lon": 24.020948
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 4793234475,
+    "from_way": 1330199098,
+    "to_way": 486762759,
+    "lat": 49.8349989,
+    "lon": 24.020948
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 422123830,
+    "from_way": 1330199098,
+    "to_way": 1330199098,
+    "lat": 49.8355739,
+    "lon": 24.0218535
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 422123830,
+    "from_way": 239290899,
+    "to_way": 239290899,
+    "lat": 49.8355739,
+    "lon": 24.0218535
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 422123830,
+    "from_way": 239290899,
+    "to_way": 1330199098,
+    "lat": 49.8355739,
+    "lon": 24.0218535
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 422123830,
+    "from_way": 239290899,
+    "to_way": 39903201,
+    "lat": 49.8355739,
+    "lon": 24.0218535
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713224,
+    "from_way": 239290899,
+    "to_way": 239290899,
+    "lat": 49.8361494,
+    "lon": 24.0227668
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713223,
+    "from_way": 36152711,
+    "to_way": 36152711,
+    "lat": 49.834069,
+    "lon": 24.0196008
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 11991971322,
+    "from_way": 36152711,
+    "to_way": 36152711,
+    "lat": 49.8340154,
+    "lon": 24.0196833
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713221,
+    "from_way": 85335693,
+    "to_way": 85335693,
+    "lat": 49.8327038,
+    "lon": 24.0185519
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261713221,
+    "from_way": 47932113,
+    "to_way": 1441606848,
+    "lat": 49.8327038,
+    "lon": 24.0185519
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 609625724,
+    "from_way": 73174156,
+    "to_way": 73174156,
+    "lat": 49.8322934,
+    "lon": 24.0183491
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713200,
+    "from_way": 73174156,
+    "to_way": 73174156,
+    "lat": 49.8322247,
+    "lon": 24.0185107
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713200,
+    "from_way": 172398690,
+    "to_way": 172398690,
+    "lat": 49.8322247,
+    "lon": 24.0185107
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713200,
+    "from_way": 658135354,
+    "to_way": 658135354,
+    "lat": 49.8322247,
+    "lon": 24.0185107
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 609625724,
+    "from_way": 163615923,
+    "to_way": 163615923,
+    "lat": 49.8322934,
+    "lon": 24.0183491
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713201,
+    "from_way": 163615923,
+    "to_way": 163615923,
+    "lat": 49.8324006,
+    "lon": 24.0180971
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713201,
+    "from_way": 658142423,
+    "to_way": 658142423,
+    "lat": 49.8324006,
+    "lon": 24.0180971
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713201,
+    "from_way": 60268757,
+    "to_way": 60268757,
+    "lat": 49.8324006,
+    "lon": 24.0180971
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 341101739,
+    "from_way": 1334816056,
+    "to_way": 1334816056,
+    "lat": 49.8297155,
+    "lon": 24.0323958
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 341101739,
+    "from_way": 1334816056,
+    "to_way": 41415493,
+    "lat": 49.8297155,
+    "lon": 24.0323958
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 341101739,
+    "from_way": 963724316,
+    "to_way": 963724316,
+    "lat": 49.8297155,
+    "lon": 24.0323958
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 341101739,
+    "from_way": 963724316,
+    "to_way": 41415493,
+    "lat": 49.8297155,
+    "lon": 24.0323958
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8259903250,
+    "from_way": 965703551,
+    "to_way": 965703551,
+    "lat": 49.8294472,
+    "lon": 24.0321827
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 384965119,
+    "from_way": 965703551,
+    "to_way": 965703551,
+    "lat": 49.8293808,
+    "lon": 24.0321279
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 261713143,
+    "from_way": 976774451,
+    "to_way": 297368675,
+    "lat": 49.8292996,
+    "lon": 24.0320603
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713143,
+    "from_way": 976774451,
+    "to_way": 976774451,
+    "lat": 49.8292996,
+    "lon": 24.0320603
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713143,
+    "from_way": 641279877,
+    "to_way": 641279877,
+    "lat": 49.8292996,
+    "lon": 24.0320603
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 384964842,
+    "from_way": 297368675,
+    "to_way": 963725965,
+    "lat": 49.8294582,
+    "lon": 24.0318061
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 384964842,
+    "from_way": 297372683,
+    "to_way": 297372683,
+    "lat": 49.8294582,
+    "lon": 24.0318061
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 341101739,
+    "from_way": 963724316,
+    "to_way": 1334816056,
+    "lat": 49.8297155,
+    "lon": 24.0323958
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 341101739,
+    "from_way": 41415493,
+    "to_way": 41415493,
+    "lat": 49.8297155,
+    "lon": 24.0323958
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 341101739,
+    "from_way": 41415493,
+    "to_way": 1334816056,
+    "lat": 49.8297155,
+    "lon": 24.0323958
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713142,
+    "from_way": 30800105,
+    "to_way": 30800105,
+    "lat": 49.8283039,
+    "lon": 24.0336088
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4237064435,
+    "from_way": 251910110,
+    "to_way": 251910110,
+    "lat": 49.8270648,
+    "lon": 24.0340521
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4237064435,
+    "from_way": 641282950,
+    "to_way": 641282950,
+    "lat": 49.8270648,
+    "lon": 24.0340521
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 4237064435,
+    "from_way": 641282950,
+    "to_way": 251910110,
+    "lat": 49.8270648,
+    "lon": 24.0340521
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 261713135,
+    "from_way": 36337385,
+    "to_way": 641282950,
+    "lat": 49.8275932,
+    "lon": 24.0338982
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713135,
+    "from_way": 36337385,
+    "to_way": 36337385,
+    "lat": 49.8275932,
+    "lon": 24.0338982
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713135,
+    "from_way": 36337386,
+    "to_way": 36337386,
+    "lat": 49.8275932,
+    "lon": 24.0338982
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 261713135,
+    "from_way": 36337386,
+    "to_way": 641282950,
+    "lat": 49.8275932,
+    "lon": 24.0338982
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 423836102,
+    "from_way": 36337386,
+    "to_way": 36337386,
+    "lat": 49.8274418,
+    "lon": 24.0333957
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 423836102,
+    "from_way": 417087707,
+    "to_way": 417087707,
+    "lat": 49.8274418,
+    "lon": 24.0333957
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713134,
+    "from_way": 251910110,
+    "to_way": 251910110,
+    "lat": 49.8266059,
+    "lon": 24.0342756
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261713134,
+    "from_way": 1330211124,
+    "to_way": 1330211124,
+    "lat": 49.8266059,
+    "lon": 24.0342756
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 261713134,
+    "from_way": 251910110,
+    "to_way": 1330211124,
+    "lat": 49.8266059,
+    "lon": 24.0342756
+  },
+  {
+    "restriction": "no_right_turn",
+    "via_node": 4237064435,
+    "from_way": 641282950,
+    "to_way": 424246680,
+    "lat": 49.8270648,
+    "lon": 24.0340521
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 11568972223,
+    "from_way": 967026554,
+    "to_way": 967026554,
+    "lat": 49.825125,
+    "lon": 24.0362134
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 417858250,
+    "from_way": 365862014,
+    "to_way": 934553363,
+    "lat": 49.8251828,
+    "lon": 24.0361098
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 4693264949,
+    "from_way": 368167615,
+    "to_way": 1331308140,
+    "lat": 49.827493,
+    "lon": 23.950735
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 1973490990,
+    "from_way": 327547516,
+    "to_way": 1170487234,
+    "lat": 49.8188811,
+    "lon": 23.9704427
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8259903250,
+    "from_way": 963724316,
+    "to_way": 963724316,
+    "lat": 49.8294472,
+    "lon": 24.0321827
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 384965119,
+    "from_way": 30800041,
+    "to_way": 30800041,
+    "lat": 49.8293808,
+    "lon": 24.0321279
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 247249379,
+    "from_way": 22947723,
+    "to_way": 22947723,
+    "lat": 49.8302441,
+    "lon": 24.0317304
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 247249379,
+    "from_way": 731915700,
+    "to_way": 731915700,
+    "lat": 49.8302441,
+    "lon": 24.0317304
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 500020894,
+    "from_way": 41415492,
+    "to_way": 41415492,
+    "lat": 49.8324816,
+    "lon": 24.0351018
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 500020894,
+    "from_way": 1335266357,
+    "to_way": 1335266357,
+    "lat": 49.8324816,
+    "lon": 24.0351018
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 500020895,
+    "from_way": 158551370,
+    "to_way": 158551370,
+    "lat": 49.8326875,
+    "lon": 24.0338421
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 500020895,
+    "from_way": 965361403,
+    "to_way": 965361403,
+    "lat": 49.8326875,
+    "lon": 24.0338421
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 254913244,
+    "from_way": 4774391,
+    "to_way": 4774391,
+    "lat": 49.839377,
+    "lon": 24.0227713
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 257495110,
+    "from_way": 513696185,
+    "to_way": 513696185,
+    "lat": 49.83544,
+    "lon": 24.0052794
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 257495110,
+    "from_way": 163392042,
+    "to_way": 163392042,
+    "lat": 49.83544,
+    "lon": 24.0052794
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 12000288085,
+    "from_way": 263317567,
+    "to_way": 270898263,
+    "lat": 49.8564453,
+    "lon": 24.0205811
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1677884471,
+    "from_way": 351401897,
+    "to_way": 155380597,
+    "lat": 49.8182226,
+    "lon": 24.0767194
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1677884471,
+    "from_way": 351401897,
+    "to_way": 351401897,
+    "lat": 49.8182226,
+    "lon": 24.0767194
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1762951523,
+    "from_way": 183780176,
+    "to_way": 1341477356,
+    "lat": 49.8258134,
+    "lon": 24.073757
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1762951523,
+    "from_way": 183780176,
+    "to_way": 183780176,
+    "lat": 49.8258134,
+    "lon": 24.073757
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1677889820,
+    "from_way": 448705407,
+    "to_way": 155380634,
+    "lat": 49.823091,
+    "lon": 24.0749608
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1677889820,
+    "from_way": 448705407,
+    "to_way": 448705407,
+    "lat": 49.823091,
+    "lon": 24.0749608
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1762951523,
+    "from_way": 816998896,
+    "to_way": 183780176,
+    "lat": 49.8258134,
+    "lon": 24.073757
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1762951523,
+    "from_way": 816998896,
+    "to_way": 816998896,
+    "lat": 49.8258134,
+    "lon": 24.073757
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4941087767,
+    "from_way": 1341477356,
+    "to_way": 503860916,
+    "lat": 49.8261662,
+    "lon": 24.0730092
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4941087767,
+    "from_way": 1341477356,
+    "to_way": 1341477356,
+    "lat": 49.8261662,
+    "lon": 24.0730092
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4580710882,
+    "from_way": 1342366315,
+    "to_way": 1342366316,
+    "lat": 49.8111068,
+    "lon": 24.0794684
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 373162154,
+    "from_way": 179619163,
+    "to_way": 33075701,
+    "lat": 49.8320378,
+    "lon": 23.9760558
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4580710882,
+    "from_way": 1342366316,
+    "to_way": 229275599,
+    "lat": 49.8111068,
+    "lon": 24.0794684
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1768196196,
+    "from_way": 229275606,
+    "to_way": 165264358,
+    "lat": 49.8102552,
+    "lon": 24.0795636
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1681534897,
+    "from_way": 155790236,
+    "to_way": 229275602,
+    "lat": 49.8116455,
+    "lon": 24.0792778
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2077503525,
+    "from_way": 197526029,
+    "to_way": 1373671973,
+    "lat": 49.8128755,
+    "lon": 24.0788068
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1679021404,
+    "from_way": 1373671973,
+    "to_way": 155514910,
+    "lat": 49.8133361,
+    "lon": 24.0786215
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 10723195349,
+    "from_way": 858834109,
+    "to_way": 1376409110,
+    "lat": 49.8649125,
+    "lon": 24.0409939
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 257541686,
+    "from_way": 1382022549,
+    "to_way": 392301450,
+    "lat": 49.842375,
+    "lon": 24.0584399
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1256784623,
+    "from_way": 30915397,
+    "to_way": 1214806850,
+    "lat": 49.8479991,
+    "lon": 24.0005312
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1256784623,
+    "from_way": 30915397,
+    "to_way": 30915397,
+    "lat": 49.8479991,
+    "lon": 24.0005312
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 254855265,
+    "from_way": 33145246,
+    "to_way": 1214806850,
+    "lat": 49.8478585,
+    "lon": 24.0009681
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 254855265,
+    "from_way": 33145246,
+    "to_way": 33145246,
+    "lat": 49.8478585,
+    "lon": 24.0009681
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 387999427,
+    "from_way": 1378900797,
+    "to_way": 139125934,
+    "lat": 49.8317511,
+    "lon": 24.0169337
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 387999427,
+    "from_way": 1378900797,
+    "to_way": 1393639783,
+    "lat": 49.8317511,
+    "lon": 24.0169337
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 387999427,
+    "from_way": 1378900797,
+    "to_way": 1378900797,
+    "lat": 49.8317511,
+    "lon": 24.0169337
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 1641063942,
+    "from_way": 1412511263,
+    "to_way": 24162236,
+    "lat": 49.8619718,
+    "lon": 24.0179084
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 1641063942,
+    "from_way": 1412511263,
+    "to_way": 151286456,
+    "lat": 49.8619718,
+    "lon": 24.0179084
+  },
+  {
+    "restriction": "only_straight_on",
+    "via_node": 13064952887,
+    "from_way": 184472544,
+    "to_way": 1421701747,
+    "lat": 49.8247579,
+    "lon": 23.9784858
+  },
+  {
+    "restriction": "only_left_turn",
+    "via_node": 341103882,
+    "from_way": 417087723,
+    "to_way": 30478504,
+    "lat": 49.828323,
+    "lon": 24.0342595
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 7864780360,
+    "from_way": 1314151999,
+    "to_way": 1314151999,
+    "lat": 49.8085226,
+    "lon": 24.0393236
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1882058069,
+    "from_way": 241531286,
+    "to_way": 241531286,
+    "lat": 49.8551644,
+    "lon": 24.0160116
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 261715339,
+    "from_way": 241531288,
+    "to_way": 241531288,
+    "lat": 49.854885,
+    "lon": 24.015014
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2284836807,
+    "from_way": 226838288,
+    "to_way": 226838288,
+    "lat": 49.8598008,
+    "lon": 24.026478
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 374477932,
+    "from_way": 33146305,
+    "to_way": 33146305,
+    "lat": 49.8168503,
+    "lon": 23.9982958
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 590089662,
+    "from_way": 183463343,
+    "to_way": 183463343,
+    "lat": 49.8600904,
+    "lon": 24.0268808
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8701634080,
+    "from_way": 226838291,
+    "to_way": 226838291,
+    "lat": 49.8629793,
+    "lon": 24.0315669
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 8701634080,
+    "from_way": 226838291,
+    "to_way": 893436399,
+    "lat": 49.8629793,
+    "lon": 24.0315669
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 8701634080,
+    "from_way": 226838291,
+    "to_way": 226838291,
+    "lat": 49.8629793,
+    "lon": 24.0315669
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 8701634080,
+    "from_way": 226838291,
+    "to_way": 893436399,
+    "lat": 49.8629793,
+    "lon": 24.0315669
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1928095515,
+    "from_way": 1376409110,
+    "to_way": 1376409110,
+    "lat": 49.8648266,
+    "lon": 24.0401762
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4396621475,
+    "from_way": 226838300,
+    "to_way": 226838300,
+    "lat": 49.8643094,
+    "lon": 24.0363623
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4396621475,
+    "from_way": 226838300,
+    "to_way": 441975354,
+    "lat": 49.8643094,
+    "lon": 24.0363623
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2355728643,
+    "from_way": 858834112,
+    "to_way": 858834112,
+    "lat": 49.8642495,
+    "lon": 24.0359605
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2410188727,
+    "from_way": 858834114,
+    "to_way": 1152884512,
+    "lat": 49.8639582,
+    "lon": 24.0344496
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2410188727,
+    "from_way": 858834114,
+    "to_way": 858834114,
+    "lat": 49.8639582,
+    "lon": 24.0344496
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1636996491,
+    "from_way": 858834115,
+    "to_way": 858834115,
+    "lat": 49.8639046,
+    "lon": 24.0342754
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13078190929,
+    "from_way": 1492226094,
+    "to_way": 1492226094,
+    "lat": 49.8628092,
+    "lon": 24.0310643
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 13078190929,
+    "from_way": 1492226094,
+    "to_way": 1423053647,
+    "lat": 49.8628092,
+    "lon": 24.0310643
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13078190926,
+    "from_way": 1492226802,
+    "to_way": 1492226802,
+    "lat": 49.8626908,
+    "lon": 24.0307145
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 13078190926,
+    "from_way": 1492226802,
+    "to_way": 1423053646,
+    "lat": 49.8626908,
+    "lon": 24.0307145
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13078190923,
+    "from_way": 1492226804,
+    "to_way": 1492226804,
+    "lat": 49.8625418,
+    "lon": 24.0302745
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 13078190923,
+    "from_way": 1492226804,
+    "to_way": 1423053645,
+    "lat": 49.8625418,
+    "lon": 24.0302745
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13078190920,
+    "from_way": 1492226806,
+    "to_way": 1492226806,
+    "lat": 49.862484,
+    "lon": 24.0301038
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 13078190920,
+    "from_way": 1492226806,
+    "to_way": 1423053644,
+    "lat": 49.862484,
+    "lon": 24.0301038
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1928095515,
+    "from_way": 1376409110,
+    "to_way": 1376409110,
+    "lat": 49.8648266,
+    "lon": 24.0401762
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 4396621475,
+    "from_way": 226838300,
+    "to_way": 226838300,
+    "lat": 49.8643094,
+    "lon": 24.0363623
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 4396621475,
+    "from_way": 226838300,
+    "to_way": 441975354,
+    "lat": 49.8643094,
+    "lon": 24.0363623
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2355728643,
+    "from_way": 858834112,
+    "to_way": 858834112,
+    "lat": 49.8642495,
+    "lon": 24.0359605
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2410188727,
+    "from_way": 858834114,
+    "to_way": 1152884512,
+    "lat": 49.8639582,
+    "lon": 24.0344496
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2410188727,
+    "from_way": 858834114,
+    "to_way": 858834114,
+    "lat": 49.8639582,
+    "lon": 24.0344496
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1636996491,
+    "from_way": 858834115,
+    "to_way": 858834115,
+    "lat": 49.8639046,
+    "lon": 24.0342754
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13078190929,
+    "from_way": 1492226094,
+    "to_way": 1492226094,
+    "lat": 49.8628092,
+    "lon": 24.0310643
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 13078190929,
+    "from_way": 1492226094,
+    "to_way": 1423053647,
+    "lat": 49.8628092,
+    "lon": 24.0310643
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13078190926,
+    "from_way": 1492227036,
+    "to_way": 1492227036,
+    "lat": 49.8626908,
+    "lon": 24.0307145
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 13078190926,
+    "from_way": 1492227036,
+    "to_way": 1423053646,
+    "lat": 49.8626908,
+    "lon": 24.0307145
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13078190923,
+    "from_way": 1492227038,
+    "to_way": 1492227038,
+    "lat": 49.8625418,
+    "lon": 24.0302745
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 13078190923,
+    "from_way": 1492227038,
+    "to_way": 1423053645,
+    "lat": 49.8625418,
+    "lon": 24.0302745
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13078190920,
+    "from_way": 1492227040,
+    "to_way": 1492227040,
+    "lat": 49.862484,
+    "lon": 24.0301038
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 13078190920,
+    "from_way": 1492227040,
+    "to_way": 1423053644,
+    "lat": 49.862484,
+    "lon": 24.0301038
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 856516834,
+    "from_way": 395807566,
+    "to_way": 395807566,
+    "lat": 49.8105678,
+    "lon": 24.0193848
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2652626171,
+    "from_way": 170265146,
+    "to_way": 170265146,
+    "lat": 49.8075139,
+    "lon": 23.9818078
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2071413478,
+    "from_way": 832229554,
+    "to_way": 832229554,
+    "lat": 49.8106691,
+    "lon": 23.9974734
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 12919649992,
+    "from_way": 1303517654,
+    "to_way": 1303517654,
+    "lat": 49.8097703,
+    "lon": 24.0081689
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1837546048,
+    "from_way": 38855501,
+    "to_way": 38855501,
+    "lat": 49.8012486,
+    "lon": 23.9803299
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262175945,
+    "from_way": 335015016,
+    "to_way": 335015016,
+    "lat": 49.8198751,
+    "lon": 24.0203585
+  },
+  {
+    "restriction": "only_right_turn",
+    "via_node": 2355106375,
+    "from_way": 226754619,
+    "to_way": 1368839984,
+    "lat": 49.8192391,
+    "lon": 24.0202412
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 2355106375,
+    "from_way": 1368839984,
+    "to_way": 1368839984,
+    "lat": 49.8192391,
+    "lon": 24.0202412
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 2355106375,
+    "from_way": 1368839984,
+    "to_way": 226754619,
+    "lat": 49.8192391,
+    "lon": 24.0202412
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1812905589,
+    "from_way": 170142616,
+    "to_way": 170142616,
+    "lat": 49.8706698,
+    "lon": 24.0579296
+  },
+  {
+    "restriction": "no_straight_on",
+    "via_node": 4880768492,
+    "from_way": 496365046,
+    "to_way": 496365035,
+    "lat": 49.8128731,
+    "lon": 24.0195931
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 262068626,
+    "from_way": 165081638,
+    "to_way": 165081638,
+    "lat": 49.8107917,
+    "lon": 24.0795514
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1786365333,
+    "from_way": 165081638,
+    "to_way": 165081638,
+    "lat": 49.811042,
+    "lon": 24.0794904
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1768196196,
+    "from_way": 229275606,
+    "to_way": 229275606,
+    "lat": 49.8102552,
+    "lon": 24.0795636
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 1768196196,
+    "from_way": 229275596,
+    "to_way": 229275596,
+    "lat": 49.8102552,
+    "lon": 24.0795636
+  },
+  {
+    "restriction": "no_left_turn",
+    "via_node": 13755265812,
+    "from_way": 965385030,
+    "to_way": 1502873980,
+    "lat": 49.8319219,
+    "lon": 23.975411
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13755265812,
+    "from_way": 965385030,
+    "to_way": 965385030,
+    "lat": 49.8319219,
+    "lon": 23.975411
+  },
+  {
+    "restriction": "no_u_turn",
+    "via_node": 13755265812,
+    "from_way": 1502873981,
+    "to_way": 1502873981,
+    "lat": 49.8319219,
+    "lon": 23.975411
+  }
+]

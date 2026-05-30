@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "source": "env_meta.pkl",
+  "points": [
+    {
+      "index": 0,
+      "kind": "hub",
+      "lat": 49.845,
+      "lon": 24.01,
+      "name_uk": "Гуманітарний штаб «Карітас»",
+      "name_en": "Caritas Humanitarian Headquarters",
+      "name": "Caritas Humanitarian Headquarters"
+    },
+    {
+      "index": 1,
+      "kind": "hub",
+      "lat": 49.853,
+      "lon": 24.032,
+      "name_uk": "Центр гуманітарної допомоги «Емаус»",
+      "name_en": "Emmaus Humanitarian Aid Center",
+      "name": "Emmaus Humanitarian Aid Center"
+    },
+    {
+      "index": 2,
+      "kind": "hub",
+      "lat": 49.838,
+      "lon": 24.006,
+      "name_uk": "Гуманітарний склад МГО «Голоси дітей»",
+      "name_en": "Children's Voices NGO Humanitarian Warehouse",
+      "name": "Children's Voices NGO Humanitarian Warehouse"
+    },
+    {
+      "index": 3,
+      "kind": "hub",
+      "lat": 49.836,
+      "lon": 24.048,
+      "name_uk": "Регіональний координаційний центр",
+      "name_en": "Regional Coordination Center",
+      "name": "Regional Coordination Center"
+    },
+    {
+      "index": 4,
+      "kind": "hospital",
+      "lat": 49.84122056100196,
+      "lon": 24.01817126301102,
+      "name_uk": "Клінічна лікарня Львівської залізниці",
+      "name_en": "Lviv Railway Clinical Hospital",
+      "name": "Lviv Railway Clinical Hospital"
+    },
+    {
+      "index": 5,
+      "kind": "hospital",
+      "lat": 49.83803314660822,
+      "lon": 24.048569949825605,
+      "name_uk": "Львівська обласна клінічна лікарня",
+      "name_en": "Lviv Regional Clinical Hospital",
+      "name": "Lviv Regional Clinical Hospital"
+    },
+    {
+      "index": 6,
+      "kind": "hospital",
+      "lat": 49.79476068448851,
+      "lon": 24.02476652709438,
+      "name_uk": "Обласний державний онкологічний регіональний лікувально-діагностичний центр",
+      "name_en": "Regional Oncology Treatment and Diagnostic Center",
+      "name": "Regional Oncology Treatment and Diagnostic Center"
+    },
+    {
+      "index": 7,
+      "kind": "hospital",
+      "lat": 49.84217103827931,
+      "lon": 24.046354529234105,
+      "name_uk": "Львівська обласна інфекційна клінічна лікарня 7-е відділення",
+      "name_en": "Lviv Regional Infectious Disease Hospital, Ward 7",
+      "name": "Lviv Regional Infectious Disease Hospital, Ward 7"
+    },
+    {
+      "index": 8,
+      "kind": "hospital",
+      "lat": 49.87379126835167,
+      "lon": 24.03498258595701,
+      "name_uk": "Лікарня Святого Миколая",
+      "name_en": "St. Nicholas Hospital",
+      "name": "St. Nicholas Hospital"
+    },
+    {
+      "index": 9,
+      "kind": "hospital",
+      "lat": 49.83371449980489,
+      "lon": 24.049702532791706,
+      "name_uk": "Інфекційна комунальна клінічна лікарня",
+      "name_en": "Municipal Infectious Disease Clinical Hospital",
+      "name": "Municipal Infectious Disease Clinical Hospital"
+    },
+    {
+      "index": 10,
+      "kind": "hospital",
+      "lat": 49.84684809006749,
+      "lon": 24.031131747496467,
+      "name_uk": "1-ша міська клінічна лікарня ім. Князя Лева",
+      "name_en": "1st Municipal Clinical Hospital named after Prince Leo",
+      "name": "1st Municipal Clinical Hospital named after Prince Leo"
+    },
+    {
+      "index": 11,
+      "kind": "hospital",
+      "lat": 49.79775816776195,
+      "lon": 24.06620140334802,
+      "name_uk": "Львівський обласний спеціалізований диспансер радіаційного захисту населення",
+      "name_en": "Lviv Regional Specialized Radiation Protection Dispensary",
+      "name": "Lviv Regional Specialized Radiation Protection Dispensary"
+    },
+    {
+      "index": 12,
+      "kind": "hospital",
+      "lat": 49.82182137560313,
+      "lon": 23.9800655822796,
+      "name_uk": "Комунальна 3-тя міська стоматологічна поліклініка",
+      "name_en": "Municipal 3rd City Dental Polyclinic",
+      "name": "Municipal 3rd City Dental Polyclinic"
+    },
+    {
+      "index": 13,
+      "kind": "hospital",
+      "lat": 49.87436067684797,
+      "lon": 24.039435618054775,
+      "name_uk": "Комунальна Міська Клінічна Лікарня Швидкої Медичної Допомоги",
+      "name_en": "Municipal City Emergency Clinical Hospital",
+      "name": "Municipal City Emergency Clinical Hospital"
+    },
+    {
+      "index": 14,
+      "kind": "hospital",
+      "lat": 49.82690408808499,
+      "lon": 24.034551094783424,
+      "name_uk": "1-е терапевтичне відділення 4-ї міської клінічної лікарні",
+      "name_en": "1st Therapeutic Department, 4th Municipal Clinical Hospital",
+      "name": "1st Therapeutic Department, 4th Municipal Clinical Hospital"
+    },
+    {
+      "index": 15,
+      "kind": "hospital",
+      "lat": 49.85261024999999,
+      "lon": 24.02146595,
+      "name_uk": "Лінкон",
+      "name_en": "Lincoln",
+      "name": "Lincoln"
+    },
+    {
+      "index": 16,
+      "kind": "hospital",
+      "lat": 49.85314793579048,
+      "lon": 24.022421319765453,
+      "name_uk": "Львівська обласна госпрозрахункова поліклініка",
+      "name_en": "Lviv Regional Fee-for-Service Polyclinic",
+      "name": "Lviv Regional Fee-for-Service Polyclinic"
+    },
+    {
+      "index": 17,
+      "kind": "hospital",
+      "lat": 49.84493321941719,
+      "lon": 24.018957716860555,
+      "name_uk": "Комунальна 3-тя міська клінічна лікарня м. Львова",
+      "name_en": "Municipal 3rd City Clinical Hospital of Lviv",
+      "name": "Municipal 3rd City Clinical Hospital of Lviv"
+    },
+    {
+      "index": 18,
+      "kind": "hospital",
+      "lat": 49.844732547846704,
+      "lon": 24.017934595252775,
+      "name_uk": "Пологовий будинок 3-ї міської клінічної лікарні",
+      "name_en": "Maternity Ward, 3rd Municipal Clinical Hospital",
+      "name": "Maternity Ward, 3rd Municipal Clinical Hospital"
+    },
+    {
+      "index": 19,
+      "kind": "hospital",
+      "lat": 49.83166818255391,
+      "lon": 24.02674815854686,
+      "name_uk": "Львівський обласний дитячий психоневрологічний диспансер",
+      "name_en": "Lviv Regional Children's Neuropsychiatric Dispensary",
+      "name": "Lviv Regional Children's Neuropsychiatric Dispensary"
+    },
+    {
+      "index": 20,
+      "kind": "hospital",
+      "lat": 49.85023307272627,
+      "lon": 24.04770491293706,
+      "name_uk": "Міський дерматовенерологічний диспансер, стаціонар",
+      "name_en": "City Dermatovenerological Dispensary, Inpatient Unit",
+      "name": "City Dermatovenerological Dispensary, Inpatient Unit"
+    },
+    {
+      "index": 21,
+      "kind": "hospital",
+      "lat": 49.842689421962056,
+      "lon": 24.04416809616227,
+      "name_uk": "Львівська обласна дитяча клінічна лікарня «Охматдит»",
+      "name_en": "Lviv Regional Children's Clinical Hospital (Okhmatdyt)",
+      "name": "Lviv Regional Children's Clinical Hospital (Okhmatdyt)"
+    },
+    {
+      "index": 22,
+      "kind": "hospital",
+      "lat": 49.858070374323624,
+      "lon": 24.02687255020751,
+      "name_uk": "Центр ментального здоров'я імені Святого Лева",
+      "name_en": "St. Leo Mental Health Center",
+      "name": "St. Leo Mental Health Center"
+    },
+    {
+      "index": 23,
+      "kind": "hospital",
+      "lat": 49.81536589605147,
+      "lon": 24.047689795071705,
+      "name_uk": "Львівська Обласна Дитяча Спеціалізована Клінічна Лікарня",
+      "name_en": "Lviv Regional Children's Specialized Clinical Hospital",
+      "name": "Lviv Regional Children's Specialized Clinical Hospital"
+    },
+    {
+      "index": 24,
+      "kind": "hospital",
+      "lat": 49.83107250903852,
+      "lon": 23.991848898455707,
+      "name_uk": "Львівський обласний кардіологічний центр",
+      "name_en": "Lviv Regional Cardiology Center",
+      "name": "Lviv Regional Cardiology Center"
+    },
+    {
+      "index": 25,
+      "kind": "hospital",
+      "lat": 49.83082678417911,
+      "lon": 24.00960566128202,
+      "name_uk": "5-та Міська клінічна лікарня відділення стаціонару",
+      "name_en": "5th Municipal Clinical Hospital, Inpatient Unit",
+      "name": "5th Municipal Clinical Hospital, Inpatient Unit"
+    },
+    {
+      "index": 26,
+      "kind": "hospital",
+      "lat": 49.828874466270996,
+      "lon": 24.04854870039297,
+      "name_uk": "Міський психоневрологічний диспансер, стаціонар №1",
+      "name_en": "City Neuropsychiatric Dispensary, Inpatient Unit No. 1",
+      "name": "City Neuropsychiatric Dispensary, Inpatient Unit No. 1"
+    },
+    {
+      "index": 27,
+      "kind": "hospital",
+      "lat": 49.82250905563325,
+      "lon": 24.03701442312219,
+      "name_uk": "Комунальна 4-та міська клінічна лікарня",
+      "name_en": "Municipal 4th City Clinical Hospital",
+      "name": "Municipal 4th City Clinical Hospital"
+    },
+    {
+      "index": 28,
+      "kind": "hospital",
+      "lat": 49.81750376671632,
+      "lon": 23.990676855354184,
+      "name_uk": "Львівська обласна клінічна психіатрична лікарня",
+      "name_en": "Lviv Regional Clinical Psychiatric Hospital",
+      "name": "Lviv Regional Clinical Psychiatric Hospital"
+    },
+    {
+      "index": 29,
+      "kind": "hospital",
+      "lat": 49.87770944543358,
+      "lon": 24.00575502400463,
+      "name_uk": "Дитяче стаціонарне протитуберкульозне відділення МО «Фтизіопульмонологія»",
+      "name_en": "Children's Inpatient Anti-Tuberculosis Unit, Phthisiopulmonology",
+      "name": "Children's Inpatient Anti-Tuberculosis Unit, Phthisiopulmonology"
+    },
+    {
+      "index": 30,
+      "kind": "hospital",
+      "lat": 49.87339285116006,
+      "lon": 24.01369510591569,
+      "name_uk": "Лікарня УМВС України у Львівській області",
+      "name_en": "Ministry of Internal Affairs Hospital in Lviv Oblast",
+      "name": "Ministry of Internal Affairs Hospital in Lviv Oblast"
+    },
+    {
+      "index": 31,
+      "kind": "hospital",
+      "lat": 49.854174695506735,
+      "lon": 24.028943927268102,
+      "name_uk": "Медичний центр Святої Параскеви",
+      "name_en": "St. Paraskeva Medical Center",
+      "name": "St. Paraskeva Medical Center"
+    },
+    {
+      "index": 32,
+      "kind": "hospital",
+      "lat": 49.832614305204174,
+      "lon": 24.019602112872896,
+      "name_uk": "Військово-медична служба СБУ",
+      "name_en": "SBU Military Medical Service",
+      "name": "SBU Military Medical Service"
+    },
+    {
+      "index": 33,
+      "kind": "hospital",
+      "lat": 49.83903149069492,
+      "lon": 24.011109587986695,
+      "name_uk": "Комунальна 3-тя міська клінічна лікарня",
+      "name_en": "Municipal 3rd City Clinical Hospital",
+      "name": "Municipal 3rd City Clinical Hospital"
+    },
+    {
+      "index": 34,
+      "kind": "hospital",
+      "lat": 49.82744859085018,
+      "lon": 24.01526826936278,
+      "name_uk": "Львівська обласна лікарня позалегеневого туберкульозу",
+      "name_en": "Lviv Regional Extrapulmonary Tuberculosis Hospital",
+      "name": "Lviv Regional Extrapulmonary Tuberculosis Hospital"
+    },
+    {
+      "index": 35,
+      "kind": "hospital",
+      "lat": 49.814738351160614,
+      "lon": 24.071213529230093,
+      "name_uk": "Львівський державний обласний клінічний перинатальний центр",
+      "name_en": "Lviv State Regional Clinical Perinatal Center",
+      "name": "Lviv State Regional Clinical Perinatal Center"
+    },
+    {
+      "index": 36,
+      "kind": "hospital",
+      "lat": 49.81300482374251,
+      "lon": 24.049844788113685,
+      "name_uk": "Лікарня Святого Луки",
+      "name_en": "St. Luke's Hospital",
+      "name": "St. Luke's Hospital"
+    },
+    {
+      "index": 37,
+      "kind": "hospital",
+      "lat": 49.83969018295839,
+      "lon": 24.043814263975065,
+      "name_uk": "Військово-медичний клінічний центр західного регіону",
+      "name_en": "Western Region Military Clinical Center",
+      "name": "Western Region Military Clinical Center"
+    },
+    {
+      "index": 38,
+      "kind": "hospital",
+      "lat": 49.84468560270132,
+      "lon": 24.01350227726611,
+      "name_uk": "Клініка амбулаторно-поліклінічної допомоги",
+      "name_en": "Outpatient and Polyclinic Care Clinic",
+      "name": "Outpatient and Polyclinic Care Clinic"
+    },
+    {
+      "index": 39,
+      "kind": "hospital",
+      "lat": 49.8311496820912,
+      "lon": 24.010001824973028,
+      "name_uk": "5-та Міська клінічна лікарня відділення стаціонару і поліклінічне відділення",
+      "name_en": "5th Municipal Clinical Hospital, Inpatient and Polyclinic Units",
+      "name": "5th Municipal Clinical Hospital, Inpatient and Polyclinic Units"
+    },
+    {
+      "index": 40,
+      "kind": "hospital",
+      "lat": 49.81866011538891,
+      "lon": 24.050378913211777,
+      "name_uk": "Медичний Центр Нейроклінік",
+      "name_en": "Neuroclinic Medical Center",
+      "name": "Neuroclinic Medical Center"
+    },
+    {
+      "index": 41,
+      "kind": "hospital",
+      "lat": 49.82575730237268,
+      "lon": 23.967056286449676,
+      "name_uk": "5-а міська клінічна поліклініка",
+      "name_en": "5th Municipal Clinical Polyclinic",
+      "name": "5th Municipal Clinical Polyclinic"
+    },
+    {
+      "index": 42,
+      "kind": "hospital",
+      "lat": 49.84486969200877,
+      "lon": 23.967731752855283,
+      "name_uk": "3-я міська поліклініка",
+      "name_en": "3rd Municipal Polyclinic",
+      "name": "3rd Municipal Polyclinic"
+    },
+    {
+      "index": 43,
+      "kind": "hospital",
+      "lat": 49.83086919012928,
+      "lon": 24.004282771641723,
+      "name_uk": "Львівський обласний лікарсько-фізкультурний диспансер",
+      "name_en": "Lviv Regional Medical and Sports Dispensary",
+      "name": "Lviv Regional Medical and Sports Dispensary"
+    }
+  ]
+}

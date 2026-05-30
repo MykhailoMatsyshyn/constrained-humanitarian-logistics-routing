@@ -1,0 +1,22 @@
+[run]
+source = app
+omit =
+    app/vrp/service.py
+    app/vrp/hybrid.py
+    app/vrp/aco.py
+    app/vrp/mmas.py
+    app/vrp/matrix_points.py
+    app/vrp/genetic.py
+    app/services/*
+    app/graph_loader.py
+    app/main.py
+    app/routers/*
+    app/__init__.py
+    app/vrp/__init__.py
+    app/algorithms/__init__.py
+
+[report]
+show_missing = true
+skip_empty = true
+precision = 1
+fail_under = 70
