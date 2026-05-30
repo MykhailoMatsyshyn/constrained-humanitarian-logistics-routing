@@ -1,0 +1,314 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ── Strip default Mapbox popup chrome ── */
+.mapboxgl-popup-content {
+  padding: 0 !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-top .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-left .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-right .mapboxgl-popup-tip {
+  display: none !important;
+  border: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+.mapboxgl-popup {
+  z-index: 30;
+}
+
+/* Hide default Mapbox bottom controls */
+.mapboxgl-ctrl-bottom-left,
+.mapboxgl-ctrl-bottom-right,
+.mapboxgl-ctrl-logo,
+.mapboxgl-ctrl-attrib {
+  display: none !important;
+}
+
+/* Header saved route / vehicle dropdown */
+@keyframes header-select-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.header-select-dropdown {
+  transform-origin: top center;
+  animation: header-select-reveal 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes header-select-dismiss {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+}
+
+.header-select-dropdown--closing {
+  animation: header-select-dismiss 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+  pointer-events: none;
+}
+
+.header-select-dropdown--closing .header-select-row-in {
+  animation: none;
+}
+
+@keyframes header-select-row-in {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.header-select-row-in {
+  animation: header-select-row-in 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes vehicle-type-hero-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.vehicle-type-hero-in {
+  animation: vehicle-type-hero-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vehicle-type-hero-in {
+    animation: none;
+  }
+}
+
+@keyframes vrp-map-pulse {
+  0%,
+  100% {
+    opacity: 0.65;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes vrp-progress-slide {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
+}
+
+@keyframes vrp-marker-ring {
+  0% {
+    transform: translate(-50%, -50%) scale(0.85);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.35);
+    opacity: 0;
+  }
+}
+
+.vrp-solving-map-tint {
+  animation: vrp-map-pulse 2s ease-in-out infinite;
+}
+
+.vrp-solving-progress-bar {
+  animation: vrp-progress-slide 1.4s ease-in-out infinite;
+}
+
+.vrp-fleet-marker-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  border: 2px solid;
+  pointer-events: none;
+  animation: vrp-marker-ring 1.2s ease-out infinite;
+}
+
+.vrp-fleet-marker-solving .vrp-fleet-marker-body {
+  animation: vrp-fleet-marker-pulse 1s ease-in-out infinite;
+}
+
+@keyframes vrp-fleet-marker-pulse {
+  0%,
+  100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.15);
+  }
+}
+
+@keyframes infra-hub-pulse {
+  0% {
+    transform: translateX(-50%) scale(0.92);
+    opacity: 0.75;
+  }
+  70% {
+    transform: translateX(-50%) scale(1.12);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(-50%) scale(1.12);
+    opacity: 0;
+  }
+}
+
+.infra-hub-pulse-ring {
+  animation: infra-hub-pulse 1.6s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vrp-solving-map-tint,
+  .vrp-solving-progress-bar,
+  .vrp-fleet-marker-ring,
+  .vrp-fleet-marker-solving .vrp-fleet-marker-body {
+    animation: none;
+  }
+
+  .infra-hub-pulse-ring {
+    animation: none;
+  }
+}
+
+.header-select-option {
+  border-left: 3px solid transparent;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.header-select-option:hover,
+.header-select-option[data-selected="true"] {
+  border-left-color: var(--select-bar, rgba(120, 120, 120, 0.45));
+}
+
+.vrp-param-card {
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.dark .vrp-param-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.vrp-param-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.35), rgba(16, 185, 129, 0.35));
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.12);
+  transition: filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dark .vrp-param-slider {
+  background: linear-gradient(90deg, rgba(96, 165, 250, 0.38), rgba(52, 211, 153, 0.38));
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.vrp-param-slider:hover {
+  filter: brightness(1.06);
+}
+
+.vrp-param-slider:focus-visible {
+  outline: none;
+  box-shadow:
+    inset 0 1px 2px rgba(15, 23, 42, 0.12),
+    0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+.vrp-param-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  background: linear-gradient(180deg, #ffffff 0%, #dbeafe 100%);
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.25);
+}
+
+.dark .vrp-param-slider::-webkit-slider-thumb {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: linear-gradient(180deg, #bfdbfe 0%, #60a5fa 100%);
+}
+
+.vrp-param-slider::-moz-range-track {
+  height: 8px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.35), rgba(16, 185, 129, 0.35));
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.dark .vrp-param-slider::-moz-range-track {
+  background: linear-gradient(90deg, rgba(96, 165, 250, 0.38), rgba(52, 211, 153, 0.38));
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.vrp-param-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  background: linear-gradient(180deg, #ffffff 0%, #dbeafe 100%);
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.25);
+}
+
+.dark .vrp-param-slider::-moz-range-thumb {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: linear-gradient(180deg, #bfdbfe 0%, #60a5fa 100%);
+}

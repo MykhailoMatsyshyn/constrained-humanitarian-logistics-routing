@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Top end-stop (thick horizontal bar) -->
+  <line x1="3" y1="3" x2="21" y2="3" stroke-width="2.4"/>
+  <!-- Bottom end-stop -->
+  <line x1="3" y1="21" x2="21" y2="21" stroke-width="2.4"/>
+  <!-- Vertical arrow shaft -->
+  <line x1="12" y1="6" x2="12" y2="18"/>
+  <!-- Top arrowhead -->
+  <polyline points="9,6.5 12,3.5 15,6.5"/>
+  <!-- Bottom arrowhead -->
+  <polyline points="9,17.5 12,20.5 15,17.5"/>
+</svg>
