@@ -31,11 +31,10 @@ import type {
 
 interface UseOsmDataParams {
   onReady?: () => void;
-  onRestrictionsLoaded?: (restrictions: RestrictionPoint[]) => void;
 }
 
 /** Fetches and parses all OSM layers: boundary, restrictions, infra, bridges, and way limits. */
-export function useOsmData({ onReady, onRestrictionsLoaded }: UseOsmDataParams) {
+export function useOsmData({ onReady }: UseOsmDataParams) {
   const [boundaryRing, setBoundaryRing] = useState<Coord[] | null>(null);
   const [restrictions, setRestrictions] = useState<RestrictionPoint[]>([]);
   const [bridges, setBridges] = useState<BridgeWay[]>([]);
@@ -87,7 +86,8 @@ export function useOsmData({ onReady, onRestrictionsLoaded }: UseOsmDataParams) 
         const mw = parseVal(tags.maxweight);
         const mwid = parseVal(tags.maxwidth);
         const mal = parseVal(tags.maxaxleload);
-        if (mh === null && mw === null && mwid === null && mal === null) continue;
+        if (mh === null && mw === null && mwid === null && mal === null)
+          continue;
 
         let lng: number, lat: number;
         if (el.type === "node") {
@@ -117,7 +117,6 @@ export function useOsmData({ onReady, onRestrictionsLoaded }: UseOsmDataParams) 
       }
       console.log(`[restrictions] ${restrPts.length} обмежень`);
       setRestrictions(restrPts);
-      onRestrictionsLoaded?.(restrPts);
     };
 
     fetchOverpassCached("bkr_boundary_v4", BOUNDARY_QUERY)
@@ -149,7 +148,7 @@ export function useOsmData({ onReady, onRestrictionsLoaded }: UseOsmDataParams) 
       cancelled = true;
       clearTimeout(t);
     };
-  }, [onReady, onRestrictionsLoaded]);
+  }, [onReady]);
 
   // Hospitals load only after the Lviv boundary ring — keeps the VRP set at ~40 inside city limits.
   useEffect(() => {
@@ -206,7 +205,10 @@ export function useOsmData({ onReady, onRestrictionsLoaded }: UseOsmDataParams) 
       fetchOverpassCached("bkr_height_limit_ways_v1", HEIGHT_LIMIT_WAYS_QUERY)
         .then((data) => {
           if (cancelled) return;
-          const parsed = parseHeightLimitWays(data.elements ?? [], boundaryRing);
+          const parsed = parseHeightLimitWays(
+            data.elements ?? [],
+            boundaryRing,
+          );
           setHeightLimitWays(parsed);
           console.log(
             `[height-limit-ways] loaded ${parsed.length} ділянок (maxheight)`,

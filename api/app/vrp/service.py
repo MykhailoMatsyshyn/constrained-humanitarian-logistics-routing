@@ -9,7 +9,6 @@ from typing import Any, Dict, Iterator, List, Optional, Tuple
 
 from fastapi import HTTPException
 
-from app.algorithms.lviv_routing import path_to_coords_multidigraph
 from app.algorithms.vehicle_params import VehicleParams, vehicle_params_from_api
 from app.graph_loader import get_graph, get_turn_data
 from app.vrp.aco import aco, iter_run_aco
@@ -24,7 +23,7 @@ from app.vrp.models import AcoParams, GaParams, HybridParams, MmasParams, VrpFle
 from app.vrp.routing_ctx import (
     RouteCtx,
     build_filter_cache,
-    get_full_route_path,
+    build_vehicle_route_coordinates,
     per_vehicle_costs,
 )
 from app.vrp.snap import snap_to_node
@@ -217,19 +216,15 @@ def _vehicle_geometry(
     use_priority: bool,
 ) -> Tuple[List[List[float]], List[str]]:
     hospital_ids = [h["id"] for h in hosp_seq]
-    node_path = get_full_route_path(
+    coords = build_vehicle_route_coordinates(
         ctx,
+        G,
         hubs[f["hub_id"]],
         hosp_seq,
         f["vehicle"],
         routing_alg,
         use_signals=use_signals,
         use_priority=use_priority,
-    )
-    coords = (
-        path_to_coords_multidigraph(G, node_path)
-        if len(node_path) >= 2
-        else []
     )
     return coords, hospital_ids
 
@@ -251,13 +246,12 @@ def _build_response(
     use_signals: bool,
     use_priority: bool,
 ) -> VrpSolveResponse:
-    covered_ids: set[str] = set()
+    routed_ids: set[str] = set()
     vehicle_results: List[VrpVehicleResult] = []
 
     for v_idx, f in enumerate(fleet):
         hosp_seq = routes[v_idx]
         hospital_ids = [h["id"] for h in hosp_seq]
-        covered_ids.update(hospital_ids)
         coords, _ = _vehicle_geometry(
             G,
             ctx,
@@ -268,6 +262,8 @@ def _build_response(
             use_signals=use_signals,
             use_priority=use_priority,
         )
+        if len(coords) >= 2:
+            routed_ids.update(hospital_ids)
         vehicle_results.append(
             VrpVehicleResult(
                 fleet_id=f["id"],
@@ -284,7 +280,7 @@ def _build_response(
         )
 
     all_ids = {h["id"] for h in hospitals}
-    uncovered = sorted(all_ids - covered_ids)
+    uncovered = sorted(all_ids - routed_ids)
 
     return VrpSolveResponse(
         solver=solver,
@@ -293,7 +289,7 @@ def _build_response(
         total_cost_sec=float(total_cost),
         per_vehicle_costs=[float(c) if c != float("inf") else 0.0 for c in per_vehicle],
         vehicles=vehicle_results,
-        hospitals_covered=len(covered_ids),
+        hospitals_covered=len(routed_ids),
         hospitals_total=len(hospitals),
         uncovered_hospital_ids=uncovered,
         elapsed_ms=round(elapsed_ms, 1),
@@ -553,33 +549,6 @@ def _iter_solve_ga_stream(
                 "hospitals_covered": covered,
                 "hospitals_total": len(hospitals),
             }
-            for v_idx, f in enumerate(fleet):
-                hosp_seq = routes[v_idx]
-                if not hosp_seq:
-                    continue
-                coords, hospital_ids = _vehicle_geometry(
-                    G,
-                    ctx,
-                    f,
-                    hubs,
-                    hosp_seq,
-                    routing_alg,
-                    use_signals=use_signals,
-                    use_priority=use_priority,
-                )
-                if len(coords) < 2:
-                    continue
-                yield {
-                    "type": "step",
-                    "fleet_id": f["id"],
-                    "vehicle_index": v_idx,
-                    "hospital_id": hospital_ids[-1] if hospital_ids else "",
-                    "hospital_ids": hospital_ids,
-                    "stops": len(hospital_ids),
-                    "hospitals_covered": covered,
-                    "hospitals_total": len(hospitals),
-                    "geometry": {"type": "LineString", "coordinates": coords},
-                }
             continue
 
         if event["type"] == "result":
@@ -632,7 +601,7 @@ def _iter_solve_ga_stream(
         hubs,
         routes,
         per_v,
-        total if best_cost == float("inf") else best_cost,
+        total,
         routing_alg,
         elapsed_ms,
         solver=solver,

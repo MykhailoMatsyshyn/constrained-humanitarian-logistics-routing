@@ -28,6 +28,7 @@ import { mergeVehicleParams } from "@/components/VehiclePanel";
 import { VehicleTypeIcon } from "@/components/VehicleTypeIcon";
 import { t as garageT } from "@/components/vehicleGarageCopy";
 import { normalizeVehicleType } from "@/lib/aashto";
+import { buildAnalyticsRestrictionsFromMapLayers } from "@/lib/mapRestrictionAnalytics";
 import { solveVrpStream } from "@/lib/api/vrp";
 import type {
   AcoParams,
@@ -124,6 +125,7 @@ import { ButtonTurnRestrictions } from "./components/Buttons";
 import { SidebarInfraSection } from "./components/SidebarInfraSection";
 import { buildInfraPoints, filterInfraToLviv } from "./parseInfra";
 import {
+  VRP_DEMO_FLEET_SEEDED_KEY,
   VRP_FLEET_STORAGE_KEY,
   buildDemoFleet,
   canAssignFleetToHub,
@@ -266,7 +268,22 @@ export function LvivMap({
     widthLimitWays,
     heightLimitWays,
     infraPoints,
-  } = useOsmData({ onReady, onRestrictionsLoaded });
+  } = useOsmData({ onReady });
+
+  const analyticsRestrictions = useMemo(
+    () =>
+      buildAnalyticsRestrictionsFromMapLayers(
+        widthLimitWays,
+        heightLimitWays,
+        weightWays,
+        bridges,
+      ),
+    [widthLimitWays, heightLimitWays, weightWays, bridges],
+  );
+
+  useEffect(() => {
+    onRestrictionsLoaded?.(analyticsRestrictions);
+  }, [analyticsRestrictions, onRestrictionsLoaded]);
 
   // ─── Persistence hooks ─────────────────────────────────────────────────────
 
@@ -278,7 +295,8 @@ export function LvivMap({
   } = useSavedVehicles();
   const { savedVrpFleets, setSavedVrpFleets, savedVrpFleetsHydrated } =
     useSavedVrpFleets();
-  const { vrpFleet, setVrpFleet, vrpFleetHydrated } = useVrpFleet();
+  const { vrpFleet, setVrpFleet, vrpFleetHydrated, demoFleetAutoLoaded } =
+    useVrpFleet();
 
   // ─── Traffic ───────────────────────────────────────────────────────────────
 
@@ -1184,8 +1202,16 @@ export function LvivMap({
   const deleteVehiclePreset = useCallback(
     (id: string) => {
       setSavedVehicleConfigs((prev) => prev.filter((v) => v.id !== id));
+      // Clear stale catalogId from active fleet vehicles that reference this preset.
+      // Without this, normalizeFleetAssignments could drop fleet vehicles if catalogId
+      // is ever reused, and canAssignFleetToHub would wrongly block re-adding the type.
+      setVrpFleet((prev) =>
+        prev.map((v) =>
+          v.catalogId === id ? { ...v, catalogId: undefined } : v,
+        ),
+      );
     },
-    [setSavedVehicleConfigs],
+    [setSavedVehicleConfigs, setVrpFleet],
   );
 
   const startEditVehiclePreset = useCallback((item: SavedVehicleConfig) => {
@@ -1475,6 +1501,13 @@ export function LvivMap({
   }, [setVrpFleet]);
 
   const clearVrpFleet = useCallback(() => {
+    if (typeof window !== "undefined") {
+      try {
+        window.localStorage.setItem(VRP_DEMO_FLEET_SEEDED_KEY, "1");
+      } catch {
+        /* ignore */
+      }
+    }
     setVrpFleet([]);
     setSelectedFleetId(null);
     setHubPickVehicleId(null);
@@ -2043,6 +2076,11 @@ export function LvivMap({
   }, [vrpTaskSectionOpen]);
 
   useEffect(() => {
+    if (!vrpFleetHydrated || !demoFleetAutoLoaded) return;
+    setVrpTaskSectionOpen(true);
+  }, [vrpFleetHydrated, demoFleetAutoLoaded]);
+
+  useEffect(() => {
     if (vrpTaskSectionOpen) {
       vrpInfraDriveRef.current = true;
       setVrpMapInfraMounted(true);
@@ -2508,6 +2546,19 @@ export function LvivMap({
   const vrpAnalyticsFleet = useMemo(
     () => savedVrpFleets.find((f) => f.id === vrpAnalyticsFleetId) ?? null,
     [savedVrpFleets, vrpAnalyticsFleetId],
+  );
+
+  const vrpAnalyticsHospitals = useMemo(
+    () =>
+      infraPoints
+        .filter((p) => p.type === "hospital")
+        .map((p) => ({
+          id: p.id,
+          lat: p.lat,
+          lng: p.lng,
+          name: p.name,
+        })),
+    [infraPoints],
   );
 
   const savedVrpFleetPanelWidth = "min(320px, calc(100vw - 24px))";
@@ -5588,7 +5639,7 @@ export function LvivMap({
         }}
       >
         <div className="flex items-center justify-between px-3 pt-3 pb-1 shrink-0">
-          <span className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider opacity-60">
+          <span className="flex items-center gap-1.5 text-[13px] font-semibold uppercase tracking-wider opacity-65">
             <svg
               width="14"
               height="14"
@@ -5609,7 +5660,7 @@ export function LvivMap({
           <div className="flex items-center gap-1">
             <button
               type="button"
-              className="w-6 h-6 flex items-center justify-center rounded-lg opacity-80 hover:opacity-100 transition-opacity cursor-pointer"
+              className="w-7 h-7 flex items-center justify-center rounded-lg opacity-80 hover:opacity-100 transition-opacity cursor-pointer"
               style={overlayStyle}
               onClick={() => {
                 if (vrpAnalyticsPanelExpanded) {
@@ -5702,6 +5753,8 @@ export function LvivMap({
         >
           <VrpAlgorithmsComparison
             runs={vrpAnalyticsFleet?.runs ?? []}
+            fleet={vrpAnalyticsFleet?.fleet}
+            hospitals={vrpAnalyticsHospitals}
             isDark={isDark}
             language={language}
             fleetName={vrpAnalyticsFleet?.name}

@@ -132,7 +132,10 @@ export function AccessStats({ restrictions, params, dark }: AccessStatsProps) {
         >
           —
         </div>
-        <p className="text-[13px] font-medium max-w-[220px]" style={{ color: muted }}>
+        <p
+          className="text-[13px] font-medium max-w-[220px]"
+          style={{ color: muted }}
+        >
           {L.empty}
         </p>
       </div>
@@ -169,9 +172,7 @@ export function AccessStats({ restrictions, params, dark }: AccessStatsProps) {
               border: dark
                 ? "1px solid rgba(255,255,255,0.18)"
                 : "1px solid rgba(0,0,0,0.12)",
-              boxShadow: dark
-                ? "none"
-                : "0 1px 2px rgba(0,0,0,0.04)",
+              boxShadow: dark ? "none" : "0 1px 2px rgba(0,0,0,0.04)",
             }}
           >
             <span className="font-bold">{stats.total}</span>
@@ -343,10 +344,16 @@ function HeroSummary({
   return (
     <div className="min-w-0">
       <div className="flex items-baseline gap-1 tabular-nums leading-none">
-        <span className="text-[40px] font-mono font-bold" style={{ color: ink }}>
+        <span
+          className="text-[40px] font-mono font-bold"
+          style={{ color: ink }}
+        >
           {passable}
         </span>
-        <span className="text-[22px] font-mono font-semibold pb-0.5" style={{ color: muted }}>
+        <span
+          className="text-[22px] font-mono font-semibold pb-0.5"
+          style={{ color: muted }}
+        >
           /{total}
         </span>
       </div>
@@ -662,7 +669,11 @@ function DimensionTile({
               />
             )}
             {fits.no > 0 && (
-              <MiniStat n={fits.no} label={labels.blocked} color={FIT_COLOR.no} />
+              <MiniStat
+                n={fits.no}
+                label={labels.blocked}
+                color={FIT_COLOR.no}
+              />
             )}
             <span
               className="text-[13px] font-semibold tabular-nums self-center ml-auto"
@@ -737,7 +748,10 @@ function InfraTile({
         : FIT_COLOR.ok;
 
   return (
-    <div className="rounded-xl px-3 py-2.5 flex flex-col gap-2" style={tileStyle(dark)}>
+    <div
+      className="rounded-xl px-3 py-2.5 flex flex-col gap-2"
+      style={tileStyle(dark)}
+    >
       <div className="flex items-center gap-2.5">
         <div
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg"
@@ -757,9 +771,15 @@ function InfraTile({
           <p className="text-[13px] font-semibold" style={{ color: labelInk }}>
             {label}
           </p>
-          <p className="text-[17px] font-mono font-bold tabular-nums mt-0.5" style={{ color: ink }}>
+          <p
+            className="text-[17px] font-mono font-bold tabular-nums mt-0.5"
+            style={{ color: ink }}
+          >
             {stat.fits.ok}
-            <span className="text-[12px] font-semibold" style={{ color: muted }}>
+            <span
+              className="text-[12px] font-semibold"
+              style={{ color: muted }}
+            >
               {" "}
               / {stat.total}
             </span>
@@ -776,7 +796,11 @@ function InfraTile({
         ariaLabel={`${label}: ${stat.fits.ok} ${fitLabels.pass}`}
       />
       <div className="flex flex-wrap gap-x-2 gap-y-0.5">
-        <MiniStat n={stat.fits.ok} label={fitLabels.pass} color={FIT_COLOR.ok} />
+        <MiniStat
+          n={stat.fits.ok}
+          label={fitLabels.pass}
+          color={FIT_COLOR.ok}
+        />
         {stat.fits.warn > 0 && (
           <MiniStat
             n={stat.fits.warn}

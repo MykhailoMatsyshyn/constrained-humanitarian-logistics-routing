@@ -17,6 +17,7 @@ from app.algorithms.lviv_routing import (
     apply_vehicle_filter,
     astar_turn_constraints,
     dijkstra_turn_constraints,
+    path_to_coords_multidigraph,
 )
 from app.algorithms.vehicle_params import VehicleParams
 
@@ -82,6 +83,44 @@ def build_filter_cache(
     return cache
 
 
+def _route_nodes_on_graph(
+    G: nx.MultiDiGraph,
+    ctx: RouteCtx,
+    node_from: Any,
+    node_to: Any,
+    vehicle: VehicleParams,
+    algorithm: str,
+    *,
+    use_signals: bool,
+    use_priority: bool,
+) -> Tuple[Optional[list], float, int]:
+    vtype = vehicle.vehicle_type
+    bt, be = ctx.filter_cache[vtype]
+    blocked_edges = set(be) | ctx.traffic_blocked_edges
+    penalty_edges = ctx.penalty_edges
+    if algorithm == "astar":
+        return astar_turn_constraints(
+            G,
+            node_from,
+            node_to,
+            blocked_turns=bt,
+            blocked_edges=blocked_edges,
+            penalty_edges=penalty_edges,
+            use_signals=use_signals,
+            use_priority=use_priority,
+        )
+    return dijkstra_turn_constraints(
+        G,
+        node_from,
+        node_to,
+        blocked_turns=bt,
+        blocked_edges=blocked_edges,
+        penalty_edges=penalty_edges,
+        use_signals=use_signals,
+        use_priority=use_priority,
+    )
+
+
 def _route_nodes(
     ctx: RouteCtx,
     node_from: Any,
@@ -92,31 +131,17 @@ def _route_nodes(
     use_signals: bool,
     use_priority: bool,
 ) -> Tuple[Optional[list], float]:
-    vtype = vehicle.vehicle_type
-    bt, be = ctx.filter_cache[vtype]
-    blocked_edges = set(be) | ctx.traffic_blocked_edges
-    penalty_edges = ctx.penalty_edges
-    if algorithm == "astar":
-        return astar_turn_constraints(
-            ctx.G,
-            node_from,
-            node_to,
-            blocked_turns=bt,
-            blocked_edges=blocked_edges,
-            penalty_edges=penalty_edges,
-            use_signals=use_signals,
-            use_priority=use_priority,
-        )
-    return dijkstra_turn_constraints(
+    path, cost, _ = _route_nodes_on_graph(
         ctx.G,
+        ctx,
         node_from,
         node_to,
-        blocked_turns=bt,
-        blocked_edges=blocked_edges,
-        penalty_edges=penalty_edges,
+        vehicle,
+        algorithm,
         use_signals=use_signals,
         use_priority=use_priority,
     )
+    return path, cost
 
 
 def get_travel_time(
@@ -137,7 +162,7 @@ def get_travel_time(
     if key in cache:
         return cache[key][0]
 
-    path, cost, _ = _route_nodes(
+    path, cost = _route_nodes(
         ctx,
         node_from,
         node_to,
@@ -166,7 +191,7 @@ def get_path(
     cache = ctx.cache_for(algorithm)
 
     if key not in cache or cache[key][1] is None:
-        path, cost, _ = _route_nodes(
+        path, cost = _route_nodes(
             ctx,
             node_from,
             node_to,
@@ -178,6 +203,120 @@ def get_path(
         cache[key] = (cost, path)
 
     return cache[key][1]
+
+
+def route_leg(
+    ctx: RouteCtx,
+    node_from: Any,
+    node_to: Any,
+    vehicle: VehicleParams,
+    algorithm: str = "dijkstra",
+    *,
+    use_signals: bool = True,
+    use_priority: bool = True,
+) -> Tuple[Optional[list], float]:
+    """
+    Route one leg with live Dijkstra/A* when the cache has no path yet.
+
+    Matrix pre-fill stores ``(cost, None)``; those entries are re-routed here
+    and the cache is updated with the real node path for map geometry.
+    """
+    key = (node_from, node_to, vehicle.vehicle_type)
+    cache = ctx.cache_for(algorithm)
+    cached = cache.get(key)
+    if cached is not None and cached[1] is not None:
+        return cached[1], cached[0]
+
+    path, cost = _route_nodes(
+        ctx,
+        node_from,
+        node_to,
+        vehicle,
+        algorithm,
+        use_signals=use_signals,
+        use_priority=use_priority,
+    )
+    if path is not None and cost != float("inf"):
+        cache[key] = (cost, path)
+    return path, cost
+
+
+def _coords_close(
+    a: List[float], b: List[float], *, eps: float = 1e-5
+) -> bool:
+    return abs(a[0] - b[0]) <= eps and abs(a[1] - b[1]) <= eps
+
+
+def build_vehicle_route_coordinates(
+    ctx: RouteCtx,
+    G: nx.MultiDiGraph,
+    hub: Dict[str, Any],
+    hosp_seq: List[Dict[str, Any]],
+    vehicle: VehicleParams,
+    algorithm: str = "dijkstra",
+    *,
+    use_signals: bool = True,
+    use_priority: bool = True,
+) -> List[List[float]]:
+    """
+    Road-following LineString coords hub → h0 → h1 → …
+
+    Routes on the graph between snapped nodes; leg endpoints are projected onto the
+    nearest road edge (STRtree) so lines meet markers like ``POST /api/route``.
+    """
+    from app.algorithms.lviv_routing import _node_xy
+    from app.vrp.snap import project_point_to_road
+
+    if not hosp_seq:
+        return []
+
+    def _lat_lon(record: Dict[str, Any], node: Any) -> Tuple[float, float]:
+        if "lat" in record:
+            lon = record.get("lon", record.get("lng"))
+            if lon is not None:
+                return float(record["lat"]), float(lon)
+        x, y = _node_xy(G, node)
+        return y, x
+
+    all_coords: List[List[float]] = []
+    prev_node = hub["node"]
+    prev_lat, prev_lon = _lat_lon(hub, prev_node)
+
+    for h in hosp_seq:
+        path, cost = route_leg(
+            ctx,
+            prev_node,
+            h["node"],
+            vehicle,
+            algorithm,
+            use_signals=use_signals,
+            use_priority=use_priority,
+        )
+        if not path or cost == float("inf") or len(path) < 2:
+            return []
+
+        leg_coords = path_to_coords_multidigraph(G, path)
+        if len(leg_coords) < 2:
+            return []
+
+        h_lat, h_lon = _lat_lon(h, h["node"])
+        leg_coords[0] = project_point_to_road(G, prev_lat, prev_lon)
+        leg_coords[-1] = project_point_to_road(G, h_lat, h_lon)
+
+        if all_coords:
+            if all_coords[-1] == leg_coords[0] or _coords_close(
+                all_coords[-1], leg_coords[0]
+            ):
+                all_coords.extend(leg_coords[1:])
+            else:
+                return []
+        else:
+            all_coords.extend(leg_coords)
+
+        prev_node = h["node"]
+        prev_lat, prev_lon = h_lat, h_lon
+
+    return all_coords
 
 
 def get_route_cost(
@@ -257,7 +396,7 @@ def get_full_route_path(
     prev_node = hub["node"]
 
     for h in hosp_seq:
-        path = get_path(
+        path, cost = route_leg(
             ctx,
             prev_node,
             h["node"],
@@ -266,11 +405,12 @@ def get_full_route_path(
             use_signals=use_signals,
             use_priority=use_priority,
         )
-        if path and len(path) > 1:
-            if full_path:
-                full_path.extend(path[1:])
-            else:
-                full_path.extend(path)
+        if not path or cost == float("inf") or len(path) < 2:
+            return []
+        if full_path:
+            full_path.extend(path[1:])
+        else:
+            full_path.extend(path)
         prev_node = h["node"]
 
     return full_path

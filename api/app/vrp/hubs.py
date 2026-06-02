@@ -1,4 +1,4 @@
-"""Humanitarian hubs — same coordinates as ``bkr-web`` ``LVIV_HUBS``."""
+"""Humanitarian hubs — same coordinates as ``web`` ``LVIV_HUBS``."""
 
 from __future__ import annotations
 

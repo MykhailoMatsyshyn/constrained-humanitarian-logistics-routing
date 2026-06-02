@@ -52,14 +52,18 @@ export function VehicleTypeIcon({
   type,
   isDark,
   variant = "thumb",
+  fitSlot = false,
   className = "",
 }: {
   type: VehicleCategory;
   isDark: boolean;
   variant?: Variant;
+  /** Keep icon dimensions but clip to a fixed list-row slot (no horizontal bleed). */
+  fitSlot?: boolean;
   className?: string;
 }) {
   const { w, h, className: sizeClass } = resolveIconSize(type, variant);
+  const slotClass = fitSlot ? "max-w-full min-w-0" : "";
 
   return (
     <Image
@@ -69,8 +73,10 @@ export function VehicleTypeIcon({
       alt=""
       unoptimized
       className={[
-        "h-auto shrink-0 object-contain object-center",
+        "h-auto object-contain object-center",
+        fitSlot ? "shrink min-w-0" : "shrink-0",
         sizeClass,
+        slotClass,
         isDark ? "brightness-0 invert" : "",
         className,
       ]

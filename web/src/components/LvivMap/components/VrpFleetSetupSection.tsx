@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 import { LVIV_HUBS } from "../constants";
 import type { VehicleParams } from "../types";
@@ -1269,15 +1270,68 @@ export function VrpFleetSetupSection({
       ) : null}
 
       {fleet.length > 0 ? (
-        <button
-          type="button"
-          className={`${sidebarActionButtonClass}`}
-          style={sidebarActionButtonStyle(isDark, overlayStyle)}
-          onClick={onClearFleet}
-        >
-          {uk ? "Очистити флот" : "Clear fleet"}
-        </button>
+        <ClearFleetButton
+          isDark={isDark}
+          overlayStyle={overlayStyle}
+          uk={uk}
+          onConfirm={onClearFleet}
+        />
       ) : null}
     </div>
+  );
+}
+
+function ClearFleetButton({
+  isDark,
+  overlayStyle,
+  uk,
+  onConfirm,
+}: {
+  isDark: boolean;
+  overlayStyle: CSSProperties;
+  uk: boolean;
+  onConfirm: () => void;
+}) {
+  const [pending, setPending] = useState(false);
+
+  if (pending) {
+    return (
+      <div className="flex gap-2">
+        <button
+          type="button"
+          className={`${sidebarActionButtonClass} flex-1`}
+          style={{
+            ...sidebarActionButtonStyle(isDark, overlayStyle),
+            border: "1px solid rgba(239,68,68,0.6)",
+            color: isDark ? "#fca5a5" : "#b91c1c",
+          }}
+          onClick={() => {
+            setPending(false);
+            onConfirm();
+          }}
+        >
+          {uk ? "Так, очистити" : "Yes, clear"}
+        </button>
+        <button
+          type="button"
+          className={`${sidebarActionButtonClass} flex-1`}
+          style={sidebarActionButtonStyle(isDark, overlayStyle)}
+          onClick={() => setPending(false)}
+        >
+          {uk ? "Скасувати" : "Cancel"}
+        </button>
+      </div>
+    );
+  }
+
+  return (
+    <button
+      type="button"
+      className={`${sidebarActionButtonClass}`}
+      style={sidebarActionButtonStyle(isDark, overlayStyle)}
+      onClick={() => setPending(true)}
+    >
+      {uk ? "Очистити флот" : "Clear fleet"}
+    </button>
   );
 }

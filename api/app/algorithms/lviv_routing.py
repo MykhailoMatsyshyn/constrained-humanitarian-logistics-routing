@@ -10,6 +10,7 @@ from __future__ import annotations
 import heapq
 import time as time_module
 import math
+import math
 import os
 from typing import Any, Dict, Optional, Set, Tuple
 
@@ -557,6 +558,32 @@ def compute_path_length_m(G: nx.MultiDiGraph, path: list) -> float:
     return total
 
 
+def _densify_polyline_xy(
+    pts: list,
+    *,
+    max_step_m: float = 30.0,
+) -> list:
+    """Insert points along straight segments so map lines do not look like long chords."""
+    if len(pts) < 2 or max_step_m <= 0:
+        return pts
+
+    from app.algorithms.utils import haversine_m
+
+    out = [pts[0]]
+    for i in range(len(pts) - 1):
+        x0, y0 = float(pts[i][0]), float(pts[i][1])
+        x1, y1 = float(pts[i + 1][0]), float(pts[i + 1][1])
+        dist_m = haversine_m(x0, y0, x1, y1)
+        if dist_m <= max_step_m:
+            out.append((x1, y1))
+            continue
+        steps = max(1, int(math.ceil(dist_m / max_step_m)))
+        for s in range(1, steps + 1):
+            t = s / steps
+            out.append((x0 + t * (x1 - x0), y0 + t * (y1 - y0)))
+    return out
+
+
 def path_to_coords_multidigraph(G: nx.MultiDiGraph, path: list) -> list:
     """
     Build LineString from edge geometries. Parallel edges: same as routing (min ``time_sec``).
@@ -609,6 +636,7 @@ def path_to_coords_multidigraph(G: nx.MultiDiGraph, path: list) -> list:
                         pts = pts[::-1]
         else:
             pts = [(xu, yu), (xv, yv)]
+            pts = _densify_polyline_xy(pts, max_step_m=30.0)
             if last_point is not None:
                 dist_start = (pts[0][0] - last_point[0]) ** 2 + (
                     pts[0][1] - last_point[1]

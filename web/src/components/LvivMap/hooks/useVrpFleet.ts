@@ -1,19 +1,39 @@
 import { useState, useEffect } from "react";
-import { VRP_FLEET_STORAGE_KEY, parseStoredFleet } from "../vrpFleet";
+import {
+  VRP_DEMO_FLEET_SEEDED_KEY,
+  VRP_FLEET_STORAGE_KEY,
+  buildDemoFleet,
+  parseStoredFleet,
+} from "../vrpFleet";
 import type { VrpFleetVehicle } from "../vrpFleet";
 
 /** Persists and hydrates the active (current) VRP fleet from localStorage. */
 export function useVrpFleet() {
   const [vrpFleet, setVrpFleet] = useState<VrpFleetVehicle[]>([]);
   const [vrpFleetHydrated, setVrpFleetHydrated] = useState(false);
+  const [demoFleetAutoLoaded, setDemoFleetAutoLoaded] = useState(false);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
     try {
       const raw = window.localStorage.getItem(VRP_FLEET_STORAGE_KEY);
-      setVrpFleet(parseStoredFleet(raw));
+      if (raw === null) {
+        setVrpFleet(buildDemoFleet());
+        setDemoFleetAutoLoaded(true);
+        return;
+      }
+      const fleet = parseStoredFleet(raw);
+      const demoDeclined =
+        window.localStorage.getItem(VRP_DEMO_FLEET_SEEDED_KEY) === "1";
+      if (fleet.length === 0 && !demoDeclined) {
+        setVrpFleet(buildDemoFleet());
+        setDemoFleetAutoLoaded(true);
+        return;
+      }
+      setVrpFleet(fleet);
     } catch {
-      /* ignore corrupted localStorage payload */
+      setVrpFleet(buildDemoFleet());
+      setDemoFleetAutoLoaded(true);
     } finally {
       setVrpFleetHydrated(true);
     }
@@ -32,5 +52,10 @@ export function useVrpFleet() {
     }
   }, [vrpFleet, vrpFleetHydrated]);
 
-  return { vrpFleet, setVrpFleet, vrpFleetHydrated };
+  return {
+    vrpFleet,
+    setVrpFleet,
+    vrpFleetHydrated,
+    demoFleetAutoLoaded,
+  };
 }

@@ -9,8 +9,8 @@ import {
   VehiclePanel,
   mergeVehicleParams,
   type VehicleParams,
-  type RoadRestriction,
 } from "@/components/VehiclePanel";
+import type { RoadRestrictionLike } from "@/lib/restrictionAccess";
 import type {
   RouteAlgorithm,
   SavedRouteSummary,
@@ -27,7 +27,7 @@ export default function Home() {
   const [vehicleParams, setVehicleParams] = useState<VehicleParams>(() =>
     mergeVehicleParams({}),
   );
-  const [restrictions, setRestrictions] = useState<RoadRestriction[]>([]);
+  const [restrictions, setRestrictions] = useState<RoadRestrictionLike[]>([]);
   const [panelOpen, setPanelOpen] = useState(true);
   const [leftPanelOpen, setLeftPanelOpen] = useState(true);
   const [vehiclePanelOpen, setVehiclePanelOpen] = useState(false);

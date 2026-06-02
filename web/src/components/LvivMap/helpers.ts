@@ -224,7 +224,9 @@ function centerOfBridgeGroup(segments: Coord[][]): Coord {
   return [(minLng + maxLng) / 2, (minLat + maxLat) / 2];
 }
 
-export function splitBridgeSegmentsByConnectivity(segments: Coord[][]): number[] {
+export function splitBridgeSegmentsByConnectivity(
+  segments: Coord[][],
+): number[] {
   if (segments.length === 0) return [];
 
   const groups = new Array<number>(segments.length).fill(-1);
@@ -511,10 +513,7 @@ function rawWeightWayIsOsmBridge(r: RawWeightWay): boolean {
   return true;
 }
 
-function weightTagsAreCompatible(
-  a: RawWeightWay,
-  b: RawWeightWay,
-): boolean {
+function weightTagsAreCompatible(a: RawWeightWay, b: RawWeightWay): boolean {
   if (a.maxweight !== b.maxweight) return false;
   if (a.maxaxleload !== b.maxaxleload) return false;
   const nameA = (a.tags.name || "").trim().toLowerCase();
@@ -560,7 +559,8 @@ function groupWeightWays(ways: RawWeightWay[]): WeightWay[] {
         if (
           weightTagsAreCompatible(current, candidate) &&
           weightWaysAreAdjacent(current, candidate) &&
-          rawWeightWayIsOsmBridge(current) === rawWeightWayIsOsmBridge(candidate)
+          rawWeightWayIsOsmBridge(current) ===
+            rawWeightWayIsOsmBridge(candidate)
         ) {
           visited.add(j);
           queue.push(j);

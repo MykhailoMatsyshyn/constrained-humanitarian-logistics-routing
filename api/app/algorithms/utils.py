@@ -2,11 +2,21 @@
 Helpers for graph-based routing (Dijkstra, A*).
 Graph nodes are (lon, lat) tuples; edges have time_sec, length, optionally geometry (LineString).
 """
+import math
 import re
 from typing import Any, Dict, Optional
 
 
 _NUM_RE = re.compile(r"-?\d+(?:[.,]\d+)?")
+
+
+def haversine_m(lon1: float, lat1: float, lon2: float, lat2: float) -> float:
+    r = 6_371_000.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp = math.radians(lat2 - lat1)
+    dl = math.radians(lon2 - lon1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(min(1.0, math.sqrt(a)))
 
 
 def pick_edge_dict(G: Any, u: Any, v: Any) -> Optional[Dict[str, Any]]:

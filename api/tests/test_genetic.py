@@ -10,6 +10,7 @@ from app.vrp.genetic import (
     encode,
     order_crossover,
     random_chromosome,
+    shuffle_within_vehicle_blocks,
     swap_mutation,
     tournament_selection,
 )
@@ -62,3 +63,19 @@ def test_chrom_to_hosp_routes_maps_indices():
     routes = chrom_to_hosp_routes([0, 2, 1], fleet, hospitals)
     assert routes[0][0]["id"] == "a"
     assert routes[1][0]["id"] == "b"
+
+
+def test_shuffle_within_vehicle_blocks_preserves_genes():
+    random.seed(3)
+    chrom = [0, 1, 2, 3, 4, 5]
+    shuffled = shuffle_within_vehicle_blocks(chrom, n_vehicles=2)
+    assert sorted(shuffled) == list(range(6))
+    assert decode(shuffled, 2) != decode(chrom, 2)
+
+
+def test_tournament_selection_prefers_feasible_cost():
+    population = [[0, 1, 2], [2, 1, 0], [1, 0, 2]]
+    costs = [float("inf"), 10.0, float("inf")]
+    random.seed(0)
+    winner = tournament_selection(population, costs, k=3)
+    assert winner == [2, 1, 0]

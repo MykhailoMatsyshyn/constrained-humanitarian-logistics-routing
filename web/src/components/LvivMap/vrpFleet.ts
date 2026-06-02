@@ -13,6 +13,8 @@ export type VrpFleetVehicle = {
 };
 
 export const VRP_FLEET_STORAGE_KEY = "bkr_vrp_fleet_v1";
+/** Set when user cleared the fleet so auto-demo is not restored on refresh. */
+export const VRP_DEMO_FLEET_SEEDED_KEY = "bkr_vrp_demo_fleet_seeded_v1";
 
 /** Maximum vehicles assigned to a single humanitarian hub. */
 export const MAX_VEHICLES_PER_HUB = 5;

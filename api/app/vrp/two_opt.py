@@ -21,22 +21,18 @@ def two_opt_route(
     *,
     use_signals: bool = True,
     use_priority: bool = True,
-    penalty_per_inf: float = 9_999.0,
 ) -> Tuple[List[Dict[str, Any]], float, int]:
     """
     2-opt on a single vehicle's sequence.
 
     Returns (improved_seq, cost, n_improvements).
-    Unreachable legs replaced by ``penalty_per_inf`` instead of inf
-    so the solver is not stuck when a hospital is physically inaccessible.
+    Unreachable routes stay at ``inf`` so totals are not inflated by penalties.
     """
     def cost_safe(seq: List[Dict[str, Any]]) -> float:
         raw = get_route_cost(
             ctx, hub, seq, vehicle, algorithm,
             use_signals=use_signals, use_priority=use_priority,
         )
-        if raw == float("inf"):
-            return float(penalty_per_inf * max(1, len(seq)))
         return raw
 
     if len(hosp_seq) <= 2:

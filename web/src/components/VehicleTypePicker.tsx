@@ -44,7 +44,7 @@ export function VehicleTypePicker({
 
   return (
     <div
-      className="rounded-2xl overflow-hidden"
+      className="@container rounded-2xl overflow-hidden min-w-0"
       style={{
         border: `1px solid ${divider}`,
         background: isDark ? "rgba(255,255,255,0.03)" : "rgba(0,0,0,0.02)",
@@ -54,10 +54,10 @@ export function VehicleTypePicker({
         language === "en" ? "Vehicle type selection" : "Вибір типу транспорту"
       }
     >
-      <div className="flex flex-col md:flex-row md:min-h-[280px]">
+      <div className="flex flex-col @min-[640px]:flex-row @min-[640px]:min-h-[280px] min-w-0">
         {/* Preview */}
         <div
-          className="flex flex-col items-center justify-between px-6 py-5 md:flex-[0_0_min(54%,360px)] md:min-w-[300px] lg:min-w-[340px] lg:flex-[0_0_380px] md:shrink-0 md:border-r"
+          className="flex flex-col items-center justify-between px-6 py-5 min-w-0 @min-[640px]:flex-[0_0_min(48%,320px)] @min-[640px]:max-w-[360px] @min-[640px]:shrink-0 @min-[640px]:border-r"
           style={{ borderColor: divider }}
         >
           <span
@@ -125,7 +125,7 @@ export function VehicleTypePicker({
 
         {/* Type list */}
         <div
-          className="flex flex-1 flex-col gap-2 p-3 md:p-4 min-w-0 border-t md:border-t-0"
+          className="flex flex-1 flex-col gap-2 p-3 @min-[640px]:p-4 min-w-0 border-t @min-[640px]:border-t-0"
           style={{ borderColor: divider }}
         >
           <span
@@ -165,7 +165,7 @@ export function VehicleTypePicker({
                 >
                   <div
                     className={[
-                      "flex h-12 w-20 shrink-0 items-center justify-center rounded-lg px-2 py-1.5 box-border transition-colors duration-150",
+                      "flex h-12 w-[7.5rem] shrink-0 items-center justify-center overflow-hidden rounded-lg px-1.5 py-1 box-border transition-colors duration-150",
                       active
                         ? isDark
                           ? "bg-white/10"
@@ -179,6 +179,7 @@ export function VehicleTypePicker({
                       type={id}
                       isDark={isDark}
                       variant="thumb"
+                      fitSlot
                       className={
                         active
                           ? "opacity-100"

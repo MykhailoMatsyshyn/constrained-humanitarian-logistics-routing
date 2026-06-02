@@ -13,6 +13,7 @@ import { t as garageT } from "@/components/vehicleGarageCopy";
 import { VehicleTypePicker } from "@/components/VehicleTypePicker";
 import { VehicleManualConfig } from "@/components/VehicleManualConfig";
 import { AccessStats } from "@/components/AccessStats";
+import type { RoadRestrictionLike } from "@/lib/restrictionAccess";
 import {
   applyAashtoDimensions,
   inferClosestAashtoType,
@@ -44,15 +45,7 @@ interface Params {
 
 export type { Params as VehicleParams };
 
-export interface RoadRestriction {
-  id: number;
-  maxheight: number | null;
-  maxweight: number | null;
-  maxwidth: number | null;
-  maxaxleload?: number | null;
-  isBridge: boolean;
-  isTunnel: boolean;
-}
+export type { RoadRestrictionLike as RoadRestriction };
 
 function isArticulatedBus(t: VehicleCategory): boolean {
   return isArticulatedVehicleType(t);
@@ -91,7 +84,7 @@ export function mergeVehicleParams(
 interface VehiclePanelProps {
   params?: Params;
   onParamsChange?: (p: Params) => void;
-  restrictions?: RoadRestriction[];
+  restrictions?: RoadRestrictionLike[];
   panelOpen?: boolean;
   onPanelOpenChange?: (open: boolean) => void;
   /** Persist current configuration to the catalog; returns the saved entry id. */
@@ -319,7 +312,10 @@ export function VehiclePanel({
                       +
                     </span>
                   </div>
-                  <h2 className="text-[17px] font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 truncate leading-tight">
+                  <h2
+                    className="text-[17px] font-semibold tracking-tight truncate leading-tight"
+                    style={{ color: dark ? "#fafafa" : "#18181b" }}
+                  >
                     {garageT("createVehicleTitle", language)}
                   </h2>
                 </div>

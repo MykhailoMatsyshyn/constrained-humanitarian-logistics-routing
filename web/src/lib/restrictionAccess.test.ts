@@ -20,7 +20,13 @@ describe("restrictionFitsVehicle", () => {
   it("returns no when height limit is below vehicle height", () => {
     expect(
       restrictionFitsVehicle(
-        { maxheight: 3.0, maxweight: null, maxwidth: null, isBridge: false, isTunnel: false },
+        {
+          maxheight: 3.0,
+          maxweight: null,
+          maxwidth: null,
+          isBridge: false,
+          isTunnel: false,
+        },
         { height: 4.0, width: 2.0, mass: 5, axle_load_t: 2 },
       ),
     ).toBe("no");
@@ -29,7 +35,13 @@ describe("restrictionFitsVehicle", () => {
   it("returns no when width limit is below vehicle width", () => {
     expect(
       restrictionFitsVehicle(
-        { maxheight: null, maxweight: null, maxwidth: 2.0, isBridge: false, isTunnel: false },
+        {
+          maxheight: null,
+          maxweight: null,
+          maxwidth: 2.0,
+          isBridge: false,
+          isTunnel: false,
+        },
         { height: 3.0, width: 2.4, mass: 5, axle_load_t: 2 },
       ),
     ).toBe("no");
@@ -38,7 +50,13 @@ describe("restrictionFitsVehicle", () => {
   it("returns no when weight limit is below vehicle mass", () => {
     expect(
       restrictionFitsVehicle(
-        { maxheight: null, maxweight: 10, maxwidth: null, isBridge: false, isTunnel: false },
+        {
+          maxheight: null,
+          maxweight: 10,
+          maxwidth: null,
+          isBridge: false,
+          isTunnel: false,
+        },
         { height: 3.0, width: 2.0, mass: 12, axle_load_t: 2 },
       ),
     ).toBe("no");
@@ -63,7 +81,13 @@ describe("restrictionFitsVehicle", () => {
   it("returns warn when clearance is within 10%", () => {
     expect(
       restrictionFitsVehicle(
-        { maxheight: 4.0, maxweight: null, maxwidth: null, isBridge: false, isTunnel: false },
+        {
+          maxheight: 4.0,
+          maxweight: null,
+          maxwidth: null,
+          isBridge: false,
+          isTunnel: false,
+        },
         { height: 3.8, width: 2.0, mass: 5, axle_load_t: 2 },
       ),
     ).toBe("warn");
@@ -72,7 +96,13 @@ describe("restrictionFitsVehicle", () => {
   it("returns warn when width clearance is within 10%", () => {
     expect(
       restrictionFitsVehicle(
-        { maxheight: null, maxweight: null, maxwidth: 2.5, isBridge: false, isTunnel: false },
+        {
+          maxheight: null,
+          maxweight: null,
+          maxwidth: 2.5,
+          isBridge: false,
+          isTunnel: false,
+        },
         { height: 3.0, width: 2.4, mass: 5, axle_load_t: 2 },
       ),
     ).toBe("warn");
@@ -81,7 +111,13 @@ describe("restrictionFitsVehicle", () => {
   it("returns warn when mass clearance is within 10%", () => {
     expect(
       restrictionFitsVehicle(
-        { maxheight: null, maxweight: 13, maxwidth: null, isBridge: false, isTunnel: false },
+        {
+          maxheight: null,
+          maxweight: 13,
+          maxwidth: null,
+          isBridge: false,
+          isTunnel: false,
+        },
         { height: 3.0, width: 2.0, mass: 12, axle_load_t: 2 },
       ),
     ).toBe("warn");
@@ -106,7 +142,14 @@ describe("restrictionFitsVehicle", () => {
   it("returns ok when all limits are sufficient", () => {
     expect(
       restrictionFitsVehicle(
-        { maxheight: 5.0, maxweight: 20, maxwidth: 3.0, maxaxleload: 10, isBridge: true, isTunnel: false },
+        {
+          maxheight: 5.0,
+          maxweight: 20,
+          maxwidth: 3.0,
+          maxaxleload: 10,
+          isBridge: true,
+          isTunnel: false,
+        },
         { height: 4.0, width: 2.4, mass: 12, axle_load_t: 6 },
       ),
     ).toBe("ok");

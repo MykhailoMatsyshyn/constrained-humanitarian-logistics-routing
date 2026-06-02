@@ -6,9 +6,11 @@ from app.algorithms.vehicle_params import VehicleParams
 from app.vrp.routing_ctx import (
     RouteCtx,
     build_filter_cache,
+    build_vehicle_route_coordinates,
     get_route_cost,
     get_travel_time,
     per_vehicle_costs,
+    route_leg,
 )
 
 
@@ -74,3 +76,57 @@ def test_per_vehicle_costs_for_fleet(route_ctx, passenger_vehicle):
         use_priority=False,
     )
     assert costs == [160.0]
+
+
+def test_build_vehicle_route_coordinates_stitches_legs(route_ctx, simple_graph, passenger_vehicle):
+    hub = {"node": 1}
+    hospitals = [{"node": 2}, {"node": 3}]
+    coords = build_vehicle_route_coordinates(
+        route_ctx,
+        simple_graph,
+        hub,
+        hospitals,
+        passenger_vehicle,
+        "dijkstra",
+        use_signals=False,
+        use_priority=False,
+    )
+    assert len(coords) >= 2
+    assert coords[0] == [24.0, 49.84]
+    assert coords[-1] == [24.02, 49.84]
+
+
+def test_build_vehicle_route_coordinates_empty_when_leg_unreachable(
+    route_ctx, simple_graph, passenger_vehicle
+):
+    hub = {"node": 1}
+    hospitals = [{"node": 99}]
+    coords = build_vehicle_route_coordinates(
+        route_ctx,
+        simple_graph,
+        hub,
+        hospitals,
+        passenger_vehicle,
+        "dijkstra",
+        use_signals=False,
+        use_priority=False,
+    )
+    assert coords == []
+
+
+def test_route_leg_fills_matrix_only_cache(route_ctx, passenger_vehicle):
+    key = (1, 3, "P")
+    route_ctx.cache_dijkstra[key] = (160.0, None)
+    path, cost = route_leg(
+        route_ctx,
+        1,
+        3,
+        passenger_vehicle,
+        "dijkstra",
+        use_signals=False,
+        use_priority=False,
+    )
+    assert path is not None
+    assert len(path) >= 2
+    assert cost == 160.0
+    assert route_ctx.cache_dijkstra[key][1] is not None

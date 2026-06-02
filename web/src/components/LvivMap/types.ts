@@ -163,7 +163,17 @@ export interface LvivMapProps {
   onAlgorithmChange?: (a: RouteAlgorithm) => void;
   vehicleParams: VehicleParams;
   onVehicleParamsChange?: (v: VehicleParams) => void;
-  onRestrictionsLoaded?: (r: RestrictionPoint[]) => void;
+  /** Map-layer restrictions for vehicle-panel analytics (width/height/weight ways). */
+  onRestrictionsLoaded?: (
+    r: Array<{
+      maxheight: number | null;
+      maxweight: number | null;
+      maxwidth: number | null;
+      maxaxleload?: number | null;
+      isBridge: boolean;
+      isTunnel: boolean;
+    }>,
+  ) => void;
   panelOpen?: boolean;
   onTogglePanel?: () => void;
   leftPanelOpen?: boolean;
@@ -176,9 +186,7 @@ export interface LvivMapProps {
     vehicles: SavedVehicleSummary[];
   }) => void;
   /** Registers save-current-vehicle handler for the add-vehicle panel. */
-  onRegisterSaveVehicle?: (
-    save: (name?: string) => string | undefined,
-  ) => void;
+  onRegisterSaveVehicle?: (save: (name?: string) => string | undefined) => void;
 }
 
 export interface SavedRouteSummary {
