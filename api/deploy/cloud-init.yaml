@@ -1,0 +1,6 @@
+#cloud-config
+# Let the deploy scripts log in as root with the same SSH key as azureuser.
+runcmd:
+  - mkdir -p /root/.ssh
+  - cp /home/azureuser/.ssh/authorized_keys /root/.ssh/authorized_keys
+  - chmod 600 /root/.ssh/authorized_keys

@@ -19,6 +19,7 @@ from app.routers import turning_hazards as turning_hazards_router
 from app.routers import turn_restrictions as turn_restrictions_router
 from app.routers import turn_data_map as turn_data_map_router
 from app.routers import vrp as vrp_router
+from app.routers import userdata as userdata_router
 from app.graph_loader import get_graph
 
 _DEFAULT_CORS_ORIGINS = [
@@ -65,6 +66,7 @@ app.include_router(vrp_router.router, prefix="/api", tags=["vrp"])
 app.include_router(turning_hazards_router.router, prefix="/api", tags=["data"])
 app.include_router(turn_restrictions_router.router, prefix="/api", tags=["data"])
 app.include_router(turn_data_map_router.router, prefix="/api", tags=["data"])
+app.include_router(userdata_router.router, prefix="/api", tags=["userdata"])
 
 
 def _graph_warmup_enabled() -> bool:

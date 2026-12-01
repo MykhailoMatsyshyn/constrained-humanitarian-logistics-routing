@@ -1,0 +1,48 @@
+# Auto-deploy the backend to the Azure VM after every push to main
+# that changes something in api/. The frontend (Vercel) is not touched here.
+#
+# GitHub secrets (Settings → Secrets and variables → Actions):
+#   DEPLOY_SSH_KEY   private key of the deploy key (its public part is in /root/.ssh/authorized_keys on the VM)
+#   DEPLOY_HOST      135.116.84.103
+#   DEPLOY_KNOWN_HOSTS  output of: ssh-keyscan -t ed25519 135.116.84.103
+name: Deploy backend
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "api/**"
+      - ".github/workflows/deploy-backend.yml"
+  workflow_dispatch: {}
+
+concurrency:
+  group: deploy-backend
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up SSH
+        env:
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+
+      - name: Upload code and restart
+        run: bash api/deploy/deploy.sh "root@${{ secrets.DEPLOY_HOST }}"
+
+      - name: Check the public URL
+        run: |
+          for i in $(seq 1 20); do
+            curl -sf https://135-116-84-103.sslip.io/health && exit 0
+            sleep 3
+          done
+          echo "Health check failed"; exit 1
