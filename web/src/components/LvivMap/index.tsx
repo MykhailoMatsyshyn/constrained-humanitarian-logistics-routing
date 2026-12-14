@@ -39,6 +39,7 @@ import type {
 } from "@/lib/api/vrp";
 import {
   API_BASE,
+  DISABLE_TOMTOM_TRAFFIC_UI,
   DISABLE_TURN_GEOMETRY_MAP_UI,
   LVIV_BOUNDS,
   LVIV_CENTER,
@@ -356,7 +357,9 @@ export function LvivMap({
   const turnGeometryVehicleReady = vehicleParams.vehicleType != null;
 
   const graphRouteUsesTraffic =
-    routeUseTraffic && (algorithm === "dijkstra" || algorithm === "astar");
+    !DISABLE_TOMTOM_TRAFFIC_UI &&
+    routeUseTraffic &&
+    (algorithm === "dijkstra" || algorithm === "astar");
 
   const routeVehicleBody = useMemo(() => {
     const vt = vehicleParams.vehicleType ?? "P";
@@ -4452,58 +4455,61 @@ export function LvivMap({
                 </button>
               </div>
 
-              <button
-                type="button"
-                disabled={algorithm === "google"}
-                title={
-                  algorithm === "google"
+              {/* TomTom toggle is hidden (DISABLE_TOMTOM_TRAFFIC_UI); in Google mode the note stays. */}
+              {(!DISABLE_TOMTOM_TRAFFIC_UI || algorithm === "google") && (
+                <button
+                  type="button"
+                  disabled={algorithm === "google"}
+                  title={
+                    algorithm === "google"
+                      ? language === "en"
+                        ? "Google Routes already uses live traffic"
+                        : "Google Routes уже враховує затори"
+                      : graphRouteUsesTraffic
+                        ? language === "en"
+                          ? "TomTom incidents: jams, closures, penalties on graph edges"
+                          : "TomTom: затори, перекриття, штрафи на ребрах графа"
+                        : language === "en"
+                          ? "Build route without live traffic penalties"
+                          : "Побудувати маршрут без урахування заторів"
+                  }
+                  className="mt-2 h-9 rounded-xl text-sm font-semibold w-full cursor-pointer transition-[filter,box-shadow,opacity] duration-200 hover:brightness-110 hover:shadow-sm disabled:opacity-45 disabled:cursor-not-allowed disabled:hover:brightness-100 disabled:hover:shadow-none"
+                  style={
+                    graphRouteUsesTraffic
+                      ? {
+                          ...overlayStyle,
+                          background: isDark
+                            ? "rgba(245,158,11,0.14)"
+                            : "rgba(255,251,235,0.95)",
+                          border: "2px solid rgba(245,158,11,0.55)",
+                          color: isDark ? "#fde68a" : "#b45309",
+                        }
+                      : {
+                          ...overlayStyle,
+                          background: isDark
+                            ? "rgba(255,255,255,0.1)"
+                            : "rgba(255,255,255,0.9)",
+                          border: isDark
+                            ? "1px solid rgba(255,255,255,0.2)"
+                            : "1px solid rgba(0,0,0,0.14)",
+                          color: isDark ? "#e4e4e7" : "#27272a",
+                        }
+                  }
+                  onClick={() => setRouteUseTraffic((v) => !v)}
+                >
+                  {algorithm === "google"
                     ? language === "en"
-                      ? "Google Routes already uses live traffic"
-                      : "Google Routes уже враховує затори"
+                      ? "Traffic: via Google"
+                      : "Затори: через Google"
                     : graphRouteUsesTraffic
                       ? language === "en"
-                        ? "TomTom incidents: jams, closures, penalties on graph edges"
-                        : "TomTom: затори, перекриття, штрафи на ребрах графа"
+                        ? "Traffic: ON (TomTom)"
+                        : "Затори: увімкнено (TomTom)"
                       : language === "en"
-                        ? "Build route without live traffic penalties"
-                        : "Побудувати маршрут без урахування заторів"
-                }
-                className="mt-2 h-9 rounded-xl text-sm font-semibold w-full cursor-pointer transition-[filter,box-shadow,opacity] duration-200 hover:brightness-110 hover:shadow-sm disabled:opacity-45 disabled:cursor-not-allowed disabled:hover:brightness-100 disabled:hover:shadow-none"
-                style={
-                  graphRouteUsesTraffic
-                    ? {
-                        ...overlayStyle,
-                        background: isDark
-                          ? "rgba(245,158,11,0.14)"
-                          : "rgba(255,251,235,0.95)",
-                        border: "2px solid rgba(245,158,11,0.55)",
-                        color: isDark ? "#fde68a" : "#b45309",
-                      }
-                    : {
-                        ...overlayStyle,
-                        background: isDark
-                          ? "rgba(255,255,255,0.1)"
-                          : "rgba(255,255,255,0.9)",
-                        border: isDark
-                          ? "1px solid rgba(255,255,255,0.2)"
-                          : "1px solid rgba(0,0,0,0.14)",
-                        color: isDark ? "#e4e4e7" : "#27272a",
-                      }
-                }
-                onClick={() => setRouteUseTraffic((v) => !v)}
-              >
-                {algorithm === "google"
-                  ? language === "en"
-                    ? "Traffic: via Google"
-                    : "Затори: через Google"
-                  : graphRouteUsesTraffic
-                    ? language === "en"
-                      ? "Traffic: ON (TomTom)"
-                      : "Затори: увімкнено (TomTom)"
-                    : language === "en"
-                      ? "Consider traffic (TomTom)"
-                      : "Враховувати затори (TomTom)"}
-              </button>
+                        ? "Consider traffic (TomTom)"
+                        : "Враховувати затори (TomTom)"}
+                </button>
+              )}
 
               <div className={`${taskSectionSubheadingClass} pt-3.5`}>
                 {language === "en"

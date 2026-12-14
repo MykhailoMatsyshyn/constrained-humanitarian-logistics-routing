@@ -28,6 +28,13 @@ export const API_BASE = `${backendRoot()}/api`;
 /** When true, the turn-geometry layer and its UI toggle are hidden globally. */
 export const DISABLE_TURN_GEOMETRY_MAP_UI = false;
 
+/**
+ * When true, the TomTom traffic UI is hidden: the sidebar "Traffic" tile and the
+ * route button "Consider traffic (TomTom)". TomTom returned no live traffic for
+ * Ukraine when checked on 2026-12-14. Set to false to bring the UI back.
+ */
+export const DISABLE_TOMTOM_TRAFFIC_UI = true;
+
 export const TOMTOM_ICON_CATEGORIES: Record<
   number,
   { labelUk: string; labelEn: string; color: string; icon: string }

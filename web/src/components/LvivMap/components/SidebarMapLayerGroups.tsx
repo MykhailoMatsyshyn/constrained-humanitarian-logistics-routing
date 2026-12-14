@@ -10,6 +10,7 @@ import {
   ButtonWeightWays,
   ButtonWidthLimit,
 } from "./Buttons";
+import { DISABLE_TOMTOM_TRAFFIC_UI } from "../constants";
 import {
   layerControlStyle,
   layerSectionIconWell,
@@ -220,15 +221,22 @@ export function SidebarMapLayerGroups(props: SidebarMapLayerGroupsProps) {
           isDark={isDark}
           anyActive={anyRoadActive}
         />
-        <div className="grid grid-cols-3 gap-2">
-          <TrafficTileButton
-            isDark={isDark}
-            available={props.tomtomAvailable}
-            enabled={props.trafficEnabled}
-            hasIncidents={props.hasIncidents}
-            loading={props.trafficLoading}
-            onClick={props.onToggleTraffic}
-          />
+        <div
+          className={`grid gap-2 ${
+            DISABLE_TOMTOM_TRAFFIC_UI ? "grid-cols-2" : "grid-cols-3"
+          }`}
+        >
+          {/* TomTom traffic tile is hidden while DISABLE_TOMTOM_TRAFFIC_UI is true. */}
+          {!DISABLE_TOMTOM_TRAFFIC_UI && (
+            <TrafficTileButton
+              isDark={isDark}
+              available={props.tomtomAvailable}
+              enabled={props.trafficEnabled}
+              hasIncidents={props.hasIncidents}
+              loading={props.trafficLoading}
+              onClick={props.onToggleTraffic}
+            />
+          )}
           <ButtonTrafficSignals
             active={props.showTrafficSignals}
             isDark={isDark}
@@ -245,7 +253,9 @@ export function SidebarMapLayerGroups(props: SidebarMapLayerGroupsProps) {
           />
         </div>
 
-        {props.tomtomAvailable && props.trafficEnabled && (
+        {!DISABLE_TOMTOM_TRAFFIC_UI &&
+          props.tomtomAvailable &&
+          props.trafficEnabled && (
           <TrafficStatusRow
             isDark={isDark}
             loading={props.trafficLoading}
