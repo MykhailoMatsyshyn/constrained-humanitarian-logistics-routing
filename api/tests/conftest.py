@@ -1,4 +1,4 @@
-"""Shared fixtures for BKR backend unit tests."""
+"""Shared fixtures for backend unit tests."""
 
 from __future__ import annotations
 

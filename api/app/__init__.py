@@ -1,1 +1,1 @@
-# BKR backend package: route optimization and VRP API.
+# Backend package: route optimization and VRP API.

@@ -47,8 +47,8 @@ def _cors_origins() -> list[str]:
 
 
 app = FastAPI(
-    title="BKR Route API",
-    description="Route API (RL model) — thesis project",
+    title="Humanitarian Route API",
+    description="Route and VRP API for humanitarian logistics in Lviv",
     version="0.1.0",
 )
 
@@ -94,7 +94,7 @@ def warmup_graphs():
 @app.get("/")
 def root():
     """Check that backend is up."""
-    return {"status": "ok", "message": "BKR Route API"}
+    return {"status": "ok", "message": "Humanitarian Route API"}
 
 
 @app.get("/health")
