@@ -11,7 +11,8 @@ export const INFRA_HOSPITALS_QUERY = `[out:json][timeout:60];
 );
 out center;`;
 
-// Query 2: restriction nodes/ways (hospitals use INFRA_HOSPITALS_QUERY).
+// Query 2: restriction nodes/ways with full shape (hospitals use INFRA_HOSPITALS_QUERY).
+// The shape lets us join split road pieces and find the bridge over them.
 export const LAYERS_QUERY = `[out:json][timeout:30];
 (
   way["maxheight"](49.75,23.9,49.95,24.15);
@@ -20,7 +21,7 @@ export const LAYERS_QUERY = `[out:json][timeout:30];
   way["maxweight"](49.75,23.9,49.95,24.15);
   way["maxwidth"](49.75,23.9,49.95,24.15);
 );
-out center;`;
+out geom;`;
 
 // Query 3: road bridges in Lviv (full geometry + tags).
 // Bbox is faster than area(); Lviv polygon filter runs client-side in parseBridges.

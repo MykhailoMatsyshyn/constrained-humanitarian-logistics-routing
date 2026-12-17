@@ -1,9 +1,15 @@
 import { NextResponse } from "next/server";
 
+// Public Overpass servers, tried in order. Any of them can be down for hours,
+// so the list has several independent ones.
 const UPSTREAM = [
   "https://overpass-api.de/api/interpreter",
+  "https://overpass.openstreetmap.fr/api/interpreter",
   "https://overpass.kumi.systems/api/interpreter",
 ] as const;
+
+/** Time for one server. All servers must fit into `maxDuration`. */
+const UPSTREAM_TIMEOUT_MS = 18_000;
 
 const USER_AGENT =
   "humanitarian-routing-web/1.0 (Lviv humanitarian routing; Next.js server proxy)";
@@ -47,7 +53,7 @@ export async function POST(request: Request) {
           "User-Agent": USER_AGENT,
         },
         body,
-        signal: AbortSignal.timeout(90_000),
+        signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
       });
 
       if (res.status === 429 || res.status === 504 || res.status === 503) {
@@ -60,6 +66,13 @@ export async function POST(request: Request) {
       if (!res.ok) {
         lastStatus = res.status;
         lastDetail = text.slice(0, 300) || `Overpass HTTP ${res.status}`;
+        continue;
+      }
+
+      // A broken server answers 200 with an HTML error page: try the next one.
+      if (!text.trimStart().startsWith("{")) {
+        lastStatus = 502;
+        lastDetail = `Overpass sent no JSON at ${url}`;
         continue;
       }
 

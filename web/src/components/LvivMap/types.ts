@@ -46,6 +46,16 @@ export interface RestrictionPoint {
   name: string;
   isTunnel: boolean;
   isBridge: boolean;
+  /** Way shape as [lng, lat] points (missing for nodes such as a barrier). */
+  line?: [number, number][];
+  /** OSM `highway=*` (a road piece). */
+  highway?: string;
+  /** OSM `railway=*` (a railway bridge that limits the road under it). */
+  railway?: string;
+  /** Road under a roof (`covered=yes`), works like a short tunnel. */
+  isCovered?: boolean;
+  /** Road width in metres: the `width` tag, or a guess from lanes / road class. */
+  roadWidthM?: number;
 }
 
 export interface BridgeWay {

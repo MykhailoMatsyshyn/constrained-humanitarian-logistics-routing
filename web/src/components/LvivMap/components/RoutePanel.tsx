@@ -1,9 +1,16 @@
 "use client";
 
+import { useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { SIDEBAR_PANEL_MAX_PX } from "@/components/SidebarPanelToggle";
 import { restrictionFits } from "../helpers";
+import {
+  blockerShort,
+  detourCost,
+  type MapRouteBlocker,
+  type RouteDetour,
+} from "./RouteBlockers";
 import type {
   RestrictionPoint,
   RouteInfo,
@@ -24,6 +31,12 @@ export function RoutePanel({
   warnings,
   vehicle,
   graphRouteUsesTraffic = false,
+  driveButton,
+  driveControls,
+  blockers = [],
+  detour = null,
+  detourPending = false,
+  onShowBlocker,
 }: {
   step: RouteStep;
   info: RouteInfo | null;
@@ -36,8 +49,22 @@ export function RoutePanel({
   warnings: RestrictionPoint[];
   vehicle: VehicleParams;
   graphRouteUsesTraffic?: boolean;
+  /** Optional "drive in 3D" button shown in the metrics row. */
+  driveButton?: ReactNode;
+  /** Player bar shown under the metrics row while the drive view is open. */
+  driveControls?: ReactNode;
+  /** Restrictions near the route the vehicle does not fit (see routeBlockers.ts). */
+  blockers?: MapRouteBlocker[];
+  /** Comparison with the same trip for a small car (see RouteDetour). */
+  detour?: RouteDetour | null;
+  /** True while the car route is still loading: the reason is not known yet. */
+  detourPending?: boolean;
+  /** Fly to a blocker and open its card. */
+  onShowBlocker?: (id: number) => void;
 }) {
   const { language } = useLanguage();
+  // Which blocker "Show" opens next (cycles when there are several).
+  const [showIdx, setShowIdx] = useState(0);
   const color =
     algorithm === "dijkstra"
       ? isDark
@@ -166,19 +193,41 @@ export function RoutePanel({
     );
   }
 
-  const blockers = warnings.filter((r) => restrictionFits(r, vehicle) === "no");
+  const en = language === "en";
+  const onRoute = blockers.filter((b) => b.onRoute);
+  // Real reasons of the detour, and places that are only near the route.
+  const causes = blockers.filter((b) => !b.onRoute && b.cause);
+  const nearby = blockers.filter((b) => !b.onRoute && !b.cause);
+  const cost = detourCost(detour, en);
   const warnOnly = warnings.filter(
     (r) => restrictionFits(r, vehicle) === "warn",
   );
+  const showNext = (list: MapRouteBlocker[]) => {
+    if (!onShowBlocker || list.length === 0) return;
+    const b = list[showIdx % list.length];
+    setShowIdx((i) => i + 1);
+    onShowBlocker(b.r.id);
+  };
+  const plural = (n: number) => (n === 1 ? "" : "s");
+  // 1 / 2–4 / 5+ обмеження / обмеження / обмежень
+  const ukMany = (n: number) =>
+    n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)
+      ? "обмеження"
+      : n % 10 === 1 && n % 100 !== 11
+        ? "обмеження"
+        : "обмежень";
 
   return (
     <div
       className="absolute bottom-20 left-1/2 z-10 flex flex-col items-center gap-2 text-base select-none transition-transform duration-300 ease-out"
       style={{ transform: panelShift }}
     >
-      {blockers.length > 0 && (
-        <div
-          className="flex items-center gap-2.5 px-3.5 py-2 rounded-2xl"
+      {onRoute.length > 0 && (
+        <button
+          type="button"
+          onClick={() => showNext(onRoute)}
+          className="flex items-center gap-2.5 px-3.5 py-2 rounded-2xl cursor-pointer text-left"
+          title={en ? "Show on the map" : "Показати на карті"}
           style={{
             ...overlayStyle,
             background: isDark
@@ -192,18 +241,72 @@ export function RoutePanel({
         >
           <BanIcon />
           <span className="font-semibold">
-            {language === "en"
-              ? `${blockers.length} restriction${blockers.length === 1 ? "" : "s"} block the route`
-              : `${blockers.length} обмеження заборон${blockers.length === 1 ? "яє" : "яють"} проїзд`}
+            {en
+              ? `${onRoute.length} restriction${plural(onRoute.length)} on the route block your vehicle`
+              : `${onRoute.length} ${ukMany(onRoute.length)} на маршруті не пропуска${onRoute.length === 1 ? "є" : "ють"} твою машину`}
           </span>
-          {blockers[0].maxheight && (
-            <span className="opacity-70">
-              · {language === "en" ? "height" : "висота"} ≤{" "}
-              {blockers[0].maxheight}
-              {language === "en" ? " m" : " м"}
+          <span className="opacity-70">· {blockerShort(onRoute[showIdx % onRoute.length], en)}</span>
+          <ShowChip en={en} />
+        </button>
+      )}
+      {onRoute.length === 0 && causes.length > 0 && (
+        <button
+          type="button"
+          onClick={() => showNext(causes)}
+          className="flex items-center gap-2.5 px-3.5 py-2 rounded-2xl cursor-pointer text-left"
+          title={en ? "Show on the map" : "Показати на карті"}
+          style={{
+            ...overlayStyle,
+            background: isDark
+              ? "linear-gradient(180deg, rgba(6,78,59,0.32) 0%, rgba(2,44,34,0.22) 100%)"
+              : "linear-gradient(180deg, rgba(209,250,229,0.85) 0%, rgba(167,243,208,0.7) 100%)",
+            border: isDark
+              ? "1px solid rgba(52,211,153,0.4)"
+              : "1px solid rgba(5,150,105,0.35)",
+            color: isDark ? "#6ee7b7" : "#047857",
+          }}
+        >
+          <DetourIcon />
+          <span className="font-semibold">
+            {en
+              ? `Route goes around ${causes.length} restriction${plural(causes.length)}`
+              : `Маршрут обʼїжджає ${causes.length} ${ukMany(causes.length)}`}
+          </span>
+          <span className="opacity-70">· {blockerShort(causes[showIdx % causes.length], en)}</span>
+          {cost && (
+            <span
+              className="rounded-full px-2 py-0.5 text-[13px] font-semibold tabular-nums whitespace-nowrap"
+              style={{
+                background: isDark ? "rgba(52,211,153,0.16)" : "rgba(5,150,105,0.12)",
+              }}
+              title={en ? "Compared with a small car" : "Порівняно з легковиком"}
+            >
+              {cost}
             </span>
           )}
-        </div>
+          <ShowChip en={en} />
+        </button>
+      )}
+      {onRoute.length === 0 && causes.length === 0 && nearby.length > 0 && !detourPending && (
+        <button
+          type="button"
+          onClick={() => showNext(nearby)}
+          className="flex items-center gap-2.5 px-3.5 py-2 rounded-2xl cursor-pointer text-left"
+          title={en ? "Show on the map" : "Показати на карті"}
+          style={{
+            ...overlayStyle,
+            color: isDark ? "#cbd5e1" : "#475569",
+          }}
+        >
+          <WarnIcon />
+          <span>
+            {en
+              ? `${nearby.length} restriction${plural(nearby.length)} for your vehicle near the route`
+              : `Поруч із маршрутом ${nearby.length} ${ukMany(nearby.length)} для твоєї машини`}
+          </span>
+          <span className="opacity-70">· {blockerShort(nearby[showIdx % nearby.length], en)}</span>
+          <ShowChip en={en} />
+        </button>
       )}
       {warnOnly.length > 0 && blockers.length === 0 && (
         <div
@@ -293,6 +396,7 @@ export function RoutePanel({
             </>
           )}
         </div>
+        {driveButton}
         <button
           onClick={onClear}
           className="ml-1 text-lg opacity-45 hover:opacity-80 transition-opacity shrink-0 cursor-pointer"
@@ -301,6 +405,7 @@ export function RoutePanel({
           ✕
         </button>
       </div>
+      {driveControls}
       {algorithm === "google" && visibleGoogleAlternatives.length > 0 && (
           <div
             className="flex items-center gap-2.5 px-3 py-2 rounded-2xl max-w-[min(92vw,980px)] overflow-x-auto"
@@ -416,6 +521,27 @@ function SpeedIcon() {
         strokeLinecap="round"
       />
       <circle cx="10" cy="10" r="1.3" fill="currentColor" />
+    </svg>
+  );
+}
+
+function ShowChip({ en }: { en: boolean }) {
+  return (
+    <span className="ml-0.5 inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold bg-current/10">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
+        <circle cx="12" cy="11" r="2" />
+      </svg>
+      {en ? "Show" : "Показати"}
+    </span>
+  );
+}
+
+function DetourIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d="M4 20V9a5 5 0 0 1 5-5h0a5 5 0 0 1 5 5v6a5 5 0 0 0 5 5h1" />
+      <path d="M17 17l3 3-3 3" />
     </svg>
   );
 }

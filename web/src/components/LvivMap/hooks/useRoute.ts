@@ -10,6 +10,33 @@ interface UseRouteParams {
   language: string;
 }
 
+/** The route a small car would take between the same two points. */
+export type RouteBaseline = {
+  /** The real route this base route was built for (same object as routeGeoJSON). */
+  route: { type: "LineString"; coordinates: [number, number][] };
+  coordinates: [number, number][];
+  total_time_sec: number | null;
+  total_dist_m: number | null;
+};
+
+/** AASHTO passenger car: fits every restriction in the city. */
+const BASELINE_CAR = {
+  vehicle_type: "P",
+  vehicleType: "P",
+  height: 1.3,
+  width: 2.13,
+  length: 5.79,
+  weight: 1.5,
+  weight_t: 1.5,
+  axleCount: 2,
+  wheelbase_m: 3.35,
+  wheelbase_f_m: 0,
+  wheelbase_r_m: 0,
+  axle_load_t: 0,
+  vehicle_weight_t: 1.5,
+  cargo_weight_t: 0,
+};
+
 /** Manages route state and the route-fetch API effect. */
 export function useRoute({
   algorithm,
@@ -53,6 +80,10 @@ export function useRoute({
       is_primary: boolean;
     }>
   >([]);
+  // The same trip for a small car (no vehicle limits). The map compares it
+  // with the real route to show which restriction causes a detour.
+  const [routeBaseline, setRouteBaseline] = useState<RouteBaseline | null>(null);
+  const [routeBaselinePending, setRouteBaselinePending] = useState(false);
   const [routeInfo, setRouteInfo] = useState<RouteInfo | null>(null);
   const [routeStep, setRouteStep] = useState<RouteStep>("idle");
   const [routeWarnings, setRouteWarnings] = useState<RestrictionPoint[]>([]);
@@ -85,6 +116,8 @@ export function useRoute({
     setGoogleTrafficGeoJSON(null);
     setGoogleAltBadges([]);
     setRouteInfo(null);
+    setRouteBaseline(null);
+    setRouteBaselinePending(false);
     fetch(`${API_BASE}/route`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -435,6 +468,53 @@ export function useRoute({
         setRouteWarnings([]);
         setRouteFetchError(null);
         setRouteStep("done");
+
+        // Second request: the same trip for a small car. Only for our own
+        // algorithms (a Google request costs quota) and only for a vehicle
+        // that is bigger than the car in some way.
+        const isGraph = algorithm === "dijkstra" || algorithm === "astar";
+        const num = (k: string) => Number(routeVehicleBody[k] ?? 0);
+        const bigger =
+          num("height") > BASELINE_CAR.height ||
+          num("width") > BASELINE_CAR.width ||
+          num("length") > BASELINE_CAR.length ||
+          num("weight_t") > BASELINE_CAR.weight_t ||
+          num("axle_load_t") > 0;
+        if (!isGraph || !bigger || mainCoords.length < 2) return;
+        setRouteBaselinePending(true);
+        fetch(`${API_BASE}/route`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          signal: abortController.signal,
+          body: JSON.stringify({
+            start: routeStart,
+            end: routeEnd,
+            algorithm,
+            vehicle: { ...routeVehicleBody, ...BASELINE_CAR },
+          }),
+        })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((base) => {
+            if (requestId !== routeReqIdRef.current) return;
+            const coords = base?.geometry?.coordinates;
+            setRouteBaseline(
+              Array.isArray(coords) && coords.length > 1
+                ? {
+                    route: data.geometry,
+                    coordinates: coords as [number, number][],
+                    total_time_sec: base.total_time_sec ?? null,
+                    total_dist_m: base.total_dist_m ?? null,
+                  }
+                : null,
+            );
+            setRouteBaselinePending(false);
+          })
+          .catch(() => {
+            // The route itself is fine; only the comparison is missing.
+            if (abortController.signal.aborted) return;
+            if (requestId === routeReqIdRef.current)
+              setRouteBaselinePending(false);
+          });
       })
       .catch((e) => {
         if (abortController.signal.aborted) return;
@@ -498,6 +578,8 @@ export function useRoute({
     setGoogleTrafficGeoJSON(null);
     setGoogleAltBadges([]);
     setRouteInfo(null);
+    setRouteBaseline(null);
+    setRouteBaselinePending(false);
     setRouteWarnings([]);
     setRouteFetchError(null);
     setRouteStep("idle");
@@ -535,6 +617,8 @@ export function useRoute({
     setGoogleAltRoutesGeoJSON,
     googleAltBadges,
     setGoogleAltBadges,
+    routeBaseline,
+    routeBaselinePending,
     routeInfo,
     setRouteInfo,
     routeStep,

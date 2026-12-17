@@ -18,6 +18,7 @@ import {
   parseWidthLimitWays,
 } from "../helpers";
 import { buildInfraPoints, filterInfraToLviv } from "../parseInfra";
+import { estimateRoadWidth, lineMidpoint } from "../restrictionPlaces";
 import type {
   BridgeWay,
   Coord,
@@ -62,6 +63,8 @@ export function useOsmData({ onReady }: UseOsmDataParams) {
       "bkr_layers_v1",
       "bkr_layers_v2",
       "bkr_layers_v3",
+      "bkr_layers_v4",
+      "bkr_layers_v5",
       "bkr_overpass_v2",
     ].forEach((k) => {
       try {
@@ -89,17 +92,23 @@ export function useOsmData({ onReady }: UseOsmDataParams) {
         if (mh === null && mw === null && mwid === null && mal === null)
           continue;
 
+        // Ways come with their full shape (`out geom`), so later we can join
+        // split road pieces and find the bridge over them.
+        const line: [number, number][] | undefined =
+          el.type === "way" && el.geometry?.length
+            ? el.geometry
+                .filter((g: { lon?: number } | null) => g?.lon != null)
+                .map((g: { lon: number; lat: number }) => [g.lon, g.lat])
+            : undefined;
         let lng: number, lat: number;
         if (el.type === "node") {
           lng = el.lon;
           lat = el.lat;
+        } else if (line?.length) {
+          [lng, lat] = lineMidpoint(line);
         } else if (el.center) {
           lng = el.center.lon;
           lat = el.center.lat;
-        } else if (el.geometry?.length) {
-          const mid = el.geometry[Math.floor(el.geometry.length / 2)];
-          lng = mid.lon;
-          lat = mid.lat;
         } else continue;
 
         restrPts.push({
@@ -113,6 +122,12 @@ export function useOsmData({ onReady }: UseOsmDataParams) {
           name: tags.name ?? "",
           isTunnel: tags.tunnel === "yes",
           isBridge: tags.bridge === "yes",
+          line,
+          highway: tags.highway,
+          railway: tags.railway,
+          isCovered:
+            tags.covered === "yes" || tags.tunnel === "building_passage",
+          roadWidthM: tags.highway ? estimateRoadWidth(tags) : undefined,
         });
       }
       console.log(`[restrictions] ${restrPts.length} обмежень`);
@@ -137,7 +152,7 @@ export function useOsmData({ onReady }: UseOsmDataParams) {
 
     const t = setTimeout(() => {
       if (cancelled) return;
-      fetchOverpassCached("bkr_layers_v5", LAYERS_QUERY)
+      fetchOverpassCached("bkr_layers_v6", LAYERS_QUERY)
         .then((data) => {
           if (!cancelled) parseLayers(data.elements ?? []);
         })

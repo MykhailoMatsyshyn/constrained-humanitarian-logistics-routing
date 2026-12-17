@@ -103,6 +103,21 @@ import type {
 
 import { Button3D, MapStyleSettings } from "./components/StyleSwitcher";
 import { RoutePanel } from "./components/RoutePanel";
+import {
+  RouteDriveButton,
+  RouteDriveControls,
+  RouteDriveLayers,
+  useRouteDrive,
+} from "./components/RouteDrive";
+import {
+  DriveBlockerAlert,
+  RouteBaselineLayer,
+  RouteBlockersLayer,
+  hitsRouteBlocker,
+} from "./components/RouteBlockers";
+import type { RouteDetour } from "./components/RouteBlockers";
+import { divergentParts, explainDetour, nextBlockerAhead } from "./routeBlockers";
+import { buildRestrictionPlaces } from "./restrictionPlaces";
 import { IncidentPopupContent } from "./components/IncidentPopup";
 import { BridgeCenterMarker, BridgePopupContent } from "./components/Bridge";
 import { InfraMarker, InfraPopupContent } from "./components/Infra";
@@ -248,6 +263,7 @@ export function LvivMap({
     setPickedStyleId,
     is3D,
     setIs3D,
+    set3DKeepCamera,
     lightPreset,
     setLightPreset,
     colorTheme,
@@ -493,6 +509,8 @@ export function LvivMap({
     setGoogleAltRoutesGeoJSON,
     googleAltBadges,
     setGoogleAltBadges,
+    routeBaseline,
+    routeBaselinePending,
     routeInfo,
     setRouteInfo,
     routeStep,
@@ -704,6 +722,8 @@ export function LvivMap({
         turningHazardsPopupLeaveTimer.current = null;
       }
       const map = mapRef.current?.getMap();
+      // Route blocker signs / gates handle their own clicks.
+      if (hitsRouteBlocker(map, e.point)) return;
       const incidentLayers = ["traffic-points", "traffic-lines"];
       const existingLayers = incidentLayers.filter((id) => {
         try {
@@ -2464,6 +2484,112 @@ export function LvivMap({
           ? "#60a5fa"
           : "#3b82f6";
 
+  // ─── Optional 3D drive along the built route ───────────────────────────────
+  const driveWas3DRef = useRef(false);
+  // Map look before the drive; the drive bar can change it, exit restores it.
+  const driveLookRef = useRef<{ styleId: string | null; light: typeof lightPreset } | null>(null);
+  // Drive view "Photo": satellite photo on the ground under the Standard 3D
+  // city (models, trees, facades), so the photo and real 3D are both visible.
+  const [photoGround, setPhotoGround] = useState(false);
+  const drive = useRouteDrive({
+    mapRef,
+    route: routeGeoJSON?.coordinates ?? null,
+    vehicle: vehicleParams,
+    onStart: () => {
+      driveWas3DRef.current = is3D;
+      driveLookRef.current = { styleId: pickedStyleId, light: lightPreset };
+      set3DKeepCamera(true);
+    },
+    onStop: () => {
+      set3DKeepCamera(driveWas3DRef.current);
+      const before = driveLookRef.current;
+      driveLookRef.current = null;
+      setPhotoGround(false);
+      if (!before) return;
+      if (before.styleId !== pickedStyleId) setPickedStyleId(before.styleId);
+      if (before.light !== lightPreset) setLightPreset(before.light);
+    },
+  });
+  // Restriction objects joined into real places: a railway bridge and the
+  // street pieces under it are one place, a split street is one road.
+  const restrictionPlaces = useMemo(
+    () => buildRestrictionPlaces(restrictions),
+    [restrictions],
+  );
+  // Places near the route where the vehicle does not fit (sign + closed
+  // section + 3D gate + card): shows why the route goes the way it does.
+  // Uses all restrictions, not only routeWarnings, because a detour passes
+  // 50–150 m from the place.
+  // The same trip for a small car, when it belongs to the route on the map
+  // (a route opened from history has none).
+  const baseline =
+    routeBaseline && routeBaseline.route === routeGeoJSON ? routeBaseline : null;
+  // A place on the car's way where this vehicle does not fit is the real
+  // cause of a detour (`cause`); the other places are just near the route.
+  const routeBlockers = useMemo(() => {
+    const v = mergeVehicleParams(vehicleParams);
+    return explainDetour(
+      routeGeoJSON?.coordinates ?? [],
+      baseline?.coordinates ?? null,
+      restrictionPlaces,
+      {
+        height: v.height,
+        width: v.width,
+        mass: v.mass,
+        axle_load_t: v.axle_load_t,
+      },
+    );
+  }, [routeGeoJSON, baseline, restrictionPlaces, vehicleParams]);
+  // Where the car would go another way, and what the detour costs.
+  const routeDetour = useMemo<RouteDetour | null>(() => {
+    if (!baseline || !routeGeoJSON) return null;
+    const parts = divergentParts(baseline.coordinates, routeGeoJSON.coordinates);
+    if (parts.length === 0) return null;
+    const diff = (a: number | null | undefined, b: number | null) =>
+      a != null && b != null ? a - b : null;
+    return {
+      parts,
+      extraM: diff(routeInfo?.total_dist_m, baseline.total_dist_m),
+      extraSec: diff(routeInfo?.total_time_sec, baseline.total_time_sec),
+    };
+  }, [baseline, routeGeoJSON, routeInfo]);
+  const [blockerId, setBlockerId] = useState<number | null>(null);
+  useEffect(() => {
+    if (blockerId != null && !routeBlockers.some((b) => b.r.id === blockerId)) setBlockerId(null);
+  }, [blockerId, routeBlockers]);
+  const showBlocker = useCallback(
+    (id: number) => {
+      const b = routeBlockers.find((x) => x.r.id === id);
+      const map = mapRef.current?.getMap();
+      if (!b || !map) return;
+      setBlockerId(id);
+      if (drive.active) {
+        // Leave the chase camera so the user can look at the place.
+        drive.setCamMode("free");
+      }
+      map.flyTo({
+        center: [b.r.lng, b.r.lat],
+        zoom: Math.max(map.getZoom(), 17.5),
+        pitch: is3D || drive.active ? 60 : map.getPitch(),
+        duration: 1400,
+        essential: true,
+      });
+    },
+    [routeBlockers, drive, is3D],
+  );
+  const driveBlockerAhead = drive.active ? nextBlockerAhead(routeBlockers, drive.distance) : null;
+  const driveLook = isStandard
+    ? {
+        satellite: photoGround || activeStyle.id === "standard-sat",
+        onSatellite: (v: boolean) => {
+          setPhotoGround(v);
+          if (activeStyle.id === "standard-sat") setPickedStyleId("standard");
+        },
+        light: lightPreset,
+        onLight: setLightPreset,
+      }
+    : undefined;
+
   const copyCoord = useCallback(
     async (coord: [number, number] | null) => {
       if (!coord || typeof navigator === "undefined" || !navigator.clipboard)
@@ -2606,11 +2732,16 @@ export function LvivMap({
         mapStyle={activeStyle.url}
         attributionControl={false}
         minZoom={10}
-        maxZoom={18}
+        maxZoom={20}
         onLoad={handleMapLoad}
         onClick={handleMapClick}
         onMouseMove={handleMapMouseMove}
-        onZoom={(e) => setMapZoom(e.viewState.zoom)}
+        onZoom={(e) => {
+          // Skip tiny changes (terrain and the drive camera nudge zoom every
+          // frame); a re-render per frame is too much.
+          const z = e.viewState.zoom;
+          setMapZoom((prev) => (Math.abs(prev - z) < 0.05 ? prev : z));
+        }}
         onMoveEnd={(e) => {
           const { longitude, latitude } = e.viewState;
           const clamped = clampCenterToBounds(longitude, latitude);
@@ -2674,6 +2805,51 @@ export function LvivMap({
                   "fill-extrusion-ambient-occlusion-ground-radius": 10,
                 }}
               />
+            )}
+
+            {photoGround && activeStyle.id === "standard" && (
+              <Source id="photo-ground" type="raster" url="mapbox://mapbox.satellite" tileSize={512}>
+                <Layer
+                  id="photo-ground-raster"
+                  type="raster"
+                  {...{ slot: "bottom" }}
+                  paint={{
+                    "raster-opacity": 1,
+                    "raster-saturation": -0.05,
+                    "raster-contrast": 0.06,
+                    "raster-fade-duration": 200,
+                  }}
+                />
+              </Source>
+            )}
+
+            {activeStyle.id === "standard-sat" && (
+              // Standard Satellite has no 3D buildings of its own; extrude the
+              // streets building footprints over the photo.
+              <Source id="sat-buildings" type="vector" url="mapbox://mapbox.mapbox-streets-v8">
+                <Layer
+                  id="sat-buildings-3d"
+                  type="fill-extrusion"
+                  {...{ "source-layer": "building", slot: "middle" }}
+                  minzoom={14}
+                  filter={["all", ["==", ["get", "extrude"], "true"], ["!=", ["get", "underground"], "true"]]}
+                  paint={{
+                    "fill-extrusion-color": [
+                      "interpolate", ["linear"], ["get", "height"],
+                      0, "#c9b79c", 15, "#bfae95", 40, "#b3a792",
+                    ],
+                    "fill-extrusion-height": ["interpolate", ["linear"], ["zoom"], 14, 0, 15, ["get", "height"]],
+                    "fill-extrusion-base": ["get", "min_height"],
+                    "fill-extrusion-opacity": 0.82,
+                    "fill-extrusion-vertical-gradient": true,
+                    "fill-extrusion-ambient-occlusion-intensity": 0.45,
+                    "fill-extrusion-ambient-occlusion-wall-radius": 6,
+                    "fill-extrusion-ambient-occlusion-ground-radius": 12,
+                    "fill-extrusion-emissive-strength": lightPreset === "night" ? 0.15 : 0,
+                    "fill-extrusion-rounded-roof": true,
+                  }}
+                />
+              </Source>
             )}
 
             {boundaryGeoJSON && (
@@ -3030,6 +3206,8 @@ export function LvivMap({
               </Source>
             )}
 
+            <RouteDriveLayers drive={drive} color={routeLineColor} isDark={isDark} />
+
             {routeGeoJSON && (
               <MapRouteLineSource
                 sourceId="route"
@@ -3042,6 +3220,29 @@ export function LvivMap({
                 isDark={isDark}
               />
             )}
+
+            {/* The car's way: a grey dashed line under the real route. */}
+            {routeGeoJSON && !drive.active && (
+              <RouteBaselineLayer
+                detour={routeDetour}
+                beforeId="route-glow"
+                isDark={isDark}
+                language={language}
+                overlayStyle={overlayStyle}
+              />
+            )}
+
+            {/* After the route line, so the closed section and signs sit on top. */}
+            <RouteBlockersLayer
+              blockers={routeBlockers}
+              detour={routeDetour}
+              activeId={blockerId}
+              onSelect={setBlockerId}
+              isDark={isDark}
+              language={language}
+              overlayStyle={overlayStyle}
+              show3D={is3D || drive.active}
+            />
 
             {vrpRoutesGeoJSON && (
               <MapRouteLineSource
@@ -4037,8 +4238,42 @@ export function LvivMap({
         onClear={requestClearRoute}
         warnings={routeWarnings}
         vehicle={vehicleParams}
+        blockers={routeBlockers}
+        detour={routeDetour}
+        detourPending={routeBaselinePending}
+        onShowBlocker={showBlocker}
         graphRouteUsesTraffic={graphRouteUsesTraffic}
+        driveButton={
+          routeGeoJSON && !drive.active ? (
+            <RouteDriveButton
+              onClick={drive.start}
+              language={language}
+              color={routeLineColor}
+            />
+          ) : null
+        }
+        driveControls={
+          <RouteDriveControls
+            drive={drive}
+            isDark={isDark}
+            overlayStyle={overlayStyle}
+            language={language}
+            color={routeLineColor}
+            look={driveLook}
+          />
+        }
       />
+
+      {driveBlockerAhead && (
+        <DriveBlockerAlert
+          blocker={driveBlockerAhead.blocker}
+          aheadM={driveBlockerAhead.aheadM}
+          isDark={isDark}
+          overlayStyle={overlayStyle}
+          language={language}
+          onShow={() => showBlocker(driveBlockerAhead.blocker.r.id)}
+        />
+      )}
 
       <VrpSolvingOverlay
         active={vrpSolving}

@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, type RefObject } from "react";
+import { useState, useEffect, useCallback, useRef, type RefObject } from "react";
 import type { MapRef } from "react-map-gl/mapbox";
 import { MAP_STYLES } from "../map-styles";
 import { applyFog, getTimePreset } from "../helpers";
@@ -12,6 +12,26 @@ type TerrainCapableMap = {
   ) => void;
 };
 
+/**
+ * Mapbox Standard basemap config. Facades add windows and wall detail to the
+ * 3D buildings; trees and landmark models make the 3D view look real.
+ */
+function basemapConfig(lightPreset: LightPreset, colorTheme: ColorTheme) {
+  return {
+    lightPreset,
+    colorTheme,
+    show3dObjects: true,
+    show3dBuildings: true,
+    show3dFacades: true,
+    show3dTrees: true,
+    show3dLandmarks: true,
+    showTransitLabels: true,
+    showPointOfInterestLabels: true,
+    showRoadLabels: true,
+    showPlaceLabels: true,
+  };
+}
+
 interface UseMapStyleParams {
   darkMode: boolean;
   mapRef: RefObject<MapRef | null>;
@@ -21,6 +41,17 @@ interface UseMapStyleParams {
 export function useMapStyle({ darkMode, mapRef }: UseMapStyleParams) {
   const [pickedStyleId, setPickedStyleId] = useState<string | null>(null);
   const [is3D, setIs3D] = useState(false);
+  // When true, the next 3D on/off change does not move the camera (the route
+  // drive view runs its own camera).
+  const keepCameraRef = useRef(false);
+  const set3DKeepCamera = useCallback(
+    (v: boolean) => {
+      if (v === is3D) return;
+      keepCameraRef.current = true;
+      setIs3D(v);
+    },
+    [is3D],
+  );
   const [lightPreset, setLightPreset] = useState<LightPreset>(getTimePreset);
   const [colorTheme, setColorTheme] = useState<ColorTheme>("default");
   const [styleReady, setStyleReady] = useState(false);
@@ -73,15 +104,7 @@ export function useMapStyle({ darkMode, mapRef }: UseMapStyleParams) {
                 config: Record<string, unknown>,
               ) => void;
             }
-          ).setConfig?.("basemap", {
-            lightPreset,
-            colorTheme,
-            show3dObjects: true,
-            showTransitLabels: true,
-            showPointOfInterestLabels: true,
-            showRoadLabels: true,
-            showPlaceLabels: true,
-          });
+          ).setConfig?.("basemap", basemapConfig(lightPreset, colorTheme));
         } catch {
           /* ignore */
         }
@@ -136,15 +159,7 @@ export function useMapStyle({ darkMode, mapRef }: UseMapStyleParams) {
     if (!map) return;
     try {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      (map as any).setConfig("basemap", {
-        lightPreset,
-        colorTheme,
-        show3dObjects: true,
-        showTransitLabels: true,
-        showPointOfInterestLabels: true,
-        showRoadLabels: true,
-        showPlaceLabels: true,
-      });
+      (map as any).setConfig("basemap", basemapConfig(lightPreset, colorTheme));
     } catch {
       /* ignore */
     }
@@ -156,28 +171,39 @@ export function useMapStyle({ darkMode, mapRef }: UseMapStyleParams) {
     const map = mapRef.current?.getMap();
     if (!map) return;
     const terrainMap = map as unknown as TerrainCapableMap;
-    try {
-      if (!terrainMap.getSource("mapbox-dem")) {
-        terrainMap.addSource("mapbox-dem", {
-          type: "raster-dem",
-          url: "mapbox://mapbox.mapbox-terrain-dem-v1",
-          tileSize: 512,
-          maxzoom: 14,
-        });
+    // Set terrain one frame later. Mapbox fills the new terrain's properties
+    // only on its next frame; a source removed before that (e.g. React's
+    // dev double-mount of the sources that appear with styleReady) crashes
+    // in updateTerrain.
+    const raf = requestAnimationFrame(() => {
+      try {
+        if (!terrainMap.getSource("mapbox-dem")) {
+          terrainMap.addSource("mapbox-dem", {
+            type: "raster-dem",
+            url: "mapbox://mapbox.mapbox-terrain-dem-v1",
+            tileSize: 512,
+            maxzoom: 14,
+          });
+        }
+        terrainMap.setTerrain(
+          is3D ? { source: "mapbox-dem", exaggeration: 1.12 } : null,
+        );
+      } catch {
+        /* ignore terrain setup failures */
       }
-      terrainMap.setTerrain(
-        is3D ? { source: "mapbox-dem", exaggeration: 1.12 } : null,
-      );
-    } catch {
-      /* ignore terrain setup failures */
-    }
+    });
     if (!isStandard) applyFog(map, is3D, isDark);
+    if (keepCameraRef.current) {
+      keepCameraRef.current = false;
+      return () => cancelAnimationFrame(raf);
+    }
     map.easeTo({
       pitch: is3D ? (isStandard ? 55 : 52) : 0,
       bearing: is3D ? -10 : 0,
       zoom: is3D ? 14 : 12,
       duration: 900,
     });
+    return () => cancelAnimationFrame(raf);
   }, [is3D, styleReady, isStandard, isDark, mapRef]);
 
   return {
@@ -185,6 +211,7 @@ export function useMapStyle({ darkMode, mapRef }: UseMapStyleParams) {
     setPickedStyleId,
     is3D,
     setIs3D,
+    set3DKeepCamera,
     lightPreset,
     setLightPreset,
     colorTheme,
