@@ -6,7 +6,7 @@ const UPSTREAM = [
 ] as const;
 
 const USER_AGENT =
-  "BKR-web/1.0 (Lviv humanitarian routing; Next.js server proxy)";
+  "humanitarian-routing-web/1.0 (Lviv humanitarian routing; Next.js server proxy)";
 
 /** Vercel Pro allows up to 300s; Hobby caps at 10s regardless. */
 export const maxDuration = 60;

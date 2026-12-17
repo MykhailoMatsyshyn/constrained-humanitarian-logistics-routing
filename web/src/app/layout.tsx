@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BKR — Humanitarian Aid Routes",
+  title: "Humanitarian Aid Routes",
   description: "Humanitarian delivery route optimization powered by computational intelligence",
 };
 
